@@ -38,10 +38,10 @@ export default function IntroStandards({ productCategoryCount }: IntroStandardsP
           <div className="lg:col-span-7 space-y-5 pt-2 lg:pt-0">
             <Reveal staggerIndex={1} className="space-y-3.5">
               <p className="text-base md:text-lg text-slate-600 dark:text-[#A9B4C0] leading-[1.7]">
-                Established in 2018 with more than 160 projects completed, Vision Energy International supplies electrical, mechanical, renewable energy, gym, and laboratory solutions—with specialist engineering capabilities in lightning protection, earthing, and surge protection systems across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.
+                Established in 2018, Vision Energy International has successfully completed more than 160 projects across the UAE and GCC. We specialize in supplying electrical, mechanical, renewable energy, laboratory, and gym equipment, along with expert solutions in lightning protection, earthing, and surge protection systems.
               </p>
               <p className="text-base md:text-lg text-slate-600 dark:text-[#A9B4C0] leading-[1.7]">
-                From our Ras Al Khaimah head office and branches in Dubai and Abu Dhabi, we help consultants and contractors select and deploy equipment aligned with applicable international standards and UAE utility requirements.
+                We are committed to providing quality products and reliable engineering solutions that meet international standards and UAE requirements, building lasting partnerships through technical excellence and customer satisfaction.
               </p>
             </Reveal>
 
