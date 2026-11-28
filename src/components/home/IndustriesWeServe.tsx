@@ -161,7 +161,7 @@ export default function IndustriesWeServe() {
             id="industries-we-serve-heading"
             className="text-2xl sm:text-3xl font-bold text-[#0A192F] dark:text-white tracking-[-0.02em]"
           >
-            Industries We Serve
+            Projects We Serve
           </h2>
         </div>
 
