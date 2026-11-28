@@ -49,7 +49,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Protection Systems',
     subtitle: 'Essential Safety for Your Assets',
     description:
-      'Comprehensive structural lightning protection, ESE air terminals, and surge suppression engineered to protect lives, towers, and critical facilities across the UAE.',
+      'Advanced lightning protection solutions for enhanced safety and enduring structural resilience.',
     ctaText: 'Explore Lightning',
     ctaLink: '/products?group=LP',
     imageUrl:
