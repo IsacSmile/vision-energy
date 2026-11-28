@@ -467,7 +467,7 @@ function ProductPreviewDialog({
                 Region
               </div>
               <div className="text-xs font-semibold text-[#0A192F] dark:text-white truncate">
-                UAE &amp; Qatar Supply
+                UAE Supply
               </div>
             </div>
           </div>
