@@ -51,8 +51,23 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     href: '/services/external-lightning-protection-installation',
   },
   {
-    id: 'custom-engraving',
+    id: 'turnkey-installation',
     number: '02',
+    title: 'Earthing & Grounding Solutions',
+    eyebrow: 'Ground Potential Control',
+    summary:
+      'Engineered low-resistance earth grids (<1Ω / <2Ω), deep well ground electrodes, exothermic welding, and equipotential bonding compliant with DEWA and BS 7430.',
+    icon: Layers,
+    image: {
+      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771701/Industrial_Earthing_Solutions_Showcase.png',
+      alt: 'Engineered earthing and grounding system installation UAE',
+    },
+    metaChip: 'DEWA & SEWA Compliant',
+    href: '/services/earthing-and-grounding',
+  },
+  {
+    id: 'custom-engraving',
+    number: '03',
     title: 'Engraving & Equipment Identification',
     eyebrow: 'Industrial Tagging',
     summary:
@@ -67,7 +82,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
   },
   {
     id: 'manpower-supply',
-    number: '03',
+    number: '04',
     title: 'Specialist Manpower Supply',
     eyebrow: 'Certified Workforce',
     summary:
@@ -79,21 +94,6 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     },
     metaChip: 'Certified Technicians',
     href: '/services/manpower-supply',
-  },
-  {
-    id: 'turnkey-installation',
-    number: '04',
-    title: 'Earthing & Grounding Solutions',
-    eyebrow: 'Ground Potential Control',
-    summary:
-      'Engineered low-resistance earth grids (<1Ω / <2Ω), deep well ground electrodes, exothermic welding, and equipotential bonding compliant with DEWA and BS 7430.',
-    icon: Layers,
-    image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771701/Industrial_Earthing_Solutions_Showcase.png',
-      alt: 'Engineered earthing and grounding system installation UAE',
-    },
-    metaChip: 'DEWA & SEWA Compliant',
-    href: '/services/earthing-and-grounding',
   },
   {
     id: 'surge-protection',
