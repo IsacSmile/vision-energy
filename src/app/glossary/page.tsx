@@ -13,7 +13,7 @@ import { ORGANIZATION_ID, SITE_URL, WEBSITE_ID } from '@/lib/seo/company';
 export const metadata: Metadata = {
   title: 'Lightning & Earthing Engineering Glossary | Vision Energy',
   description:
-    'Verified definitions for IEC 62305 LPS, ESE NF C 17-102, rolling sphere, BS 7430 earthing, soil resistivity & Type 1/2/3 SPDs for UAE & Qatar.',
+    'Verified definitions for IEC 62305 LPS, ESE NF C 17-102, rolling sphere, BS 7430 earthing, soil resistivity & Type 1/2/3 SPDs for UAE & GCC.',
   keywords: [
     'Lightning Protection Glossary IEC 62305',
     'Earthing and Grounding Terms BS 7430',
@@ -48,7 +48,7 @@ const glossaryJsonLd = {
       name: 'Lightning & Earthing Engineering Glossary | Vision Energy',
       headline: 'Lightning Protection, Earthing & Surge Protection Technical Glossary',
       description:
-        'Concise engineering definitions aligned with IEC 62305, BS EN 62305, NF C 17-102, IEC 62561, BS 7430, and BS 7671 for UAE & Qatar projects.',
+        'Concise engineering definitions aligned with IEC 62305, BS EN 62305, NF C 17-102, IEC 62561, BS 7430, and BS 7671 for UAE & GCC projects.',
       inLanguage: 'en-AE',
       datePublished: '2026-11-26',
       dateModified: GLOSSARY_LAST_UPDATED_ISO,
@@ -124,7 +124,7 @@ export default function GlossaryPage() {
 
           <p className="text-base sm:text-lg text-[#A9B4C0] max-w-3xl leading-relaxed">
             Standardized definitions used across MEP submittals, consultant design reviews, and site inspections in{' '}
-            <strong className="text-white">Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar</strong>.
+            <strong className="text-white">Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC</strong>.
           </p>
 
           {/* Jump Links */}

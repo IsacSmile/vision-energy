@@ -22,23 +22,23 @@ import {
 } from '@/lib/seo/company';
 
 export const metadata: Metadata = {
-  title: 'About Vision Energy International | UAE & Qatar Est. 2018',
+  title: 'About Vision Energy International | UAE & GCC Est. 2018',
   description:
-    'Established 2018 with 160+ projects completed. RAK head office, Dubai & Abu Dhabi branches serving UAE & Qatar in LPS, earthing, gym & lab gear.',
+    'Established 2018 with 160+ projects completed. RAK head office, Dubai & Abu Dhabi branches serving UAE & GCC in LPS, earthing, gym & lab gear.',
   keywords: [
     'About Vision Energy International',
     'Vision Energy Ras Al Khaimah',
     'Lightning Protection Contractor UAE',
-    'Earthing Engineering UAE Qatar',
+    'Earthing Engineering UAE GCC',
     'Engineering Product Supplier Dubai Abu Dhabi',
   ],
   alternates: {
     canonical: `${SITE_URL}/about`,
   },
   openGraph: {
-    title: 'About Vision Energy International | UAE & Qatar Est. 2018',
+    title: 'About Vision Energy International | UAE & GCC Est. 2018',
     description:
-      'Established 2018 with 160+ projects completed across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE & Qatar.',
+      'Established 2018 with 160+ projects completed across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE & GCC.',
     url: `${SITE_URL}/about`,
     siteName: 'Vision Energy International',
     locale: 'en_AE',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Vision Energy International | UAE & Qatar Est. 2018',
+    title: 'About Vision Energy International | UAE & GCC Est. 2018',
     description:
       'Established 2018 with 160+ completed projects. RAK head office, Dubai & Abu Dhabi branches.',
   },
@@ -65,10 +65,10 @@ const aboutJsonLd = {
       '@type': 'AboutPage',
       '@id': `${SITE_URL}/about#webpage`,
       url: `${SITE_URL}/about`,
-      name: 'About Vision Energy International | UAE & Qatar Est. 2018',
+      name: 'About Vision Energy International | UAE & GCC Est. 2018',
       headline: 'About Vision Energy International',
       description:
-        'Company profile, Ras Al Khaimah head office details, Dubai and Abu Dhabi branch operations, applicable standards, and engineering disciplines across the UAE and Qatar.',
+        'Company profile, Ras Al Khaimah head office details, Dubai and Abu Dhabi branch operations, applicable standards, and engineering disciplines across the UAE and GCC.',
       inLanguage: 'en-AE',
       datePublished: '2026-11-26',
       dateModified: LAST_UPDATED_ISO,
@@ -126,7 +126,7 @@ export default function AboutPage() {
           <p className="text-base sm:text-lg text-[#A9B4C0] max-w-3xl leading-relaxed">
             Established in <strong className="text-white">2018</strong> with more than{' '}
             <strong className="text-white">160 projects completed</strong>, Vision Energy International is a UAE engineering specialist and project equipment supplier headquartered in Ras Al Khaimah with branches in Dubai and Abu Dhabi—supporting infrastructure, industrial, commercial, and institutional clients across the{' '}
-            <strong className="text-white">UAE</strong> and <strong className="text-white">Qatar</strong>.
+            <strong className="text-white">UAE</strong> and <strong className="text-white">GCC</strong>.
           </p>
 
           {/* 40-60 Word Verified Quick Facts Box */}
@@ -135,7 +135,7 @@ export default function AboutPage() {
               Verified Entity Summary
             </h2>
             <p className="text-sm sm:text-[15px] text-slate-200 leading-relaxed">
-              Vision Energy International operates from RAK Business Centre BC4, RAK FTZ Business Park, Al Nakheel, Ras Al Khaimah, with branches in Dubai and Abu Dhabi. Core practice spans IEC 62305 / NF C 17-102 lightning protection, BS 7430 earthing, and Type 1/2/3 SPDs, alongside commercial gym equipment, laboratory equipment, electrical, mechanical, and renewable solutions across UAE and Qatar.
+              Vision Energy International operates from RAK Business Centre BC4, RAK FTZ Business Park, Al Nakheel, Ras Al Khaimah, with branches in Dubai and Abu Dhabi. Core practice spans IEC 62305 / NF C 17-102 lightning protection, BS 7430 earthing, and Type 1/2/3 SPDs, alongside commercial gym equipment, laboratory equipment, electrical, mechanical, and renewable solutions across UAE and GCC.
             </p>
           </div>
         </div>
@@ -177,9 +177,9 @@ export default function AboutPage() {
                   <Globe2 className="w-4 h-4" aria-hidden="true" />
                   <span>Geographic Markets</span>
                 </div>
-                <p className="text-sm font-semibold text-white">UAE &amp; Qatar</p>
+                <p className="text-sm font-semibold text-white">UAE &amp; GCC</p>
                 <p className="text-xs sm:text-[13px] text-[#A9B4C0] leading-relaxed">
-                  Primary focus: Dubai, Abu Dhabi, Ras Al Khaimah &amp; wider UAE. Secondary project market: Qatar (project supply &amp; engineering support; no local Qatar office).
+                  Primary focus: Dubai, Abu Dhabi, Ras Al Khaimah &amp; wider UAE. Secondary project market: GCC (project supply &amp; engineering support; no local GCC office).
                 </p>
               </div>
 

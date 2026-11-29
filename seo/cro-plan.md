@@ -1,14 +1,14 @@
 # Conversion Rate Optimization (CRO) Plan — Vision Energy International
 
 > **Last updated:** November 27, 2026
-> **Primary Conversion Goal:** Qualified engineering enquiries via Phone Call (`+971 7 204 2763`), WhatsApp (`+971 54 700 4616`), or Structured Quote Forms (`/contact`, Product & Service Modals) across UAE & Qatar.
+> **Primary Conversion Goal:** Qualified engineering enquiries via Phone Call (`+971 7 204 2763`), WhatsApp (`+971 54 700 4616`), or Structured Quote Forms (`/contact`, Product & Service Modals) across UAE & GCC.
 
 ## 1. Conversion Friction Fixes Implemented
 
 | Surface | Issue Found in Phase 0 | Fix Implemented |
 | --- | --- | --- |
 | Sticky WhatsApp & Phone | Header/Sticky widget cited wrong mobile `+971 50 768 6700`; mobile users scrolled past CTAs | Normalized to `+971 54 700 4616` (`wa.me/971547004616`) & added persistent `<sm` **Call Office** + **WhatsApp** bottom bar in `StickyContactWidget.tsx` |
-| Location Dropdowns | Forms excluded Qatar (`Emirate` select had UAE Emirates only; labels said `UAE *`) | Added `'Qatar'` in `dictionary.emirates` (feeds `ContactFormClient`, `EnquiryModal`, `ProductPreviewModal`) & updated labels to `Phone / WhatsApp *` |
+| Location Dropdowns | Forms excluded GCC (`Emirate` select had UAE Emirates only; labels said `UAE *`) | Added `'GCC'` in `dictionary.emirates` (feeds `ContactFormClient`, `EnquiryModal`, `ProductPreviewModal`) & updated labels to `Phone / WhatsApp *` |
 | Post-Submit Funnel & Analytics | Forms displayed only an inline box without destination URL or conversion analytics | Created `/thank-you` (`noindex, nofollow`) showing Reference ID + instant Call/WhatsApp escalations; wired `trackConversion('enquiry_submit')` + `thank_you_view` across all forms |
 | Global Call / Mail / Spec Click Tracking | No click event attribution | Added global delegated event tracking (`phone_click`, `whatsapp_click`, `email_click`, `brochure_click`) inside `src/components/common/AnalyticsAndConsent.tsx` firing via `window.clarity` and `window.dataLayer` upon consent |
 | Product Preview & Submittal Confidence | Modal zoomed or truncated highlights cleanly | Preserved verbatim bullet points (`international standards`, `datasheets & CAD drawings`, `ex-stock subject to prior sale`, `customisation subject to lead times`) + direct quote flow |
@@ -19,7 +19,7 @@
 - **Hero, Footer, `/about`, `/expertise/*`, Wave 1 pages** prominently display ONLY verified credentials:
   - `Est. 2018`
   - `160+ Projects Completed`
-  - `Ras Al Khaimah Head Office (RAK FTZ Business Park)` + `Dubai & Abu Dhabi Branches` + `Qatar Supply`
+  - `Ras Al Khaimah Head Office (RAK FTZ Business Park)` + `Dubai & Abu Dhabi Branches` + `GCC Supply`
   - Zero fabricated star ratings, client logos, or response SLA promises unless confirmed by business owner.
 
 ---

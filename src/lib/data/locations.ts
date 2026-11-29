@@ -1,12 +1,12 @@
 import { COMPANY_FACTS } from '@/lib/seo/company';
 
 export type Wave1ServiceSlug = 'lightning-protection' | 'earthing-grounding';
-export type Wave1LocationSlug = 'dubai' | 'abu-dhabi' | 'ras-al-khaimah' | 'qatar';
+export type Wave1LocationSlug = 'dubai' | 'abu-dhabi' | 'ras-al-khaimah' | 'gcc';
 
 export interface LocationServiceContent {
   locationSlug: Wave1LocationSlug;
   locationName: string;
-  countryName: 'United Arab Emirates' | 'Qatar';
+  countryName: 'United Arab Emirates' | 'GCC';
   isUae: boolean;
   serviceSlug: Wave1ServiceSlug;
   serviceTitle: string;
@@ -436,37 +436,37 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
       },
     ],
   },
-  'qatar:lightning-protection': {
-    locationSlug: 'qatar',
-    locationName: 'Qatar',
-    countryName: 'Qatar',
+  'gcc:lightning-protection': {
+    locationSlug: 'gcc',
+    locationName: 'GCC',
+    countryName: 'GCC',
     isUae: false,
     serviceSlug: 'lightning-protection',
     serviceTitle: 'Lightning Protection Systems',
-    canonicalPath: '/qatar/lightning-protection',
-    seoTitle: 'Lightning Protection Supplier Qatar | IEC 62305 | Vision',
+    canonicalPath: '/gcc/lightning-protection',
+    seoTitle: 'Lightning Protection Supplier GCC | IEC 62305 | Vision',
     seoDescription:
-      'IEC 62305 & NF C 17-102 lightning protection engineering design support & hardware supply for Qatar projects from UAE HQ. Request datasheets.',
+      'IEC 62305 & NF C 17-102 lightning protection engineering design support & hardware supply for GCC projects from UAE HQ. Request datasheets.',
     keywords: [
-      'Lightning Protection Supplier Qatar',
-      'Lightning Arrester Qatar',
-      'IEC 62305 Lightning Protection Qatar',
-      'ESE Terminal Supply Qatar',
-      'Faraday Mesh Lightning System Qatar',
+      'Lightning Protection Supplier GCC',
+      'Lightning Arrester GCC',
+      'IEC 62305 Lightning Protection GCC',
+      'ESE Terminal Supply GCC',
+      'Faraday Mesh Lightning System GCC',
     ],
-    h1: 'Lightning Protection Engineering & Supply for Qatar',
-    eyebrow: 'Qatar Project Market · Engineering Design & Export Supply from UAE HQ',
+    h1: 'Lightning Protection Engineering & Supply for GCC',
+    eyebrow: 'GCC Project Market · Engineering Design & Export Supply from UAE HQ',
     heroImage: '/images/expertise-hero-bg.webp',
-    heroImageAlt: 'Lightning protection engineering hardware and design documentation prepared for Qatar projects',
+    heroImageAlt: 'Lightning protection engineering hardware and design documentation prepared for GCC projects',
     quickAnswer:
-      'Vision Energy International supplies IEC 62305, BS EN 62305, IEC 62561, NFPA 780, and NF C 17-102 lightning protection hardware and engineering design packages for commercial, industrial, and infrastructure developments in Qatar. All Qatar orders are coordinated from our Ras Al Khaimah, UAE headquarters (160+ projects completed since 2018; no local office in Qatar).',
-    localContextHeading: 'International-Standard LPS Supply & Submittals for Qatar Projects',
+      'Vision Energy International supplies IEC 62305, BS EN 62305, IEC 62561, NFPA 780, and NF C 17-102 lightning protection hardware and engineering design packages for commercial, industrial, and infrastructure developments in GCC. All GCC orders are coordinated from our Ras Al Khaimah, UAE headquarters (160+ projects completed since 2018; no local office in GCC).',
+    localContextHeading: 'International-Standard LPS Supply & Submittals for GCC Projects',
     localContextParagraphs: [
-      'Contractors and MEP procurement teams across Qatar require consistent lead times, full manufacturer datasheets, and standards-compliant calculation schedules covering conventional air-termination networks and active ESE systems.',
-      'Coordinated from our Ras Al Khaimah head office (UAE) with Dubai and Abu Dhabi technical teams, Vision Energy supports Qatar projects through hardware supply, CAD/Rolling Sphere engineering calculations, and coordinated SPD schedules.',
-      'All Qatari project deliverables strictly align to applicable international specifications (IEC 62305, BS EN 62305, IEC 62561, NF C 17-102, NFPA 780) and project-specific local regulatory review criteria submitted by the appointed site consultant.',
+      'Contractors and MEP procurement teams across GCC require consistent lead times, full manufacturer datasheets, and standards-compliant calculation schedules covering conventional air-termination networks and active ESE systems.',
+      'Coordinated from our Ras Al Khaimah head office (UAE) with Dubai and Abu Dhabi technical teams, Vision Energy supports GCC projects through hardware supply, CAD/Rolling Sphere engineering calculations, and coordinated SPD schedules.',
+      'All GCC project deliverables strictly align to applicable international specifications (IEC 62305, BS EN 62305, IEC 62561, NF C 17-102, NFPA 780) and project-specific local regulatory review criteria submitted by the appointed site consultant.',
     ],
-    technicalScopeHeading: 'Qatar LPS Engineering & Export Supply Scope',
+    technicalScopeHeading: 'GCC LPS Engineering & Export Supply Scope',
     technicalScopeItems: [
       'IEC 62305 / BS EN 62305 Protection Level risk calculations and Rolling Sphere roof CAD layouts',
       'Ex-stock supply coordination of Franklin rods, copper/aluminium conductors, and test clamps (LP-01 to LP-04)',
@@ -475,7 +475,7 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
       'Technical datasheets, custom fabrication schedules, and commercial export documentation from UAE HQ',
     ],
     authoritiesOrStandardsNote:
-      'Engineering schedules follow international codes (IEC 62305, BS EN 62305, IEC 62561, NF C 17-102, NFPA 780). Final approval compliance is confirmed against project specifications and applicable Qatar local authority requirements supplied by your project consultant.',
+      'Engineering schedules follow international codes (IEC 62305, BS EN 62305, IEC 62561, NF C 17-102, NFPA 780). Final approval compliance is confirmed against project specifications and applicable GCC local authority requirements supplied by your project consultant.',
     applicableStandards: ['IEC 62305', 'BS EN 62305', 'IEC 62561', 'NF C 17-102', 'NFPA 780'],
     catalogGroupPrefixes: ['LP'],
     parentExpertiseHref: '/expertise/lightning',
@@ -484,56 +484,56 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
     parentServiceLabel: 'LPS Design & Submittal Overview',
     faqs: [
       {
-        id: 'faq-qatar-office',
-        question: 'Does Vision Energy maintain a physical office inside Qatar?',
+        id: 'faq-gcc-office',
+        question: 'Does Vision Energy maintain a physical office inside GCC?',
         answer:
-          'No. Vision Energy International is headquartered in Ras Al Khaimah, UAE, with branches in Dubai and Abu Dhabi. We serve Qatar as a project engineering support and equipment supply market directly from our UAE hubs.',
+          'No. Vision Energy International is headquartered in Ras Al Khaimah, UAE, with branches in Dubai and Abu Dhabi. We serve GCC as a project engineering support and equipment supply market directly from our UAE hubs.',
       },
       {
-        id: 'faq-qatar-standards',
-        question: 'Which lightning protection standards are covered for Qatar tenders?',
+        id: 'faq-gcc-standards',
+        question: 'Which lightning protection standards are covered for GCC tenders?',
         answer:
-          'Hardware and technical submittals are structured around IEC 62305, BS EN 62305, IEC 62561, NF C 17-102, and NFPA 780, aligned with project consultant drawings and applicable local Qatari project specifications.',
+          'Hardware and technical submittals are structured around IEC 62305, BS EN 62305, IEC 62561, NF C 17-102, and NFPA 780, aligned with project consultant drawings and applicable local GCC project specifications.',
       },
       {
-        id: 'faq-qatar-quotes',
-        question: 'How do Qatar contractors request LPS datasheets or BOQ pricing?',
+        id: 'faq-gcc-quotes',
+        question: 'How do GCC contractors request LPS datasheets or BOQ pricing?',
         answer:
-          'Send your project drawings or bill of quantities to info@visionenergyme.com, call +971 7 204 2763, or message +971 54 700 4616 on WhatsApp with Qatar specified as the delivery location.',
+          'Send your project drawings or bill of quantities to info@visionenergyme.com, call +971 7 204 2763, or message +971 54 700 4616 on WhatsApp with GCC specified as the delivery location.',
       },
     ],
   },
-  'qatar:earthing-grounding': {
-    locationSlug: 'qatar',
-    locationName: 'Qatar',
-    countryName: 'Qatar',
+  'gcc:earthing-grounding': {
+    locationSlug: 'gcc',
+    locationName: 'GCC',
+    countryName: 'GCC',
     isUae: false,
     serviceSlug: 'earthing-grounding',
     serviceTitle: 'Earthing, Grounding & Surge Protection',
-    canonicalPath: '/qatar/earthing-grounding',
-    seoTitle: 'Earthing & Grounding Supplier Qatar | BS 7430 | Vision',
+    canonicalPath: '/gcc/earthing-grounding',
+    seoTitle: 'Earthing & Grounding Supplier GCC | BS 7430 | Vision',
     seoDescription:
-      'BS 7430 & IEC 60364 earthing rods, exothermic welding, copper earth bars & SPDs supplied for Qatar projects from UAE HQ. Request datasheets.',
+      'BS 7430 & IEC 60364 earthing rods, exothermic welding, copper earth bars & SPDs supplied for GCC projects from UAE HQ. Request datasheets.',
     keywords: [
-      'Earthing Materials Supplier Qatar',
-      'Grounding Hardware Export Qatar',
-      'Exothermic Welding Kit Qatar',
-      'Copper Earth Bars Disconnecting Links Qatar',
-      'Surge Protection Devices Supply Qatar',
+      'Earthing Materials Supplier GCC',
+      'Grounding Hardware Export GCC',
+      'Exothermic Welding Kit GCC',
+      'Copper Earth Bars Disconnecting Links GCC',
+      'Surge Protection Devices Supply GCC',
     ],
-    h1: 'Earthing, Grounding & SPD Supply for Qatar Projects',
-    eyebrow: 'Qatar Project Market · Engineering Design & Export Supply from UAE HQ',
+    h1: 'Earthing, Grounding & SPD Supply for GCC Projects',
+    eyebrow: 'GCC Project Market · Engineering Design & Export Supply from UAE HQ',
     heroImage: '/images/earthing-grounding-hero.webp',
-    heroImageAlt: 'Copper earthing conductors, exothermic welding moulds, and earth bars supplied to Qatar projects',
+    heroImageAlt: 'Copper earthing conductors, exothermic welding moulds, and earth bars supplied to GCC projects',
     quickAnswer:
-      'Vision Energy International supplies BS 7430, BS 7671 / IEC 60364, and IEC 62561 earthing and surge protection hardware for projects in Qatar—covering earth enhancement materials, exothermic welding systems, custom copper earth bars, copper-bonded electrodes, and Type 1/2/3 SPDs coordinated from our Ras Al Khaimah, UAE HQ (no local Qatar office).',
-    localContextHeading: 'Ground Grid Hardware & Design Coordination for Qatar Projects',
+      'Vision Energy International supplies BS 7430, BS 7671 / IEC 60364, and IEC 62561 earthing and surge protection hardware for projects in GCC—covering earth enhancement materials, exothermic welding systems, custom copper earth bars, copper-bonded electrodes, and Type 1/2/3 SPDs coordinated from our Ras Al Khaimah, UAE HQ (no local GCC office).',
+    localContextHeading: 'Ground Grid Hardware & Design Coordination for GCC Projects',
     localContextParagraphs: [
-      'Large industrial facilities, energy compounds, commercial buildings, and infrastructure sites in Qatar rely on durable corrosion-resistant grounding components capable of handling high soil salinity and thermal fault stress.',
+      'Large industrial facilities, energy compounds, commercial buildings, and infrastructure sites in GCC rely on durable corrosion-resistant grounding components capable of handling high soil salinity and thermal fault stress.',
       'From our Ras Al Khaimah headquarters in the UAE, Vision Energy prepares coordinated earthing material schedules, custom earth bar drawings (ER-03), exothermic welding bills of material (ER-02), and Type 1/2/3 SPD selections (EL-06) with full datasheets ready for consultant approval.',
-      'While we do not operate a physical branch inside Qatar, our logistics and engineering desk coordinates documented project supply across Qatar with clear stock status and manufacturer lead times.',
+      'While we do not operate a physical branch inside GCC, our logistics and engineering desk coordinates documented project supply across GCC with clear stock status and manufacturer lead times.',
     ],
-    technicalScopeHeading: 'Qatar Earthing & Bonding Supply Scope',
+    technicalScopeHeading: 'GCC Earthing & Bonding Supply Scope',
     technicalScopeItems: [
       'Conductive earth enhancement compounds improving rod-to-soil conductivity (ER-01)',
       'Exothermic welding graphite moulds, metal charges, handles, and ignition kits (ER-02)',
@@ -542,7 +542,7 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
       'Type 1, Type 2, and Type 3 SPDs with international test datasheets (EL-06)',
     ],
     authoritiesOrStandardsNote:
-      'Supplies and design assistance reference BS 7430, BS 7671 / IEC 60364, and IEC 62561; final regulatory compliance for Qatar is confirmed against project requirements provided by the client consultant.',
+      'Supplies and design assistance reference BS 7430, BS 7671 / IEC 60364, and IEC 62561; final regulatory compliance for GCC is confirmed against project requirements provided by the client consultant.',
     applicableStandards: ['BS 7430', 'BS 7671', 'IEC 60364', 'IEC 62561'],
     catalogGroupPrefixes: ['ER', 'EL'],
     parentExpertiseHref: '/expertise/earthing',
@@ -551,20 +551,20 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
     parentServiceLabel: 'Earthing Engineering Overview',
     faqs: [
       {
-        id: 'faq-qatar-earthing-dispatch',
-        question: 'How does Vision Energy fulfill earthing and grounding orders for Qatar projects?',
+        id: 'faq-gcc-earthing-dispatch',
+        question: 'How does Vision Energy fulfill earthing and grounding orders for GCC projects?',
         answer:
-          'All Qatar enquiries are handled directly by our Ras Al Khaimah HQ and Dubai/Abu Dhabi engineering teams, providing ex-stock availability checks, custom bar lead times, and commercial export schedules.',
+          'All GCC enquiries are handled directly by our Ras Al Khaimah HQ and Dubai/Abu Dhabi engineering teams, providing ex-stock availability checks, custom bar lead times, and commercial export schedules.',
       },
       {
-        id: 'faq-qatar-spds',
-        question: 'Are Surge Protection Devices (SPDs) supplied alongside earthing grids for Qatar?',
+        id: 'faq-gcc-spds',
+        question: 'Are Surge Protection Devices (SPDs) supplied alongside earthing grids for GCC?',
         answer:
           'Yes. Category EL-06 includes Type 1, Type 2, Type 3, DC/photovoltaic, and data-line surge arresters designed to coordinate with main equipotential earthing bars.',
       },
       {
-        id: 'faq-qatar-custom-bars',
-        question: 'Can earth bars be manufactured to project-specific dimensions before export to Qatar?',
+        id: 'faq-gcc-custom-bars',
+        question: 'Can earth bars be manufactured to project-specific dimensions before export to GCC?',
         answer:
           'Yes. Custom earth bar lengths, hole drilling, tinned finishes, and disconnecting links (ER-03) are fabricated on request subject to approved drawings and factory lead times.',
       },
@@ -581,7 +581,7 @@ export const WAVE1_UAE_ROUTES: Array<{ city: 'dubai' | 'abu-dhabi' | 'ras-al-kha
   { city: 'ras-al-khaimah', service: 'earthing-grounding' },
 ];
 
-export const WAVE1_QATAR_ROUTES: Array<{ service: Wave1ServiceSlug }> = [
+export const WAVE1_GCC_ROUTES: Array<{ service: Wave1ServiceSlug }> = [
   { service: 'lightning-protection' },
   { service: 'earthing-grounding' },
 ];
@@ -607,7 +607,7 @@ export function buildWave1JsonLd(page: LocationServiceContent) {
         { '@type': 'City', name: page.locationName },
         { '@type': 'Country', name: 'United Arab Emirates' },
       ]
-    : [{ '@type': 'Country', name: 'Qatar' }];
+    : [{ '@type': 'Country', name: 'GCC' }];
 
   return {
     '@context': 'https://schema.org',

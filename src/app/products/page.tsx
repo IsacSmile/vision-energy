@@ -43,7 +43,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   return {
     title: 'Product Catalogue UAE | Lightning, Earthing & Lab Supply',
     description:
-      'Explore 115 certified product categories in lightning protection, earthing, electrical, gym & laboratory equipment across Dubai, Abu Dhabi, RAK & Qatar.',
+      'Explore 115 certified product categories in lightning protection, earthing, electrical, gym & laboratory equipment across Dubai, Abu Dhabi, RAK & GCC.',
     keywords: [
       'Lightning Protection Products UAE',
       'Earthing Materials UAE',
@@ -58,7 +58,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
     openGraph: {
       title: 'Product Catalogue UAE | Lightning, Earthing & Lab Supply',
       description:
-        'Certified categories in lightning protection, earthing, electrical, gym & laboratory equipment across UAE & Qatar.',
+        'Certified categories in lightning protection, earthing, electrical, gym & laboratory equipment across UAE & GCC.',
       url: 'https://www.visionenergyme.com/products',
       type: 'website',
       locale: 'en_AE',
@@ -75,7 +75,7 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
       card: 'summary_large_image',
       title: 'Product Catalogue UAE | Lightning, Earthing & Lab Supply',
       description:
-        'Certified categories across lightning protection, earthing, electrical, gym & laboratory equipment in UAE & Qatar.',
+        'Certified categories across lightning protection, earthing, electrical, gym & laboratory equipment in UAE & GCC.',
       images: ['https://www.visionenergyme.com/images/products-collage-banner.jpg'],
     },
     robots: hasQueryParams

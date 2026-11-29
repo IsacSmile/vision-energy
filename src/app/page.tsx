@@ -13,13 +13,13 @@ import { FALLBACK_CATEGORIES } from '@/lib/fallback-categories';
 export const metadata = {
   title: 'Lightning Protection & Earthing UAE | Vision Energy',
   description:
-    'Vision Energy International: lightning protection, earthing systems, surge protection, gym & lab equipment across Dubai, Abu Dhabi, RAK, UAE & Qatar.',
+    'Vision Energy International: lightning protection, earthing systems, surge protection, gym & lab equipment across Dubai, Abu Dhabi, RAK, UAE & GCC.',
   keywords: [
     'Lightning Protection Dubai',
     'Lightning Protection Abu Dhabi',
     'Lightning Protection Ras Al Khaimah',
     'Lightning Protection UAE',
-    'Lightning Protection Qatar',
+    'Lightning Protection GCC',
     'Earthing Systems UAE',
     'Laboratory Equipment Supplier UAE',
     'Gym Equipment Supplier UAE',
@@ -31,7 +31,7 @@ export const metadata = {
   openGraph: {
     title: 'Lightning Protection & Earthing UAE | Vision Energy',
     description:
-      'Certified lightning protection, earthing networks, gym & laboratory equipment across Dubai, Abu Dhabi, Ras Al Khaimah, UAE & Qatar.',
+      'Certified lightning protection, earthing networks, gym & laboratory equipment across Dubai, Abu Dhabi, Ras Al Khaimah, UAE & GCC.',
     url: 'https://www.visionenergyme.com',
     siteName: 'Vision Energy International',
     locale: 'en_AE',
@@ -41,7 +41,7 @@ export const metadata = {
         url: 'https://www.visionenergyme.com/images/products-collage-banner.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vision Energy International UAE & Qatar',
+        alt: 'Vision Energy International UAE & GCC',
       },
     ],
   },
@@ -49,7 +49,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Lightning Protection & Earthing UAE | Vision Energy',
     description:
-      'Lightning protection, earthing networks, gym & laboratory equipment across Dubai, Abu Dhabi, RAK, UAE & Qatar.',
+      'Lightning protection, earthing networks, gym & laboratory equipment across Dubai, Abu Dhabi, RAK, UAE & GCC.',
     images: ['https://www.visionenergyme.com/images/products-collage-banner.jpg'],
   },
 };

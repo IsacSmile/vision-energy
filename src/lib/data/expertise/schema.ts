@@ -8,7 +8,7 @@ const EXPERTISE_AREA_SERVED = [
   { '@type': 'City', name: 'Abu Dhabi' },
   { '@type': 'City', name: 'Ras Al Khaimah' },
   { '@type': 'Country', name: 'United Arab Emirates' },
-  { '@type': 'Country', name: 'Qatar' },
+  { '@type': 'Country', name: 'GCC' },
 ];
 
 export function buildExpertiseJsonLd() {
@@ -19,7 +19,7 @@ export function buildExpertiseJsonLd() {
         '@type': 'WebPage',
         '@id': `${EXPERTISE_URL}#webpage`,
         url: EXPERTISE_URL,
-        name: 'Lightning & Earthing Expertise UAE & Qatar | Vision Energy',
+        name: 'Lightning & Earthing Expertise UAE & GCC | Vision Energy',
         headline: 'Lightning & Earthing Engineering Expertise',
         description:
           'Lightning protection and earthing systems aligned with IEC 62305, BS 7430 and UAE authorities, plus commercial gym and laboratory equipment.',
@@ -88,7 +88,7 @@ export function buildExpertiseJsonLd() {
               name: 'Lightning Protection Engineering Systems',
               serviceType: 'IEC 62305, BS EN 62305, BS EN 62561, NF C 17-102 & NFPA 780 Lightning Protection',
               description:
-                'Risk assessment (Levels I–IV), rolling sphere & protection angle design, conventional Faraday cage mesh, ESE terminals, air terminals, down conductors, and UAE & Qatar project submittals.',
+                'Risk assessment (Levels I–IV), rolling sphere & protection angle design, conventional Faraday cage mesh, ESE terminals, air terminals, down conductors, and UAE & GCC project submittals.',
               areaServed: EXPERTISE_AREA_SERVED,
               provider: { '@id': `${SITE_URL}/#organization` },
             },
@@ -101,7 +101,7 @@ export function buildExpertiseJsonLd() {
               name: 'Earthing, Grounding & Surge Protection Engineering',
               serviceType: 'BS 7430 & IEC 60364 Earthing, Equipotential Bonding & Type 1/2/3 SPD Coordination',
               description:
-                'Soil resistivity testing, deep copper electrodes, ground enhancement compounds, exothermic joints, equipotential earth bars, DEWA/SEWA compliance, and earth-resistance testing across the UAE & Qatar.',
+                'Soil resistivity testing, deep copper electrodes, ground enhancement compounds, exothermic joints, equipotential earth bars, DEWA/SEWA compliance, and earth-resistance testing across the UAE & GCC.',
               areaServed: EXPERTISE_AREA_SERVED,
               provider: { '@id': `${SITE_URL}/#organization` },
             },
@@ -114,7 +114,7 @@ export function buildExpertiseJsonLd() {
               name: 'Commercial Gym Equipment & Technical Solutions',
               serviceType: 'Specialist Gym & Athletic Facility Supply Support',
               description:
-                'Technical specifications, layout coordination, and commercial gym equipment supply support across the UAE and Qatar.',
+                'Technical specifications, layout coordination, and commercial gym equipment supply support across the UAE and GCC.',
               areaServed: EXPERTISE_AREA_SERVED,
               provider: { '@id': `${SITE_URL}/#organization` },
             },
@@ -127,7 +127,7 @@ export function buildExpertiseJsonLd() {
               name: 'Laboratory Equipment & Technical Solutions',
               serviceType: 'Laboratory Instrumentation, Glassware & Consumables Supply Support',
               description:
-                'Analytical instruments, precision glassware, laboratory consumables, and procurement engineering support across the UAE and Qatar.',
+                'Analytical instruments, precision glassware, laboratory consumables, and procurement engineering support across the UAE and GCC.',
               areaServed: EXPERTISE_AREA_SERVED,
               provider: { '@id': `${SITE_URL}/#organization` },
             },

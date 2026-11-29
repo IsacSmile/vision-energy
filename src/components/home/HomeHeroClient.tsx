@@ -211,7 +211,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Cables & Wire',
     subtitle: 'Power, Control, Instrumentation & Earth Conductors',
     description:
-      'Armoured power cables, control wires, braided conductors, and copper connectivity engineered for demanding UAE & Qatar projects.',
+      'Armoured power cables, control wires, braided conductors, and copper connectivity engineered for demanding UAE & GCC projects.',
     ctaText: 'Explore Cables & Wire',
     ctaLink: '/products?group=CB',
     imageUrl:

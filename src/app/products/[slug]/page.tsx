@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: SlugPageProps): Promise<Metad
       ? fullTitle
       : fitMetaText(`${category.title} | Vision Energy`, 60);
   const description = fitMetaText(
-    `${category.description} Supplier in Dubai, Abu Dhabi, RAK & Qatar.`,
+    `${category.description} Supplier in Dubai, Abu Dhabi, RAK & GCC.`,
     155
   );
   const absoluteImageUrl = category.imageUrl?.startsWith("http")

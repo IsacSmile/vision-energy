@@ -10,7 +10,7 @@ import ExpertiseFaqSection from '@/components/expertise/ExpertiseFaqSection';
 import { buildExpertiseJsonLd } from '@/lib/data/expertise';
 
 export const metadata = {
-  title: 'Lightning & Earthing Expertise UAE & Qatar | Vision Energy',
+  title: 'Lightning & Earthing Expertise UAE & GCC | Vision Energy',
   description:
     'Lightning protection (IEC 62305, NF C 17-102) and earthing systems (BS 7430, DEWA/SEWA), plus commercial gym and laboratory equipment.',
   keywords: [
@@ -22,7 +22,7 @@ export const metadata = {
     'NF C 17-102 ESE System Dubai',
     'Surge Protection Coordination UAE',
     'Gym Equipment Engineering UAE',
-    'Laboratory Solutions UAE & Qatar',
+    'Laboratory Solutions UAE & GCC',
     'Vision Energy Expertise',
   ],
   alternates: {
@@ -32,9 +32,9 @@ export const metadata = {
     },
   },
   openGraph: {
-    title: 'Lightning & Earthing Expertise UAE & Qatar | Vision Energy',
+    title: 'Lightning & Earthing Expertise UAE & GCC | Vision Energy',
     description:
-      'Authority-compliant lightning protection and earthing systems across the UAE & Qatar, alongside gym and laboratory equipment solutions.',
+      'Authority-compliant lightning protection and earthing systems across the UAE & GCC, alongside gym and laboratory equipment solutions.',
     url: 'https://www.visionenergyme.com/expertise',
     siteName: 'Vision Energy International',
     locale: 'en_AE',
@@ -50,9 +50,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Lightning & Earthing Expertise UAE & Qatar | Vision Energy',
+    title: 'Lightning & Earthing Expertise UAE & GCC | Vision Energy',
     description:
-      'Lightning protection and earthing systems across the UAE & Qatar, plus gym and laboratory equipment solutions.',
+      'Lightning protection and earthing systems across the UAE & GCC, plus gym and laboratory equipment solutions.',
     images: ['https://www.visionenergyme.com/images/expertise-hero-bg.webp'],
   },
   robots: {
@@ -183,7 +183,7 @@ export default function ExpertisePage() {
                   textShadow: '0 2px 10px rgba(0, 0, 0, 0.92), 0 1px 3px rgba(0, 0, 0, 0.88)',
                 }}
               >
-                Authority-compliant lightning protection and earthing systems engineered for UAE and Qatar critical infrastructure—alongside specialized technical solutions for commercial gym and laboratory facilities.
+                Authority-compliant lightning protection and earthing systems engineered for UAE and GCC critical infrastructure—alongside specialized technical solutions for commercial gym and laboratory facilities.
               </p>
 
               {/* Action Buttons */}

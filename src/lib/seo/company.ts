@@ -40,14 +40,14 @@ export const COMPANY_FACTS = {
     'Abu Dhabi',
     'Ras Al Khaimah',
     'United Arab Emirates',
-    'Qatar',
+    'GCC',
   ],
   areaServedSchema: [
     { '@type': 'City', name: 'Dubai' },
     { '@type': 'City', name: 'Abu Dhabi' },
     { '@type': 'City', name: 'Ras Al Khaimah' },
     { '@type': 'Country', name: 'United Arab Emirates' },
-    { '@type': 'Country', name: 'Qatar' },
+    { '@type': 'Country', name: 'GCC' },
   ],
   standards: [
     'IEC 62305',

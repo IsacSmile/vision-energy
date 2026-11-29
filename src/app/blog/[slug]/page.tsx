@@ -281,7 +281,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               Engineering Terminology Glossary →
             </Link>
             <Link href="/contact" className="p-3 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
-              Request UAE / Qatar Submittal →
+              Request UAE / GCC Submittal →
             </Link>
           </div>
         </section>

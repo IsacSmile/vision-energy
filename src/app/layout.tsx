@@ -37,13 +37,13 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Vision Energy International: lightning protection, earthing systems, surge protection, gym & laboratory equipment across Dubai, Abu Dhabi, RAK & Qatar.',
+    'Vision Energy International: lightning protection, earthing systems, surge protection, gym & laboratory equipment across Dubai, Abu Dhabi, RAK & GCC.',
   keywords: [
     'Lightning Protection Dubai',
     'Lightning Protection Abu Dhabi',
     'Lightning Protection Ras Al Khaimah',
     'Lightning Protection UAE',
-    'Lightning Protection Qatar',
+    'Lightning Protection GCC',
     'Earthing Systems UAE',
     'Earthing Contractor Dubai',
     'Laboratory Equipment Supplier UAE',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Vision Energy | Lightning, Earthing & Technical Supply UAE',
     description:
-      'Certified lightning protection, earthing networks, gym & laboratory equipment across Dubai, Abu Dhabi, Ras Al Khaimah, UAE & Qatar.',
+      'Certified lightning protection, earthing networks, gym & laboratory equipment across Dubai, Abu Dhabi, Ras Al Khaimah, UAE & GCC.',
     url: SITE_URL,
     siteName: 'Vision Energy International',
     locale: 'en_AE',
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Vision Energy | Lightning, Earthing & Technical Supply UAE',
     description:
-      'Lightning protection, earthing systems, gym & laboratory equipment across Dubai, Abu Dhabi, RAK, UAE & Qatar.',
+      'Lightning protection, earthing systems, gym & laboratory equipment across Dubai, Abu Dhabi, RAK, UAE & GCC.',
     images: [`${SITE_URL}/images/products-collage-banner.jpg`],
   },
   other: {
@@ -133,7 +133,7 @@ export default async function RootLayout({
     logo: `${SITE_URL}/main-logo-vision.png`,
     image: `${SITE_URL}/images/products-collage-banner.jpg`,
     description:
-      'Established 2018 with more than 160 projects completed. Specialist supplier and engineering partner for lightning protection systems, earthing networks, surge protection, commercial gym equipment, and laboratory equipment across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.',
+      'Established 2018 with more than 160 projects completed. Specialist supplier and engineering partner for lightning protection systems, earthing networks, surge protection, commercial gym equipment, and laboratory equipment across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
     telephone: COMPANY_FACTS.phones.landline,
     email: COMPANY_FACTS.email,
     foundingDate: COMPANY_FACTS.established,

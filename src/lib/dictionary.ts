@@ -9,7 +9,7 @@ export const dictionary = {
     secondaryPhoneHref: 'tel:+971547004616',
     email: 'info@visionenergyme.com',
     website: 'www.visionenergyme.com',
-    locations: ['Dubai', 'Abu Dhabi', 'Ras Al Khaimah', 'Qatar'],
+    locations: ['Dubai', 'Abu Dhabi', 'Ras Al Khaimah', 'GCC'],
     headquarters:
       'RAK Business Centre BC4, RAK FTZ Business Park, P.O Box 17111, Al Nakheel, Ras Al Khaimah, UAE',
     founded: '2018',
@@ -39,7 +39,7 @@ export const dictionary = {
     'Ajman',
     'Fujairah',
     'Umm Al Quwain',
-    'Qatar',
+    'GCC',
     'Other'
   ],
   projectTypes: [

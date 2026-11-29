@@ -311,11 +311,11 @@ export default async function LocationServicePageView({
 
           {/* Regional Sibling Pages Navigation */}
           <nav
-            aria-label="Other UAE and Qatar engineering service locations"
+            aria-label="Other UAE and GCC engineering service locations"
             className="pt-8 border-t border-white/10 flex flex-wrap items-center gap-2.5 text-xs"
           >
             <span className="font-bold uppercase tracking-wider text-[#A9B4C0] mr-2">
-              UAE &amp; Qatar Regions:
+              UAE &amp; GCC Regions:
             </span>
             {siblingPages.map((sib) => (
               <Link

@@ -6,14 +6,14 @@ export const laboratoryData: ExpertiseTabConfig = {
   eyebrow: 'Laboratory Equipment & Solutions',
   heading: 'Laboratory Equipment, Instrumentation & Supply Solutions',
   description:
-    'Comprehensive technical sourcing and scheduled project supply spanning 11 specialized laboratory catalog groups—from analytical instruments, balances, fume cupboards, and biological safety cabinets to glassware, PPE, and construction materials testing apparatus across the UAE and Qatar.',
+    'Comprehensive technical sourcing and scheduled project supply spanning 11 specialized laboratory catalog groups—from analytical instruments, balances, fume cupboards, and biological safety cabinets to glassware, PPE, and construction materials testing apparatus across the UAE and GCC.',
   steps: [
     {
       id: 'lab-disciplines',
       stepNumber: 1,
       title: 'Core Laboratory Equipment & Analytical Disciplines',
       intro:
-        'Vision Energy supports industrial quality-control labs, civil and geotechnical testing laboratories, academic research centres, and healthcare facilities across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.',
+        'Vision Energy supports industrial quality-control labs, civil and geotechnical testing laboratories, academic research centres, and healthcare facilities across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
       cards: [
         {
           id: 'lab-card-benchtop',
@@ -72,7 +72,7 @@ export const laboratoryData: ExpertiseTabConfig = {
           tables: [
             {
               id: 'laboratory-groups-table',
-              caption: 'Vision Energy Laboratory Product Groups Across UAE & Qatar',
+              caption: 'Vision Energy Laboratory Product Groups Across UAE & GCC',
               headers: ['Group', 'Range', 'Focus Area', 'Key Product Families Included'],
               rows: [
                 [
@@ -155,7 +155,7 @@ export const laboratoryData: ExpertiseTabConfig = {
       stepNumber: 4,
       title: 'Laboratory Procurement & Submittal Coordination',
       intro:
-        'Streamlined vendor coordination for greenfield laboratory fit-outs and recurring replenishment across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.',
+        'Streamlined vendor coordination for greenfield laboratory fit-outs and recurring replenishment across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
       processFlow: {
         heading: 'Laboratory Supply Delivery Process',
         subheading: 'Consolidated documentation, lead-time visibility, and regional dispatch',
@@ -189,7 +189,7 @@ export const laboratoryData: ExpertiseTabConfig = {
             stepCode: '04',
             title: 'Regional Delivery & After-Sales',
             description:
-              'Deliver consolidated shipments across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar with post-delivery coordination.',
+              'Deliver consolidated shipments across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC with post-delivery coordination.',
             iconKey: 'handover',
           },
         ],

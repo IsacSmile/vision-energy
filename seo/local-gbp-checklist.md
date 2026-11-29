@@ -1,7 +1,7 @@
 # Google Business Profile (GBP) & Local SEO Checklist — Vision Energy International
 
 > **Last updated:** November 27, 2026
-> **Verified NAP Scope:** Head office in Ras Al Khaimah; branches in Dubai and Abu Dhabi (only list if eligible under Google's guidelines). No office in Qatar. No KSA, Kuwait, Bahrain, or Oman targeting.
+> **Verified NAP Scope:** Head office in Ras Al Khaimah; branches in Dubai and Abu Dhabi (only list if eligible under Google's guidelines). No office in GCC. No KSA, Kuwait, Bahrain, or Oman targeting.
 
 ## 1. Ras Al Khaimah Head Office Profile (Mandatory Primary Profile)
 
@@ -58,7 +58,7 @@ Google Business Profile Policy states a business may create separate profiles **
    - **DO NOT** create unverified/virtual branch profiles (high suspension risk).
    - Instead, expand Service Areas inside the verified Ras Al Khaimah GBP to explicitly include `Dubai`, `Abu Dhabi`, and `Ras Al Khaimah`, and use `/uae/dubai/*` and `/uae/abu-dhabi/*` organic local pages.
 
-> **Qatar Rule:** Vision Energy has NO office in Qatar. **Do NOT create a Google Business Profile in Qatar.** Target Qatar purely through organic pages (`/qatar/lightning-protection`, `/qatar/earthing-grounding`), Service `areaServed` schema, and export directory listings.
+> **GCC Rule:** Vision Energy has NO office in GCC. **Do NOT create a Google Business Profile in GCC.** Target GCC purely through organic pages (`/gcc/lightning-protection`, `/gcc/earthing-grounding`), Service `areaServed` schema, and export directory listings.
 
 ---
 
@@ -68,7 +68,7 @@ Google Business Profile Policy states a business may create separate profiles **
   - Interior team/engineering desk photos
   - Copper rod, Faraday mesh clamps, exothermic weld kits, and SPD assembly warehouse photos
   - On-site Wenner soil resistivity testing team photos (with client permission)
-- **Owner-Seeded Q&A:** Seed 6 technical questions matching `/expertise` FAQ (lightning standards, soil testing, conventional vs ESE, ex-stock supply, gym/lab support, UAE/Qatar delivery).
+- **Owner-Seeded Q&A:** Seed 6 technical questions matching `/expertise` FAQ (lightning standards, soil testing, conventional vs ESE, ex-stock supply, gym/lab support, UAE/GCC delivery).
 - **Review Request Workflow:** After every commissioned project or large supply delivery (`160+` historical baseline + ongoing), send WhatsApp/email thank-you with direct GBP review shortlink (zero incentives, strictly genuine client feedback). Respond within 48 hours mentioning service type & emirate naturally.
 - **GBP Updates Cadence:** Publish 2 Google Posts/month highlighting technical guides (`/expertise/lightning`, `/glossary`), new stock readiness, or completed UAE engineering milestones.
 

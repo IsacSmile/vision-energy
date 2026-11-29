@@ -4,21 +4,21 @@ import { MapPin, Phone, Mail, Globe, Clock, Building2, ShieldCheck, ChevronRight
 import ContactFormClient from '@/components/contact/ContactFormClient';
 
 export const metadata = {
-  title: 'Contact Vision Energy | RAK HQ, Dubai, Abu Dhabi & Qatar',
+  title: 'Contact Vision Energy | RAK HQ, Dubai, Abu Dhabi & GCC',
   description:
-    'Contact Vision Energy International in RAK HQ, Dubai & Abu Dhabi (+971 7 204 2763, info@visionenergyme.com). Quotes for UAE & Qatar.',
+    'Contact Vision Energy International in RAK HQ, Dubai & Abu Dhabi (+971 7 204 2763, info@visionenergyme.com). Quotes for UAE & GCC.',
   keywords: [
     'Contact Vision Energy Dubai',
     'Lightning Protection Supplier UAE Contact',
     'Earthing Supplier Abu Dhabi Phone',
     'Vision Energy Ras Al Khaimah HQ',
-    'Vision Energy Qatar Enquiries',
+    'Vision Energy GCC Enquiries',
   ],
   alternates: {
     canonical: 'https://www.visionenergyme.com/contact',
   },
   openGraph: {
-    title: 'Contact Vision Energy | RAK HQ, Dubai, Abu Dhabi & Qatar',
+    title: 'Contact Vision Energy | RAK HQ, Dubai, Abu Dhabi & GCC',
     description:
       'Contact Vision Energy International in Ras Al Khaimah HQ, Dubai & Abu Dhabi for lightning protection, earthing, gym & lab equipment quotes.',
     url: 'https://www.visionenergyme.com/contact',
@@ -31,7 +31,7 @@ const contactPageSchema = {
   '@type': 'ContactPage',
   name: 'Contact Vision Energy International',
   description:
-    'Technical sales and project enquiry desk serving Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar from our Ras Al Khaimah head office.',
+    'Technical sales and project enquiry desk serving Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC from our Ras Al Khaimah head office.',
   url: 'https://www.visionenergyme.com/contact',
   mainEntity: {
     '@id': 'https://www.visionenergyme.com/#organization',
@@ -163,7 +163,7 @@ export default function ContactPage() {
                 Abu Dhabi Branch
               </span>
               <span className="px-3.5 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
-                Qatar (Project Supply &amp; Technical Support)
+                GCC (Project Supply &amp; Technical Support)
               </span>
             </div>
             <p className="text-[11px] text-[#A9B4C0] leading-relaxed">

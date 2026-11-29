@@ -635,9 +635,9 @@ export const lightningData: ExpertiseTabConfig = {
     {
       id: 'uae-impact',
       stepNumber: 8,
-      title: 'Impact of Lightning in the UAE & Qatar',
+      title: 'Impact of Lightning in the UAE & GCC',
       intro:
-        'High-rise towers, coastal industrial facilities, energy assets, and large infrastructure campuses across the UAE and Qatar face seasonal electrical storm activity and surge hazards.',
+        'High-rise towers, coastal industrial facilities, energy assets, and large infrastructure campuses across the UAE and GCC face seasonal electrical storm activity and surge hazards.',
       paragraphs: [
         'Engineered Lightning Protection Systems (LPS) and periodic maintenance inspections help safeguard occupants, structures, and sensitive building systems from direct lightning strikes and transient overvoltages.',
         'These systems help safeguard buildings, infrastructure, and individuals from the destructive power of lightning. By incorporating lightning rods, surge protectors, and grounding systems, structures can be better equipped to withstand lightning strikes and mitigate potential damage.',

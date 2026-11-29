@@ -6,7 +6,7 @@ export const gymData: ExpertiseTabConfig = {
   eyebrow: 'Gym Equipment & Solutions',
   heading: 'Commercial Gym & Sports Equipment Solutions',
   description:
-    'Project equipment supply and technical schedule coordination for commercial fitness centres, hospitality health clubs, residential compounds, and institutional athletic facilities across Dubai, Abu Dhabi, Ras Al Khaimah, the wider UAE, and Qatar.',
+    'Project equipment supply and technical schedule coordination for commercial fitness centres, hospitality health clubs, residential compounds, and institutional athletic facilities across Dubai, Abu Dhabi, Ras Al Khaimah, the wider UAE, and GCC.',
   steps: [
     {
       id: 'gym-categories',
@@ -39,7 +39,7 @@ export const gymData: ExpertiseTabConfig = {
           height: 1080,
           surface: 'photo',
           caption:
-            'Commercial gym and athletic equipment supply coordinated with project BOQs across Dubai, Abu Dhabi, Ras Al Khaimah, and Qatar.',
+            'Commercial gym and athletic equipment supply coordinated with project BOQs across Dubai, Abu Dhabi, Ras Al Khaimah, and GCC.',
         },
       ],
     },
@@ -73,7 +73,7 @@ export const gymData: ExpertiseTabConfig = {
                 ],
               ],
               footnote:
-                'Technical datasheets and custom configuration options are available on request across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.',
+                'Technical datasheets and custom configuration options are available on request across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
             },
           ],
         },
@@ -87,14 +87,14 @@ export const gymData: ExpertiseTabConfig = {
         'Our sales and technical coordination desk aligns equipment lists with project schedules, site access requirements, and documentation submittals.',
       processFlow: {
         heading: 'Facility Supply Delivery Sequence',
-        subheading: 'Structured supply coordination across the UAE and Qatar',
+        subheading: 'Structured supply coordination across the UAE and GCC',
         stages: [
           {
             id: 'gym-brief',
             stepCode: '01',
             title: 'Project Brief & BOQ Intake',
             description:
-              'Review room count, functional zones (free weights, turf, courts), target delivery window, and project emirate or country (UAE or Qatar).',
+              'Review room count, functional zones (free weights, turf, courts), target delivery window, and project emirate or country (UAE or GCC).',
             iconKey: 'enquiry',
           },
           {
@@ -118,7 +118,7 @@ export const gymData: ExpertiseTabConfig = {
             stepCode: '04',
             title: 'Site Delivery & Support',
             description:
-              'Coordinate commercial delivery paperwork, packing verification, and post-supply technical coordination across UAE & Qatar projects.',
+              'Coordinate commercial delivery paperwork, packing verification, and post-supply technical coordination across UAE & GCC projects.',
             iconKey: 'handover',
           },
         ],

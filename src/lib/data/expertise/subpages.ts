@@ -25,26 +25,26 @@ export interface ExpertiseSubpageConfig {
 export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> = {
   lightning: {
     id: 'lightning',
-    seoTitle: 'Lightning Protection Expertise UAE & Qatar | Vision Energy',
+    seoTitle: 'Lightning Protection Expertise UAE & GCC | Vision Energy',
     seoDescription:
-      'IEC 62305, BS EN 62305 & NF C 17-102 lightning protection engineering, rolling sphere & ESE design for Dubai, Abu Dhabi, RAK & Qatar. Request a submittal.',
+      'IEC 62305, BS EN 62305 & NF C 17-102 lightning protection engineering, rolling sphere & ESE design for Dubai, Abu Dhabi, RAK & GCC. Request a submittal.',
     keywords: [
       'Lightning Protection System UAE',
       'Lightning Protection Contractor Dubai',
       'IEC 62305 Risk Assessment Abu Dhabi',
       'ESE Lightning Protection NF C 17-102',
       'Faraday Cage Mesh Lightning Arrester',
-      'Lightning Protection Qatar',
+      'Lightning Protection GCC',
     ],
     eyebrow: 'Priority #1A · External & Internal Structural Protection',
     h1: 'Lightning Protection Engineering (IEC 62305 & ESE)',
     heroLead:
-      'Risk assessment, rolling sphere, protection angle, Faraday mesh, and NF C 17-102 Early Streamer Emission systems engineered and supplied across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.',
+      'Risk assessment, rolling sphere, protection angle, Faraday mesh, and NF C 17-102 Early Streamer Emission systems engineered and supplied across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
     heroImage: '/images/expertise-hero-bg.webp',
     heroImageAlt:
       'Vision Energy electrical engineer inspecting rooftop copper lightning protection rods and earthing conductors',
     quickAnswer:
-      'Vision Energy International engineers and supplies complete lightning protection systems aligned with IEC 62305, BS EN 62305, IEC 62561, NFPA 780, and NF C 17-102. Serving Dubai, Abu Dhabi, Ras Al Khaimah, and Qatar since 2018 (160+ projects), our deliverables cover Protection Levels I–IV, Franklin air terminals, ESE masts, down conductors, and submittal drawings.',
+      'Vision Energy International engineers and supplies complete lightning protection systems aligned with IEC 62305, BS EN 62305, IEC 62561, NFPA 780, and NF C 17-102. Serving Dubai, Abu Dhabi, Ras Al Khaimah, and GCC since 2018 (160+ projects), our deliverables cover Protection Levels I–IV, Franklin air terminals, ESE masts, down conductors, and submittal drawings.',
     lastUpdated: 'November 27, 2026',
     lastUpdatedIso: '2026-11-27',
     categoryPrefixes: ['LP'],
@@ -69,7 +69,7 @@ export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> 
       { href: '/uae/dubai/lightning-protection', label: 'Lightning Protection in Dubai' },
       { href: '/uae/abu-dhabi/lightning-protection', label: 'Lightning Protection in Abu Dhabi' },
       { href: '/uae/ras-al-khaimah/lightning-protection', label: 'Lightning Protection in Ras Al Khaimah' },
-      { href: '/qatar/lightning-protection', label: 'Lightning Protection in Qatar' },
+      { href: '/gcc/lightning-protection', label: 'Lightning Protection in GCC' },
     ],
     faqItems: EXPERTISE_FAQ_ITEMS.filter((item) => item.topic === 'Lightning'),
     serviceType: 'IEC 62305, BS EN 62305 & NF C 17-102 Lightning Protection Engineering',
@@ -78,24 +78,24 @@ export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> 
     id: 'earthing',
     seoTitle: 'Earthing & Surge Protection Expertise UAE | Vision Energy',
     seoDescription:
-      'BS 7430 earthing design, Wenner soil resistivity testing, exothermic welding & Type 1/2/3 SPD systems in Dubai, Abu Dhabi, RAK & Qatar. Enquire today.',
+      'BS 7430 earthing design, Wenner soil resistivity testing, exothermic welding & Type 1/2/3 SPD systems in Dubai, Abu Dhabi, RAK & GCC. Enquire today.',
     keywords: [
       'Earthing System Contractor UAE',
       'Soil Resistivity Testing Dubai',
       'BS 7430 Grounding Abu Dhabi',
       'Exothermic Welding Earth Pit RAK',
       'Surge Protection Devices Type 1 2 3',
-      'Earthing and Grounding Qatar',
+      'Earthing and Grounding GCC',
     ],
     eyebrow: 'Priority #1B · Grounding, Bonding & Surge Mitigation',
     h1: 'Earthing, Grounding & Surge Protection Systems',
     heroLead:
-      'Soil resistivity studies, deep copper electrodes, ground enhancement compounds, exothermic joints, equipotential earth bars, and coordinated Type 1/2/3 SPDs across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.',
+      'Soil resistivity studies, deep copper electrodes, ground enhancement compounds, exothermic joints, equipotential earth bars, and coordinated Type 1/2/3 SPDs across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
     heroImage: '/images/earthing-grounding-hero.webp',
     heroImageAlt:
       'High-conductivity copper earthing rods, grounding tapes, and exothermic connections engineered for UAE desert soil',
     quickAnswer:
-      'Vision Energy designs and supplies BS 7430 and BS 7671 / IEC 60364 earthing and surge protection networks across the UAE and Qatar. Starting with Wenner soil resistivity surveys, our engineers combine copper-bonded electrodes, conductive enhancement backfill, exothermic joints, equipotential earth bars, and cascaded Type 1/2/3 SPDs backed by fall-of-potential test documentation.',
+      'Vision Energy designs and supplies BS 7430 and BS 7671 / IEC 60364 earthing and surge protection networks across the UAE and GCC. Starting with Wenner soil resistivity surveys, our engineers combine copper-bonded electrodes, conductive enhancement backfill, exothermic joints, equipotential earth bars, and cascaded Type 1/2/3 SPDs backed by fall-of-potential test documentation.',
     lastUpdated: 'November 27, 2026',
     lastUpdatedIso: '2026-11-27',
     categoryPrefixes: ['ER', 'EL'],
@@ -120,7 +120,7 @@ export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> 
       { href: '/uae/dubai/earthing-grounding', label: 'Earthing & Grounding in Dubai' },
       { href: '/uae/abu-dhabi/earthing-grounding', label: 'Earthing & Grounding in Abu Dhabi' },
       { href: '/uae/ras-al-khaimah/earthing-grounding', label: 'Earthing & Grounding in Ras Al Khaimah' },
-      { href: '/qatar/earthing-grounding', label: 'Earthing & Grounding in Qatar' },
+      { href: '/gcc/earthing-grounding', label: 'Earthing & Grounding in GCC' },
     ],
     faqItems: EXPERTISE_FAQ_ITEMS.filter(
       (item) => item.topic === 'Earthing' || item.topic === 'Surge & Testing'
@@ -129,26 +129,26 @@ export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> 
   },
   gym: {
     id: 'gym',
-    seoTitle: 'Gym & Sports Equipment Supplier UAE & Qatar | Vision Energy',
+    seoTitle: 'Gym & Sports Equipment Supplier UAE & GCC | Vision Energy',
     seoDescription:
-      'Commercial gym & athletic accessories (SP-01, SP-02) supplied in Dubai, Abu Dhabi, RAK & Qatar. Request BOQ pricing and technical datasheets.',
+      'Commercial gym & athletic accessories (SP-01, SP-02) supplied in Dubai, Abu Dhabi, RAK & GCC. Request BOQ pricing and technical datasheets.',
     keywords: [
       'Commercial Gym Equipment Supplier UAE',
       'Gym Accessories Dubai Abu Dhabi',
       'Sports Court Equipment Supplier UAE',
       'Bumper Plates Barbells Flooring Supplier',
-      'Fitness Facility Supply Qatar',
+      'Fitness Facility Supply GCC',
       'Vision Energy Gym Equipment',
     ],
     eyebrow: 'Priority #2A · Commercial Fitness & Institutional Athletics',
-    h1: 'Commercial Gym & Sports Equipment Supplier (UAE & Qatar)',
+    h1: 'Commercial Gym & Sports Equipment Supplier (UAE & GCC)',
     heroLead:
-      'Indexed catalog supply for commercial fitness clubs, residential compounds, hotels, schools, and sports facilities—covering strength accessories (SP-02) and institutional athletic gear (SP-01) across the UAE and Qatar.',
+      'Indexed catalog supply for commercial fitness clubs, residential compounds, hotels, schools, and sports facilities—covering strength accessories (SP-02) and institutional athletic gear (SP-01) across the UAE and GCC.',
     heroImage: '/images/gym-equipment-maintenance-hero.webp',
     heroImageAlt:
       'Commercial fitness studio and gym flooring equipped with weight racks, bumper plates, and Olympic barbells',
     quickAnswer:
-      'Vision Energy International supplies commercial fitness accessories (SP-02: cast iron & bumper plates, Olympic barbells, kettlebells, studio dumbbells, flooring tiles, racks) and institutional sports equipment (SP-01: football goals, basketball hoops, tennis/padel accessories, netting) across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar. Technical datasheets are available on request.',
+      'Vision Energy International supplies commercial fitness accessories (SP-02: cast iron & bumper plates, Olympic barbells, kettlebells, studio dumbbells, flooring tiles, racks) and institutional sports equipment (SP-01: football goals, basketball hoops, tennis/padel accessories, netting) across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC. Technical datasheets are available on request.',
     lastUpdated: 'November 27, 2026',
     lastUpdatedIso: '2026-11-27',
     categoryPrefixes: ['SP'],
@@ -169,7 +169,7 @@ export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> 
         id: 'faq-gym-catalog-items',
         topic: 'Gym & Laboratory',
         priority: 2,
-        question: 'Which commercial gym and sports categories does Vision Energy supply in the UAE and Qatar?',
+        question: 'Which commercial gym and sports categories does Vision Energy supply in the UAE and GCC?',
         answer:
           'Vision Energy supplies Category SP-02 (Commercial Fitness & Gym Accessories: cast iron and bumper plates, Olympic barbells, kettlebells, dumbbells, resistance bands, gym flooring tiles, storage racks) and Category SP-01 (Sports Equipment & Athletic Accessories: football goal systems, basketball hoops and backboards, tennis/padel court accessories, and sports netting).',
       },
@@ -186,26 +186,26 @@ export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> 
   },
   laboratory: {
     id: 'laboratory',
-    seoTitle: 'Laboratory Equipment Supplier UAE & Qatar | Vision Energy',
+    seoTitle: 'Laboratory Equipment Supplier UAE & GCC | Vision Energy',
     seoDescription:
-      'Balances, spectroscopy, chromatography, fume cupboards, glassware & soil testing gear supplied in Dubai, Abu Dhabi, RAK & Qatar. Request datasheets.',
+      'Balances, spectroscopy, chromatography, fume cupboards, glassware & soil testing gear supplied in Dubai, Abu Dhabi, RAK & GCC. Request datasheets.',
     keywords: [
       'Laboratory Equipment Supplier UAE',
       'Analytical Instruments Supplier Dubai',
       'Soil & Concrete Testing Equipment UAE',
       'Fume Cupboards Biological Safety Cabinets',
-      'Laboratory Glassware Consumables Supplier Qatar',
+      'Laboratory Glassware Consumables Supplier GCC',
       'Vision Energy Laboratory Equipment',
     ],
     eyebrow: 'Priority #2B · Analytical, Scientific & Materials Testing Labs',
-    h1: 'Laboratory Equipment & Instrumentation Supplier (UAE & Qatar)',
+    h1: 'Laboratory Equipment & Instrumentation Supplier (UAE & GCC)',
     heroLead:
-      'Consolidated equipment, containment, glassware, cold-chain storage, and civil QC apparatus across 11 indexed laboratory catalog groups serving Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar.',
+      'Consolidated equipment, containment, glassware, cold-chain storage, and civil QC apparatus across 11 indexed laboratory catalog groups serving Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
     heroImage: '/images/laboratory-equipment-hero.webp',
     heroImageAlt:
       'Industrial and academic laboratory outfitted with precision analytical balances, glassware, and containment workstations',
     quickAnswer:
-      'Vision Energy International supplies 11 indexed laboratory product groups across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and Qatar: benchtop equipment (LE), analytical and civil QC instruments (AT), containment & safety cabinets (LS), glassware (LG), pipettes (LH), consumables (LC), meters (LM), furniture (LF), cold storage (TS), water/sterilization (WS), and lab PPE (LPE).',
+      'Vision Energy International supplies 11 indexed laboratory product groups across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC: benchtop equipment (LE), analytical and civil QC instruments (AT), containment & safety cabinets (LS), glassware (LG), pipettes (LH), consumables (LC), meters (LM), furniture (LF), cold storage (TS), water/sterilization (WS), and lab PPE (LPE).',
     lastUpdated: 'November 27, 2026',
     lastUpdatedIso: '2026-11-27',
     categoryPrefixes: ['LE', 'AT', 'LS', 'LG', 'LH', 'LC', 'LM', 'LF', 'TS', 'WS', 'LPE'],
@@ -233,12 +233,12 @@ export const EXPERTISE_SUBPAGES: Record<ExpertiseTabId, ExpertiseSubpageConfig> 
           'Yes. Our AT catalog group covers UV-Vis/FTIR spectroscopy (AT-01), HPLC/GC chromatography (AT-02), atomic absorption elemental analyzers (AT-03), particle analyzers (AT-04), alongside concrete & cement compression testing (AT-05), soil & aggregate sieve shakers (AT-06), and industrial inspection gauges (AT-07), complemented by LE benchtop units, LS fume hoods, LG glassware, and LPE protective wear.',
       },
       {
-        id: 'faq-lab-delivery-uae-qatar',
+        id: 'faq-lab-delivery-uae-gcc',
         topic: 'Gym & Laboratory',
         priority: 2,
-        question: 'How does Vision Energy handle technical submittals for laboratory equipment orders in UAE & Qatar?',
+        question: 'How does Vision Energy handle technical submittals for laboratory equipment orders in UAE & GCC?',
         answer:
-          'Upon receiving your laboratory equipment BOQ or inquiry, our technical desk provides product datasheets, manufacturer configurations, and ex-stock vs. factory lead-time schedules from our Ras Al Khaimah head office and Dubai/Abu Dhabi branches, coordinating delivery across all UAE emirates and Qatar.',
+          'Upon receiving your laboratory equipment BOQ or inquiry, our technical desk provides product datasheets, manufacturer configurations, and ex-stock vs. factory lead-time schedules from our Ras Al Khaimah head office and Dubai/Abu Dhabi branches, coordinating delivery across all UAE emirates and GCC.',
       },
     ],
     serviceType: 'Laboratory Equipment, Analytical Instruments & Consumables Supply',

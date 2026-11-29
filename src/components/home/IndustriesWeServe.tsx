@@ -144,7 +144,7 @@ const SECTORS = [
 
 /**
  * Compact 10-sector grid positioned on the homepage between Our Clients and Get in touch,
- * presenting the facility types Vision Energy supports across the UAE and Qatar.
+ * presenting the facility types Vision Energy supports across the UAE and GCC.
  */
 export default function IndustriesWeServe() {
   return (

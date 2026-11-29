@@ -1,4 +1,4 @@
-# Off-Page SEO & Authority Building Plan (UAE & Qatar)
+# Off-Page SEO & Authority Building Plan (UAE & GCC)
 
 > **Last updated:** November 27, 2026
 > **Policy:** Zero paid links, zero link exchanges/PBNs, zero spam directories, zero fabricated reviews. White-hat digital PR, partner attribution, chambers, and technical citations only.
@@ -9,10 +9,10 @@
 
 ---
 
-## 2. Chamber, Free Zone & Industry Associations (UAE & Qatar Scope Only)
+## 2. Chamber, Free Zone & Industry Associations (UAE & GCC Scope Only)
 1. **RAKEZ / Ras Al Khaimah Chamber of Commerce:** Verify exact free zone company listing in Al Nakheel (`RAK Business Centre BC4`) with canonical website URL.
 2. **Dubai & Abu Dhabi Construction / MEP Portals:** Claim/update verified profiles in Etisalat Yellow Pages UAE, ATNInfo, HiDubai, MEED Projects, and BNC Network citing RAK HQ and Dubai/Abu Dhabi engineering branches.
-3. **Qatar Cross-Border Export Citations:** Where Qatari B2B procurement portals accept GCC/UAE exporters (e.g., Kompass International/Qatar supplier portals, Middle East B2B trade directories), explicitly state `Headquartered in Ras Al Khaimah, UAE — Project & Export Supply to Qatar` (zero fabricated Qatar office addresses).
+3. **GCC Cross-Border Export Citations:** Where GCC B2B procurement portals accept GCC/UAE exporters (e.g., Kompass International/GCC supplier portals, Middle East B2B trade directories), explicitly state `Headquartered in Ras Al Khaimah, UAE — Project & Export Supply to GCC` (zero fabricated GCC office addresses).
 4. **Do NOT submit** to Saudi Arabian, Kuwaiti, Bahraini, or Omani local directories.
 
 ---
@@ -20,7 +20,7 @@
 ## 3. Technical Content & Digital PR Assets Worth Linking To
 - **Citable Engineering Resource:** `https://www.visionenergyme.com/glossary` (canonical IEC 62305 / BS 7430 terms) & `/expertise/lightning` (Rolling Sphere & Faraday Mesh reference tables).
 - **Commissioned Project Summaries (`TODO` — needs client approval + real numbers):**
-  - Publish 3–5 verified non-confidential project briefs (Facility Type, Emirate/Qatar, Standard Applied, Pre/Post Earth Resistance Reading) to earn links from MEP project newsletters and build real local E-E-A-T proof.
+  - Publish 3–5 verified non-confidential project briefs (Facility Type, Emirate/GCC, Standard Applied, Pre/Post Earth Resistance Reading) to earn links from MEP project newsletters and build real local E-E-A-T proof.
 - **Client Review Pipeline:** Send systematic post-commissioning Google Business Profile review links (Ras Al Khaimah HQ) to satisfied MEP contractors and facility managers.
 
 ---

@@ -222,7 +222,7 @@ export default async function ExpertiseCategoryPage({ params }: ExpertiseSubpage
                   Quick Answer · Verified Summary
                 </span>
                 <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-                  Est. 2018 · 160+ Projects · Dubai, Abu Dhabi, RAK &amp; Qatar
+                  Est. 2018 · 160+ Projects · Dubai, Abu Dhabi, RAK &amp; GCC
                 </span>
               </div>
               <p className="text-[14.5px] sm:text-[15.5px] text-[#1E293B] dark:text-[#E2E8F0] leading-relaxed font-normal">
@@ -318,7 +318,7 @@ export default async function ExpertiseCategoryPage({ params }: ExpertiseSubpage
 
           <div className="space-y-4">
             <h2 className="text-xl sm:text-2xl font-bold text-[#0A192F] dark:text-white">
-              UAE &amp; Qatar Coverage Pages
+              UAE &amp; GCC Coverage Pages
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {subpageConfig.localLinks.map((lnk) => (
@@ -335,7 +335,7 @@ export default async function ExpertiseCategoryPage({ params }: ExpertiseSubpage
             <div className="pt-1 flex items-center gap-2 text-xs text-[#475569] dark:text-[#A9B4C0]">
               <ShieldCheck className="w-4 h-4 text-[#8DC63F] shrink-0" aria-hidden="true" />
               <span>
-                Ras Al Khaimah Head Office · Branches in Dubai &amp; Abu Dhabi · Project Supply in Qatar.
+                Ras Al Khaimah Head Office · Branches in Dubai &amp; Abu Dhabi · Project Supply in GCC.
               </span>
             </div>
           </div>

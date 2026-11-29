@@ -22,7 +22,7 @@ The application has a strong visual UI foundation (`Accessibility: 96–100`, `S
    - Wrong secondary mobile/WhatsApp number (`+971 50 768 6700`) used in `src/lib/dictionary.ts`, `src/app/layout.tsx`, `src/components/layout/Header.tsx`, `src/components/layout/StickyContactWidget.tsx`, `public/llms.txt`, and `public/expertise.md`, conflicting with the verified `+971 54 700 4616` used in `FinalCTA.tsx` and the Lightning catalogue PDF.
    - Incomplete head office address (`RAK Business Centre BC4, Ras Al Khaimah` / `RAK Free Trade Zone`) missing `RAK FTZ Business Park, P.O Box 17111, Al Nakheel`.
    - Incorrect Dubai `GeoCoordinates` (`25.2048, 55.2708`) attached to the Ras Al Khaimah head office schema in `layout.tsx` and `contact/page.tsx`.
-   - `/expertise` subtopics (`lightning`, `earthing`, `gym`, `laboratory`) exist only as client hash tabs rather than dedicated indexable App Router URLs; `/about` returns `404`; Qatar is missing from `Service.areaServed` and contact Emirate/location options.
+   - `/expertise` subtopics (`lightning`, `earthing`, `gym`, `laboratory`) exist only as client hash tabs rather than dedicated indexable App Router URLs; `/about` returns `404`; GCC is missing from `Service.areaServed` and contact Emirate/location options.
 
 ---
 
@@ -114,7 +114,7 @@ Full sitemap contains **128 URLs**: `6` static routes (`/`, `/products`, `/exper
 | **Branches** | `Dubai` and `Abu Dhabi` (no street addresses supplied) | Consistent, must stay branch labels + `areaServed` only (no fake street addresses or Dubai lat/lng on RAK!) |
 | **GeoCoordinates** | *RAK coordinates TODO unless supplied* | `layout.tsx:163` and `contact/page.tsx:48` incorrectly use **Dubai (`25.2048, 55.2708`)** for RAK HQ! |
 | **Phones** | `+971 7 204 2763`, `+971 54 700 4616` | `dictionary.ts`, `layout.tsx`, `Header.tsx`, `StickyContactWidget.tsx`, `llms.txt`, `expertise.md` use wrong secondary number **`+971 50 768 6700`** |
-| **Markets Served** | `Abu Dhabi`, `Dubai`, `Ras Al Khaimah`, `UAE`, `Qatar` (No office in Qatar; exclude KSA/Kuwait/Bahrain/Oman) | Site copies widely say `UAE & GCC` (`HomeHeroClient`, `IntroStandards`, `Footer`, `WhyVisionEnergy`, `expertise/*`, `faq.data.ts`, `llms.txt`, `expertise.md`); `/contact` dropdown lacks `Qatar` |
+| **Markets Served** | `Abu Dhabi`, `Dubai`, `Ras Al Khaimah`, `UAE`, `GCC` (No office in GCC; exclude KSA/Kuwait/Bahrain/Oman) | Site copies widely say `UAE & GCC` (`HomeHeroClient`, `IntroStandards`, `Footer`, `WhyVisionEnergy`, `expertise/*`, `faq.data.ts`, `llms.txt`, `expertise.md`); `/contact` dropdown lacks `GCC` |
 
 ### YMYL & Standards Flags Requiring Engineer Verification (Ground Rule 5)
 - **Catalog claims flagged (DO NOT repeat in FAQs, schema, AI markdown, or new copy until client confirms)**:
@@ -123,7 +123,7 @@ Full sitemap contains **128 URLs**: `6` static routes (`/`, `/products`, `/exper
 - **Wordings flagged for Qualified Engineer Review**:
   - `"100% LPS Standards Adherent"` (`src/components/products/StandardsCompliance.tsx:170`) — verify absolute phrasing with compliance engineer.
   - Clarification of **which specific standards govern ESE terminals** (`NF C 17-102` covers Early Streamer Emission terminals, whereas `IEC / BS EN 62305` covers conventional Rolling Sphere / Protection Angle / Faraday Mesh systems — must never be blurred as covered by the same mechanism under `IEC 62305`).
-- **Qatar Regulations (`Rule 7`)**: No Qatar-specific authorities or approvals (e.g., Kahramaa / Qatar Civil Defence) exist on site or are verified — **TODO before claiming any Qatari authority acceptance**.
+- **GCC Regulations (`Rule 7`)**: No GCC-specific authorities or approvals (e.g., Kahramaa / GCC Civil Defence) exist on site or are verified — **TODO before claiming any GCC authority acceptance**.
 
 ---
 
@@ -141,12 +141,12 @@ Full sitemap contains **128 URLs**: `6` static routes (`/`, `/products`, `/exper
 |---:|---|---|---:|---:|
 | **P0** | Tech / CWV | Fix `next.config.js` (`Clear-Site-Data`, cache headers, preview `X-Robots-Tag: noindex, nofollow`, canonical `www` host redirect) & `robots.ts` env guard | **Critical** | Low |
 | **P0** | CWV / CRO | Gate & defer Microsoft Clarity cleanly via reusable Consent Banner (`vision_consent`) + interaction triggers; fix `Reveal` hero rendering (`instant`/`no initial opacity-0` in hero); remove `force-dynamic` on SSG/ISR catalog & marketing pages; stop preloading offscreen RSC prefetches | **Critical** | Medium |
-| **P0** | Local / NAP | Fix phone (`+971 54 700 4616`), full RAK head office address, wrong Dubai `GeoCoordinates`, `Qatar` in location lists/schemas, and replace misleading `GCC` leakage with `UAE & Qatar` | **Critical** | Low |
+| **P0** | Local / NAP | Fix phone (`+971 54 700 4616`), full RAK head office address, wrong Dubai `GeoCoordinates`, `GCC` in location lists/schemas, and replace misleading `GCC` leakage with `UAE & GCC` | **Critical** | Low |
 | **P0** | Schema / Bugs | Remove fake `100.00 AED` `AggregateOffer` on `/products/[slug]`; remove `HowTo` schema from `/expertise`; change `Article` -> `BlogPosting`; fix `/services/earthing-and-grounding` canonical mismatch; fix `Advanced LightningProtection Systems` H1 spacing; inspect/fix DB/service routing for `surge-protection-and-bonding` | **Critical** | Low |
 | **P1** | Tech / Content | Split `/expertise` tabs into real indexable SSG routes (`/expertise/lightning`, `/expertise/earthing`, `/expertise/gym`, `/expertise/laboratory`) with unique H1s/titles/descriptions/canonicals & cross-links while preserving UI; expand Gym & Lab pages using verified catalog categories | **High** | Medium |
 | **P1** | On-Page SEO | Eliminate double-branded `title` suffixes across all routes (`<= 60` chars), tighten meta descriptions (`<= 155` chars), fix `Footer` dead group links & `/admin` link, convert blog markdown headings cleanly | **High** | Medium |
 | **P1** | Semantic / GEO | Build `/about` (verified Company Facts block), `/glossary` (source-grounded definitions + `DefinedTermSet`), add visible `Last updated` + `datePublished`/`dateModified` schema stamps, strip YMYL catalog claims from AI-targeted copy/FAQs (`expertise.md`, FAQs) | **High** | Medium |
-| **P1** | Programmatic (Wave 1) | Launch Wave 1 city service pages (`/solutions/[service]/[city]` or clean flat routes for **Dubai, Abu Dhabi, Ras Al Khaimah × Lightning & Earthing** — 6 high-utility `>=400`-word unique pages, plus UAE Gym & Lab / Qatar compliant scoped pages if passing gate) | **High** | High |
+| **P1** | Programmatic (Wave 1) | Launch Wave 1 city service pages (`/solutions/[service]/[city]` or clean flat routes for **Dubai, Abu Dhabi, Ras Al Khaimah × Lightning & Earthing** — 6 high-utility `>=400`-word unique pages, plus UAE Gym & Lab / GCC compliant scoped pages if passing gate) | **High** | High |
 | **P2** | AEO & CRO | Add `40–60`-word `"Quick answer"` blocks on key landing pages, wire Clarity/DOM conversion event tracking (`tel`, `WhatsApp`, `email`, enquiry, brochure), add `/thank-you` conversion confirmation route & sticky mobile Call/WhatsApp accessibility | **High** | Medium |
 | **P2** | Strategy Docs | Produce complete `/seo/*` CSV/Markdown playbook deliverables & run final multi-template mobile Lighthouse QA (`>= 90` target across Perf, A11y, BP, SEO) | **High** | Low |
 

@@ -2,14 +2,14 @@ import React from 'react';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import LocationServicePageView from '@/components/locations/LocationServicePageView';
-import { getWave1Page, WAVE1_QATAR_ROUTES } from '@/lib/data/locations';
+import { getWave1Page, WAVE1_GCC_ROUTES } from '@/lib/data/locations';
 import { SITE_URL } from '@/lib/seo/company';
 
-interface QatarPageProps {
+interface GCCPageProps {
   params: Promise<{ service: string }> | { service: string };
 }
 
-async function resolveQatarParams(params: QatarPageProps['params']) {
+async function resolveGCCParams(params: GCCPageProps['params']) {
   const resolved = await Promise.resolve(params);
   return {
     service: resolved?.service || '',
@@ -17,16 +17,16 @@ async function resolveQatarParams(params: QatarPageProps['params']) {
 }
 
 export async function generateStaticParams() {
-  return WAVE1_QATAR_ROUTES;
+  return WAVE1_GCC_ROUTES;
 }
 
 export const dynamicParams = false;
 export const dynamic = 'force-static';
 export const revalidate = 3600;
 
-export async function generateMetadata({ params }: QatarPageProps): Promise<Metadata> {
-  const { service } = await resolveQatarParams(params);
-  const page = getWave1Page('qatar', service);
+export async function generateMetadata({ params }: GCCPageProps): Promise<Metadata> {
+  const { service } = await resolveGCCParams(params);
+  const page = getWave1Page('gcc', service);
   if (!page || page.isUae) {
     return { title: 'Service Not Found | Vision Energy' };
   }
@@ -59,9 +59,9 @@ export async function generateMetadata({ params }: QatarPageProps): Promise<Meta
   };
 }
 
-export default async function QatarServicePage({ params }: QatarPageProps) {
-  const { service } = await resolveQatarParams(params);
-  const page = getWave1Page('qatar', service);
+export default async function GCCServicePage({ params }: GCCPageProps) {
+  const { service } = await resolveGCCParams(params);
+  const page = getWave1Page('gcc', service);
   if (!page || page.isUae) {
     notFound();
   }

@@ -8,7 +8,7 @@ import { COMPANY_FACTS, SITE_URL } from '@/lib/seo/company';
 export const metadata: Metadata = {
   title: 'Enquiry Received | Vision Energy International',
   description:
-    'Thank you for your engineering or product enquiry with Vision Energy International across the UAE and Qatar.',
+    'Thank you for your engineering or product enquiry with Vision Energy International across the UAE and GCC.',
   alternates: {
     canonical: `${SITE_URL}/thank-you`,
   },
@@ -44,7 +44,7 @@ export default async function ThankYouPage({
             Thank You for Contacting Vision Energy
           </h1>
           <p className="text-sm text-[#A9B4C0] leading-relaxed">
-            Your project details have been logged for our technical desk serving Dubai, Abu Dhabi, Ras Al Khaimah, the wider UAE, and Qatar.
+            Your project details have been logged for our technical desk serving Dubai, Abu Dhabi, Ras Al Khaimah, the wider UAE, and GCC.
           </p>
         </div>
 

@@ -12,7 +12,7 @@
   - `/blog/conventional-mesh-vs-ese-lightning-protection`
   - `/blog/earthing-and-grounding-fundamentals-high-resistivity-soil`
   - `/blog/transient-overvoltage-protection-surge-arrester-placement`
-- **UAE & Qatar Geographic Spokes:** All 8 Wave 1 pages (`/uae/dubai/*`, `/uae/abu-dhabi/*`, `/uae/ras-al-khaimah/*`, `/qatar/*`).
+- **UAE & GCC Geographic Spokes:** All 8 Wave 1 pages (`/uae/dubai/*`, `/uae/abu-dhabi/*`, `/uae/ras-al-khaimah/*`, `/gcc/*`).
 
 ---
 

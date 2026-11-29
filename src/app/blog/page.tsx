@@ -7,13 +7,13 @@ import { ArrowRight, ChevronRight } from "lucide-react";
 export const metadata = {
   title: 'Engineering Blog & Technical Guides UAE | Vision Energy',
   description:
-    'Technical guides on IEC 62305 lightning protection, BS 7430 earthing in UAE soil, SPD surge coordination & approvals for UAE and Qatar projects.',
+    'Technical guides on IEC 62305 lightning protection, BS 7430 earthing in UAE soil, SPD surge coordination & approvals for UAE and GCC projects.',
   keywords: [
     'Lightning Protection Guide UAE',
     'Earthing Soil Resistivity Dubai',
     'IEC 62305 Compliance UAE',
     'ESE vs Conventional Lightning Protection',
-    'Vision Energy Blog Qatar UAE',
+    'Vision Energy Blog GCC UAE',
   ],
   alternates: {
     canonical: 'https://www.visionenergyme.com/blog',
@@ -21,7 +21,7 @@ export const metadata = {
   openGraph: {
     title: 'Engineering Blog & Technical Guides UAE | Vision Energy',
     description:
-      'Technical guides on IEC 62305 lightning protection, BS 7430 earthing, and electrical codes across UAE & Qatar.',
+      'Technical guides on IEC 62305 lightning protection, BS 7430 earthing, and electrical codes across UAE & GCC.',
     url: 'https://www.visionenergyme.com/blog',
     type: 'website',
   },
@@ -54,7 +54,7 @@ export default async function BlogPage() {
 
         {/* Description */}
         <p className="text-base lg:text-[18px] text-[#A9B4C0] leading-[1.65] max-w-[60ch]">
-          Knowledge base articles on international electrical codes, lightning risk mitigation, and earthing system design for UAE and Qatar projects.
+          Knowledge base articles on international electrical codes, lightning risk mitigation, and earthing system design for UAE and GCC projects.
         </p>
 
         {/* Cross-links & Count Meta Line */}

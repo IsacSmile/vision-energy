@@ -10,24 +10,24 @@ import FinalCTA from '@/components/home/FinalCTA';
 import Reveal from '@/components/ui/Reveal';
 
 export const metadata = {
-  title: 'Engineering & MEP Services UAE & Qatar | Vision Energy',
+  title: 'Engineering & MEP Services UAE & GCC | Vision Energy',
   description:
-    'Lightning protection installation, earthing & grounding design, soil resistivity testing, and certified MEP manpower in UAE & Qatar.',
+    'Lightning protection installation, earthing & grounding design, soil resistivity testing, and certified MEP manpower in UAE & GCC.',
   keywords: [
     'Lightning Protection Installation UAE',
     'Earthing System Design Dubai',
     'Earthing Contractor Abu Dhabi',
     'Soil Resistivity Testing UAE',
-    'Engineering Manpower Supply UAE & Qatar',
+    'Engineering Manpower Supply UAE & GCC',
     'Surge Protection Installation UAE',
   ],
   alternates: {
     canonical: 'https://www.visionenergyme.com/services',
   },
   openGraph: {
-    title: 'Engineering & MEP Services UAE & Qatar | Vision Energy',
+    title: 'Engineering & MEP Services UAE & GCC | Vision Energy',
     description:
-      'Lightning protection installation, earthing design, soil resistivity testing, and certified MEP manpower across Dubai, Abu Dhabi, RAK & Qatar.',
+      'Lightning protection installation, earthing design, soil resistivity testing, and certified MEP manpower across Dubai, Abu Dhabi, RAK & GCC.',
     url: 'https://www.visionenergyme.com/services',
     type: 'website',
     images: [
@@ -35,15 +35,15 @@ export const metadata = {
         url: 'https://www.visionenergyme.com/images/products-collage-banner.jpg',
         width: 1200,
         height: 630,
-        alt: 'Vision Energy Engineering Services UAE & Qatar',
+        alt: 'Vision Energy Engineering Services UAE & GCC',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Engineering & MEP Services UAE & Qatar | Vision Energy',
+    title: 'Engineering & MEP Services UAE & GCC | Vision Energy',
     description:
-      'Lightning protection, earthing networks, soil testing & certified MEP manpower across UAE & Qatar.',
+      'Lightning protection, earthing networks, soil testing & certified MEP manpower across UAE & GCC.',
     images: ['https://www.visionenergyme.com/images/products-collage-banner.jpg'],
   },
 };
@@ -173,7 +173,7 @@ export default async function ServicesListingPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-white/90 max-w-2xl leading-relaxed drop-shadow">
-                Beyond supply, we help deliver results. From product selection and technical coordination to installation guidance and after-sales support, our team keeps your project moving across the UAE &amp; Qatar.
+                Beyond supply, we help deliver results. From product selection and technical coordination to installation guidance and after-sales support, our team keeps your project moving across the UAE &amp; GCC.
               </p>
             </div>
           </div>
@@ -192,17 +192,17 @@ export default async function ServicesListingPage() {
               ))}
             </ol>
 
-            {/* Regional Delivery Coverage Links (UAE Primary & Qatar Secondary) */}
+            {/* Regional Delivery Coverage Links (UAE Primary & GCC Secondary) */}
             <nav
               aria-label="Regional engineering service coverage"
               className="mt-12 p-6 rounded-2xl bg-[#0D1117] border border-white/10 space-y-4"
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <h3 className="text-sm sm:text-base font-bold text-white">
-                  Regional Engineering Coverage: UAE &amp; Qatar
+                  Regional Engineering Coverage: UAE &amp; GCC
                 </h3>
                 <span className="text-xs text-[#A9B4C0]">
-                  Ras Al Khaimah HQ · Dubai &amp; Abu Dhabi Branches · Qatar Supply
+                  Ras Al Khaimah HQ · Dubai &amp; Abu Dhabi Branches · GCC Supply
                 </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-semibold">
@@ -224,11 +224,11 @@ export default async function ServicesListingPage() {
                 <Link href="/uae/ras-al-khaimah/earthing-grounding" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
                   Ras Al Khaimah Earthing →
                 </Link>
-                <Link href="/qatar/lightning-protection" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-[#8DC63F] transition-colors">
-                  Qatar Lightning Supply →
+                <Link href="/gcc/lightning-protection" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-[#8DC63F] transition-colors">
+                  GCC Lightning Supply →
                 </Link>
-                <Link href="/qatar/earthing-grounding" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-[#8DC63F] transition-colors">
-                  Qatar Earthing &amp; SPDs →
+                <Link href="/gcc/earthing-grounding" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-[#8DC63F] transition-colors">
+                  GCC Earthing &amp; SPDs →
                 </Link>
               </div>
             </nav>

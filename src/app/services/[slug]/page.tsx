@@ -144,7 +144,7 @@ export async function generateMetadata({ params }: ServiceDetailPageProps) {
         `${standardPage.badgeLabel} Dubai`,
         'Earthing Systems Dubai',
         'Earthing Contractor Abu Dhabi',
-        'Grounding Networks UAE & Qatar',
+        'Grounding Networks UAE & GCC',
         'Soil Resistivity Testing UAE',
       ],
       alternates: {
@@ -160,7 +160,7 @@ export async function generateMetadata({ params }: ServiceDetailPageProps) {
             url: "https://www.visionenergyme.com/images/products-collage-banner.jpg",
             width: 1200,
             height: 630,
-            alt: `${standardPage.title} UAE & Qatar`,
+            alt: `${standardPage.title} UAE & GCC`,
           },
         ],
       },
@@ -187,13 +187,13 @@ export async function generateMetadata({ params }: ServiceDetailPageProps) {
     pageTitle = "Lightning Protection Installation UAE | Vision Energy";
     pageDesc = fitServiceMeta(
       content.heroLead ||
-        "External lightning protection installation in Dubai, Abu Dhabi, RAK, UAE & Qatar. Conventional & ESE systems aligned with IEC 62305.",
+        "External lightning protection installation in Dubai, Abu Dhabi, RAK, UAE & GCC. Conventional & ESE systems aligned with IEC 62305.",
       155
     );
   } else if (slug === "manpower-supply" || slug === "specialist-engineering-manpower-supply") {
     pageTitle = "Engineering & MEP Manpower Supply UAE | Vision Energy";
     pageDesc = fitServiceMeta(
-      "Certified MEP technicians, electrical engineers, and earthing specialists across Dubai, Abu Dhabi, Ras Al Khaimah, UAE & Qatar.",
+      "Certified MEP technicians, electrical engineers, and earthing specialists across Dubai, Abu Dhabi, Ras Al Khaimah, UAE & GCC.",
       155
     );
   }
@@ -205,7 +205,7 @@ export async function generateMetadata({ params }: ServiceDetailPageProps) {
       service.title,
       `${service.title} Dubai`,
       `${service.title} UAE`,
-      `${service.title} Qatar`,
+      `${service.title} GCC`,
       "Lightning Protection Dubai",
       "Engineering Contractor UAE",
       "MEP Specialist UAE",
@@ -223,7 +223,7 @@ export async function generateMetadata({ params }: ServiceDetailPageProps) {
           url: "https://www.visionenergyme.com/images/products-collage-banner.jpg",
           width: 1200,
           height: 630,
-          alt: `${service.title} UAE & Qatar`,
+          alt: `${service.title} UAE & GCC`,
         },
       ],
     },
@@ -265,7 +265,7 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
         { "@type": "City", name: "Abu Dhabi" },
         { "@type": "City", name: "Ras Al Khaimah" },
         { "@type": "Country", name: "United Arab Emirates" },
-        { "@type": "Country", name: "Qatar" },
+        { "@type": "Country", name: "GCC" },
       ],
       serviceType: "Specialist Electrical & Earthing Engineering",
     };
@@ -327,7 +327,7 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
       { "@type": "City", name: "Abu Dhabi" },
       { "@type": "City", name: "Ras Al Khaimah" },
       { "@type": "Country", name: "United Arab Emirates" },
-      { "@type": "Country", name: "Qatar" },
+      { "@type": "Country", name: "GCC" },
     ],
     serviceType: "Engineering & Technical Services",
   };
