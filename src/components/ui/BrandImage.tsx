@@ -23,6 +23,13 @@ const LOGO_SIZE_CLASSES: Record<BrandLogoSize, string> = {
   lg: 'w-40 sm:w-52 max-w-[62%]',
 };
 
+const LOGO_IMAGE_SIZES: Record<BrandLogoSize, string> = {
+  xs: '56px',
+  sm: '(max-width: 640px) 96px, 112px',
+  md: '(max-width: 640px) 128px, 160px',
+  lg: '(max-width: 640px) 160px, 208px',
+};
+
 /**
  * Centered Vision Energy International brand logo backdrop used while images or routes load.
  */
@@ -47,6 +54,7 @@ export function BrandLogoPlaceholder({
       : 'bg-slate-200 dark:bg-white/10';
 
   const logoWidthClass = LOGO_SIZE_CLASSES[logoSize];
+  const logoImgSizes = LOGO_IMAGE_SIZES[logoSize];
   const showProgressBar = logoSize !== 'xs';
 
   return (
@@ -84,9 +92,9 @@ export function BrandLogoPlaceholder({
             alt=""
             width={490}
             height={188}
-            sizes="(max-width: 640px) 180px, (max-width: 1024px) 240px, 320px"
+            sizes={logoImgSizes}
             quality={75}
-            loading="eager"
+            loading="lazy"
             className={`${logoWidthClass} h-auto object-contain opacity-90 drop-shadow-sm`}
           />
         ) : surface === 'light' ? (
@@ -95,9 +103,9 @@ export function BrandLogoPlaceholder({
             alt=""
             width={490}
             height={188}
-            sizes="(max-width: 640px) 180px, (max-width: 1024px) 240px, 320px"
+            sizes={logoImgSizes}
             quality={75}
-            loading="eager"
+            loading="lazy"
             className={`${logoWidthClass} h-auto object-contain opacity-90`}
           />
         ) : (
@@ -107,9 +115,9 @@ export function BrandLogoPlaceholder({
               alt=""
               width={490}
               height={188}
-              sizes="(max-width: 640px) 180px, (max-width: 1024px) 240px, 320px"
+              sizes={logoImgSizes}
               quality={75}
-              loading="eager"
+              loading="lazy"
               className={`dark-theme-logo ${logoWidthClass} h-auto object-contain opacity-90 drop-shadow-sm`}
             />
             <Image
@@ -117,9 +125,9 @@ export function BrandLogoPlaceholder({
               alt=""
               width={490}
               height={188}
-              sizes="(max-width: 640px) 180px, (max-width: 1024px) 240px, 320px"
+              sizes={logoImgSizes}
               quality={75}
-              loading="eager"
+              loading="lazy"
               className={`light-theme-logo ${logoWidthClass} h-auto object-contain opacity-90`}
             />
           </>
@@ -222,7 +230,7 @@ export default function BrandImage({
       <BrandLogoPlaceholder
         surface={surface}
         logoSize={logoSize}
-        animate={!hasError}
+        animate={showPlaceholder && !hasError}
         className={`absolute inset-0 z-[5] pointer-events-none transition-opacity duration-500 ease-out motion-reduce:transition-none ${
           showPlaceholder ? 'opacity-100' : 'opacity-0'
         }`}

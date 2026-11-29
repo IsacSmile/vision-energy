@@ -190,7 +190,7 @@ export default function EnquiryModal() {
             {/* Action Bar */}
             <div className="pt-1 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-sm mx-auto">
               <a
-                href={`tel:${dictionary.company.primaryPhone}`}
+                href={dictionary.company.primaryPhoneHref}
                 className="w-full sm:flex-1 h-11 px-4 bg-[#0D1117] hover:bg-white/5 border border-[#1F2937] text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-2 active-press"
               >
                 <Phone className="w-3.5 h-3.5 text-[#8DC63F]" />

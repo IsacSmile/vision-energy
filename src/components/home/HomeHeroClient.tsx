@@ -273,19 +273,27 @@ export default function HomeHeroClient() {
   const touchStartX = useRef<number | null>(null);
   const touchEndX = useRef<number | null>(null);
   const tabsRailRef = useRef<HTMLDivElement>(null);
+  const hasInteractedSlideRef = useRef(false);
 
   const totalSlides = HERO_SLIDES.length;
   const isPaused = isHovered;
 
   // Keep active category pill centered horizontally on mobile one-line rail without vertical scroll
   useEffect(() => {
-    const rail = tabsRailRef.current;
-    if (!rail || rail.scrollWidth <= rail.clientWidth) return;
-    const activeTab = rail.querySelector<HTMLElement>(`[data-slide-index="${currentSlide}"]`);
-    if (!activeTab) return;
+    if (currentSlide === 0 && !hasInteractedSlideRef.current) return;
+    hasInteractedSlideRef.current = true;
 
-    const targetLeft = activeTab.offsetLeft - rail.clientWidth / 2 + activeTab.clientWidth / 2;
-    rail.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+    const rafId = window.requestAnimationFrame(() => {
+      const rail = tabsRailRef.current;
+      if (!rail || rail.scrollWidth <= rail.clientWidth) return;
+      const activeTab = rail.querySelector<HTMLElement>(`[data-slide-index="${currentSlide}"]`);
+      if (!activeTab) return;
+
+      const targetLeft = activeTab.offsetLeft - rail.clientWidth / 2 + activeTab.clientWidth / 2;
+      rail.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+    });
+
+    return () => window.cancelAnimationFrame(rafId);
   }, [currentSlide]);
 
   const updateSlide = useCallback(
@@ -466,7 +474,7 @@ export default function HomeHeroClient() {
                 <div className="w-full h-1 rounded-full bg-white/20 overflow-hidden relative">
                   <div
                     key={`mobile-progress-${idx}-${currentSlide}-${isPaused ? 'paused' : 'run'}`}
-                    className="h-full bg-[#8DC63F] rounded-full origin-left will-change-transform"
+                    className={`h-full bg-[#8DC63F] rounded-full origin-left ${isSelected ? 'will-change-transform' : ''}`}
                     style={{
                       transform: isPassed ? 'scaleX(1)' : isSelected ? undefined : 'scaleX(0)',
                       animation:
@@ -540,6 +548,7 @@ export default function HomeHeroClient() {
           <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-4 w-full sm:w-auto">
               <Link
                 href={activeSlide.ctaLink}
+                prefetch={false}
                 className="flex-auto sm:flex-none min-w-0 inline-flex items-center justify-center gap-1.5 sm:gap-2 h-[44px] sm:h-[48px] px-3 sm:px-6 rounded-xl bg-[#8DC63F] hover:bg-[#9BD34E] text-[#07111E] text-[11.5px] min-[390px]:text-[12.5px] sm:text-sm font-bold shadow-[0_10px_28px_rgba(141,198,63,0.35)] hover:shadow-[0_12px_32px_rgba(141,198,63,0.5)] transition-all active:scale-[0.98] whitespace-nowrap"
               >
                 <span>{activeSlide.ctaText}</span>

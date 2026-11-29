@@ -47,7 +47,7 @@ export default function ServiceCTAGroup({
           <LightningButton
             variant="secondary"
             size={compact ? 'sm' : 'md'}
-            href={`tel:${dictionary.company.primaryPhone}`}
+            href={dictionary.company.primaryPhoneHref}
             fullWidth
             iconLeft={<Phone className="w-4 h-4 text-[#8DC63F]" />}
           >

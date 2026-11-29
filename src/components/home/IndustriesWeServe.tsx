@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import '@/app/expertise/expertise.css';
 
 function CommercialIcon({ className = 'w-5 h-5' }: { className?: string }) {
   return (
@@ -173,12 +172,12 @@ export default function IndustriesWeServe() {
             return (
               <div
                 key={sector.name}
-                className={`expertise-card ${isBlue ? 'accent-blue' : ''} group p-4 sm:p-5 flex flex-col justify-between gap-4 h-full`}
+                className={`sector-card ${isBlue ? 'accent-blue' : ''} group p-4 sm:p-5 flex flex-col justify-between gap-4 h-full`}
               >
                 <div className="flex items-center justify-between gap-2">
                   <div
-                    className={`expertise-icon-tile ${
-                      isBlue ? 'expertise-icon-tile-blue' : 'expertise-icon-tile-green'
+                    className={`sector-icon-tile ${
+                      isBlue ? 'sector-icon-tile-blue' : 'sector-icon-tile-green'
                     } w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
                       isBlue
                         ? 'bg-[#0B65B3]/10 text-[#0B65B3] dark:bg-[#0B65B3]/20 dark:text-[#60A5FA]'

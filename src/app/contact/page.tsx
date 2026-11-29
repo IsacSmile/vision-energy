@@ -70,7 +70,7 @@ export default function ContactPage() {
 
             {/* Tappable Card 1: Call Primary */}
             <a
-              href={`tel:${dictionary.company.primaryPhone}`}
+              href={dictionary.company.primaryPhoneHref}
               className="w-full bg-[#0D1117] border border-white/10 hover:border-[#8DC63F] p-4 rounded-xl flex items-center justify-between transition-all active:scale-[0.98] group shadow-lg"
             >
               <div className="flex items-center gap-3">
@@ -89,7 +89,7 @@ export default function ContactPage() {
 
             {/* Tappable Card 2: Call Secondary */}
             <a
-              href={`tel:${dictionary.company.secondaryPhone}`}
+              href={dictionary.company.secondaryPhoneHref}
               className="w-full bg-[#0D1117] border border-white/10 hover:border-[#0B65B3] p-4 rounded-xl flex items-center justify-between transition-all active:scale-[0.98] group shadow-lg"
             >
               <div className="flex items-center gap-3">

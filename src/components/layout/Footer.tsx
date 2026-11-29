@@ -120,7 +120,7 @@ export default function Footer({ services = [] }: FooterProps) {
                 alt="VISION ENERGY INTERNATIONAL"
                 width={320}
                 height={123}
-                sizes="(max-width: 640px) 240px, 320px"
+                sizes="(max-width: 640px) 240px, 270px"
                 quality={80}
                 className="w-[240px] sm:w-[270px] h-auto max-h-[110px] object-contain"
               />
@@ -275,7 +275,7 @@ export default function Footer({ services = [] }: FooterProps) {
                 <div className="flex items-center gap-2.5">
                   <Phone className="w-4 h-4 text-[#8DC63F] shrink-0" />
                   <a
-                    href={`tel:${dictionary.company.primaryPhone}`}
+                    href={dictionary.company.primaryPhoneHref}
                     className="hover:!text-[#8DC63F] !text-white/90 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#8DC63F] rounded"
                   >
                     {dictionary.company.primaryPhone}
@@ -285,7 +285,7 @@ export default function Footer({ services = [] }: FooterProps) {
                 <div className="flex items-center gap-2.5">
                   <Phone className="w-4 h-4 text-[#8DC63F] shrink-0" />
                   <a
-                    href={`tel:${dictionary.company.secondaryPhone}`}
+                    href={dictionary.company.secondaryPhoneHref}
                     className="hover:!text-[#8DC63F] !text-white/90 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#8DC63F] rounded"
                   >
                     {dictionary.company.secondaryPhone}

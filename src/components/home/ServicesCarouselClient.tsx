@@ -192,8 +192,12 @@ export default function ServicesCarouselClient({
     const el = scrollRef.current;
     if (!el) return;
 
+    const desktopQuery = window.matchMedia('(min-width: 768px)');
     let ticking = false;
+    let rafId = 0;
+
     const throttledCheckScroll = () => {
+      if (desktopQuery.matches) return;
       if (!ticking) {
         requestAnimationFrame(() => {
           checkScroll();
@@ -203,16 +207,17 @@ export default function ServicesCarouselClient({
       }
     };
 
-    // Defer initial measurement after paint to avoid forced reflow
-    const rafId = requestAnimationFrame(() => {
-      checkScroll();
-    });
+    if (!desktopQuery.matches) {
+      rafId = requestAnimationFrame(() => {
+        checkScroll();
+      });
+    }
 
     el.addEventListener('scroll', throttledCheckScroll, { passive: true });
     window.addEventListener('resize', throttledCheckScroll, { passive: true });
 
     return () => {
-      cancelAnimationFrame(rafId);
+      if (rafId) cancelAnimationFrame(rafId);
       el.removeEventListener('scroll', throttledCheckScroll);
       window.removeEventListener('resize', throttledCheckScroll);
     };
@@ -307,6 +312,7 @@ export default function ServicesCarouselClient({
           <div className="flex items-center gap-4 shrink-0 self-start lg:self-end">
             <Link
               href="/services"
+              prefetch={false}
               className="inline-flex items-center gap-2 text-sm font-semibold text-[#8DC63F] hover:text-white transition-colors group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 py-0.5"
             >
               <span>View all services ({totalServicesCount})</span>
@@ -388,7 +394,7 @@ export default function ServicesCarouselClient({
                           src={service.image.url}
                           alt={service.image.alt}
                           fill
-                          surface="auto"
+                          surface="dark"
                           logoSize="md"
                           className="object-cover object-center"
                           sizes="(max-width: 767px) 85vw, (max-width: 1023px) 48vw, 24vw"

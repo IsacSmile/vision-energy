@@ -21,22 +21,15 @@ export default function SmoothScroll({ children }: SmoothScrollProps) {
     }
 
     let isMounted = true;
-    let tickerHandler: any = null;
 
-    // Asynchronously import Lenis and GSAP when the main thread is idle
     const initLenis = async () => {
+      if (!isMounted || lenisRef.current) return;
       try {
-        const [{ default: Lenis }, { default: gsap }, { ScrollTrigger }] = await Promise.all([
-          import('lenis'),
-          import('gsap'),
-          import('gsap/ScrollTrigger'),
-        ]);
+        const { default: Lenis } = await import('lenis');
+        if (!isMounted || lenisRef.current) return;
 
-        if (!isMounted) return;
-
-        gsap.registerPlugin(ScrollTrigger);
-
-        const lenis = new Lenis({
+        lenisRef.current = new Lenis({
+          autoRaf: true,
           duration: 1.1,
           easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
           orientation: 'vertical',
@@ -44,36 +37,19 @@ export default function SmoothScroll({ children }: SmoothScrollProps) {
           smoothWheel: true,
           wheelMultiplier: 0.95,
         });
-
-        lenisRef.current = lenis;
-
-        lenis.on('scroll', ScrollTrigger.update);
-
-        tickerHandler = (time: number) => {
-          lenis.raf(time * 1000);
-        };
-
-        gsap.ticker.add(tickerHandler);
-        gsap.ticker.lagSmoothing(0);
       } catch (err) {
         console.warn('SmoothScroll initialization deferred or skipped:', err);
       }
     };
 
-    if ('requestIdleCallback' in window) {
-      (window as any).requestIdleCallback(initLenis, { timeout: 2000 });
-    } else {
-      setTimeout(initLenis, 1000);
-    }
+    window.addEventListener('wheel', initLenis, { once: true, passive: true });
 
     return () => {
       isMounted = false;
+      window.removeEventListener('wheel', initLenis);
       if (lenisRef.current) {
         lenisRef.current.destroy();
         lenisRef.current = null;
-      }
-      if (tickerHandler) {
-        import('gsap').then(({ default: gsap }) => gsap.ticker.remove(tickerHandler)).catch(() => {});
       }
     };
   }, []);

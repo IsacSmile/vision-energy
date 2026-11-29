@@ -89,7 +89,6 @@ export default function Reveal({
     transitionDelay: `${calculatedDelay}ms`,
     opacity: isVisible ? 1 : 0,
     transform: isVisible ? 'translateY(0)' : 'translateY(16px)',
-    willChange: 'opacity, transform',
   };
 
   return React.createElement(

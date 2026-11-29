@@ -311,7 +311,7 @@ export default function Header() {
               alt="VISION ENERGY INTERNATIONAL UAE"
               width={490}
               height={188}
-              sizes="(max-width: 640px) 180px, (max-width: 1024px) 240px, 320px"
+              sizes="(max-width: 640px) 196px, (max-width: 1024px) 238px, 260px"
               quality={75}
               className="dark-theme-logo h-[75px] sm:h-[84px] lg:h-[91px] xl:h-[96px] w-auto max-h-[98px] object-contain transition-transform group-hover:scale-105"
             />
@@ -321,10 +321,10 @@ export default function Header() {
               alt="VISION ENERGY INTERNATIONAL UAE"
               width={490}
               height={188}
-              sizes="(max-width: 640px) 180px, (max-width: 1024px) 240px, 320px"
+              sizes="(max-width: 640px) 196px, (max-width: 1024px) 238px, 260px"
               quality={75}
+              loading="eager"
               className="light-theme-logo h-[75px] sm:h-[84px] lg:h-[91px] xl:h-[96px] w-auto max-h-[98px] object-contain transition-transform group-hover:scale-105"
-              priority
             />
           </Link>
 
@@ -336,6 +336,7 @@ export default function Header() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  prefetch={false}
                   className={`px-3.5 py-2 text-sm font-semibold rounded-lg whitespace-nowrap transition-colors active-press ${
                     isActive
                       ? 'text-[#8DC63F] bg-[#0B65B3]/20 border border-[#0B65B3]/40'
@@ -354,7 +355,7 @@ export default function Header() {
             <LightningButton
               variant="primary"
               size="md"
-              href={`tel:${dictionary.company.primaryPhone}`}
+              href={dictionary.company.primaryPhoneHref}
               iconLeft={<FaPhoneIcon className="w-4 h-4 text-[#8DC63F]" />}
               id="header-call-button"
             >
@@ -367,7 +368,7 @@ export default function Header() {
             <ThemeToggle id="header-theme-toggle-mobile" />
 
             <a
-              href={`tel:${dictionary.company.primaryPhone}`}
+              href={dictionary.company.primaryPhoneHref}
               data-preserve-contrast="true"
               className="w-[44px] h-[44px] flex items-center justify-center rounded-xl bg-[#0B65B3] hover:bg-[#095292] border border-[#8DC63F]/50 hover:border-[#8DC63F] hover:shadow-[0_0_16px_rgba(141,198,63,0.4)] focus-visible:ring-2 focus-visible:ring-[#8DC63F] active-press shadow-md transition-all"
               aria-label="Call Vision Energy"
@@ -439,6 +440,7 @@ export default function Header() {
                 <Link
                   ref={idx === 0 ? firstLinkRef : undefined}
                   href={link.href}
+                  prefetch={false}
                   onClick={() => setMobileMenuOpen(false)}
                   className={`w-full py-2.5 flex items-center gap-3 text-[26px] font-semibold leading-tight text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded-lg ${
                     isActive ? 'text-[#8DC63F]' : 'text-white/90 hover:text-white'
@@ -467,7 +469,7 @@ export default function Header() {
             <LightningButton
               variant="secondary"
               size="md"
-              href={`tel:${dictionary.company.primaryPhone}`}
+              href={dictionary.company.primaryPhoneHref}
               onClick={() => setMobileMenuOpen(false)}
               iconLeft={<FaPhoneIcon className="w-3.5 h-3.5 text-[#8DC63F]" />}
               fullWidth

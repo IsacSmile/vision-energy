@@ -72,7 +72,7 @@ export default function ServiceDetailClient({ service }: ServiceDetailProps) {
             <h3 className="text-base font-bold text-white">Need Urgent Service or Engineering Quote?</h3>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
               <a
-                href={`tel:${dictionary.company.primaryPhone}`}
+                href={dictionary.company.primaryPhoneHref}
                 className="w-full sm:w-auto h-12 min-h-[48px] px-6 bg-white text-[#050608] font-bold text-sm rounded-xl flex items-center justify-center gap-2 active-press"
               >
                 <Phone className="w-4 h-4 text-[#0B65B3]" />
@@ -186,7 +186,7 @@ export default function ServiceDetailClient({ service }: ServiceDetailProps) {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <a
-              href={`tel:${dictionary.company.primaryPhone}`}
+              href={dictionary.company.primaryPhoneHref}
               className="w-full sm:w-auto h-12 px-8 bg-white text-[#050608] font-bold text-sm rounded-full hover:bg-gray-100 transition-all flex items-center justify-center gap-2 pill-glow active-press"
             >
               <Phone className="w-4 h-4 text-[#0B65B3]" />

@@ -31,22 +31,23 @@ const PARTNER_LOGOS: Partner[] = [
 
 const PARTNER_TRACK = [...PARTNER_LOGOS, ...PARTNER_LOGOS];
 
-function PartnerLogoItem({ partner }: { partner: Partner }) {
+function PartnerLogoItem({ partner, decorative = false }: { partner: Partner; decorative?: boolean }) {
   const [imgSrc, setImgSrc] = useState(partner.src);
   const [hasFailed, setHasFailed] = useState(false);
 
   return (
     <div
+      aria-hidden={decorative || undefined}
       className="partner-logo-card h-[68px] sm:h-[82px] lg:h-[104px] px-5 sm:px-7 lg:px-10 py-2.5 sm:py-3.5 rounded-xl sm:rounded-2xl bg-white border border-[#D4AF37]/35 hover:border-[#D4AF37]/70 flex items-center justify-center shrink-0 shadow-sm hover:scale-105 hover:shadow-md transition-all duration-300 select-none"
-      title={partner.name}
+      title={decorative ? undefined : partner.name}
     >
       {!hasFailed ? (
         <Image
           src={imgSrc}
-          alt={partner.name}
-          width={240}
-          height={92}
-          sizes="(max-width: 640px) 140px, (max-width: 1024px) 190px, 240px"
+          alt={decorative ? '' : partner.name}
+          width={235}
+          height={90}
+          sizes="(max-width: 640px) 140px, (max-width: 1024px) 190px, 235px"
           loading="lazy"
           onError={() => {
             if (imgSrc.endsWith('.webp')) {
@@ -81,12 +82,13 @@ export default function OurPartners() {
 
             {/* Track: Continuous Auto-Scrolling Marquee - Clear without dark edge overlays */}
             <div className="relative w-full flex-1 overflow-hidden py-4 sm:py-5 md:py-6 lg:py-7">
-              {/* Infinite Moving Loop Track */}
+              {/* Infinite Moving Loop Track (2 copies = 32 items for -50% seamless loop) */}
               <div className="animate-marquee flex items-center gap-4 sm:gap-7 lg:gap-9 pl-3 sm:pl-8">
-                {[...PARTNER_TRACK, ...PARTNER_TRACK].map((partner, idx) => (
+                {PARTNER_TRACK.map((partner, idx) => (
                   <PartnerLogoItem
                     key={`${partner.id}-${idx}`}
                     partner={partner}
+                    decorative={idx >= PARTNER_LOGOS.length}
                   />
                 ))}
               </div>

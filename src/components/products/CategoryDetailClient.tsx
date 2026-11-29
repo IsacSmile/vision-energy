@@ -95,7 +95,7 @@ export default function CategoryDetailClient({
             <h3 className="text-base font-bold text-white">Require Pricing or Submittals for [{category.code}]?</h3>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
               <a
-                href={`tel:${dictionary.company.primaryPhone}`}
+                href={dictionary.company.primaryPhoneHref}
                 className="w-full sm:w-auto h-12 min-h-[48px] px-6 bg-[#0B65B3]/15 hover:bg-[#0B65B3] border-2 border-[#0B65B3] hover:border-[#8DC63F] text-white font-bold text-sm rounded-xl flex items-center justify-center gap-2 transition-all active-press"
               >
                 <Phone className="w-4 h-4 text-[#8DC63F]" />
@@ -148,7 +148,7 @@ export default function CategoryDetailClient({
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <a
-              href={`tel:${dictionary.company.primaryPhone}`}
+              href={dictionary.company.primaryPhoneHref}
               className="w-full sm:w-auto h-12 px-8 bg-[#0B65B3]/15 hover:bg-[#0B65B3] border-2 border-[#0B65B3] hover:border-[#8DC63F] text-white font-bold text-sm rounded-full transition-all flex items-center justify-center gap-2 active-press"
             >
               <Phone className="w-4 h-4 text-[#8DC63F]" />

@@ -23,11 +23,14 @@ export default function FinalCTA({
 
   useEffect(() => {
     const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const rafId = window.requestAnimationFrame(() => setPrefersReducedMotion(mediaQuery.matches));
+    let rafId = 0;
+    if (mediaQuery.matches) {
+      rafId = window.requestAnimationFrame(() => setPrefersReducedMotion(true));
+    }
     const handleChange = (e: MediaQueryListEvent) => setPrefersReducedMotion(e.matches);
     mediaQuery.addEventListener('change', handleChange);
     return () => {
-      window.cancelAnimationFrame(rafId);
+      if (rafId) window.cancelAnimationFrame(rafId);
       mediaQuery.removeEventListener('change', handleChange);
     };
   }, []);
@@ -104,17 +107,6 @@ export default function FinalCTA({
       <span className="sr-only" role="status" aria-live="polite">
         {liveAnnouncement}
       </span>
-
-      <style jsx global>{`
-        @keyframes glowDrift {
-          0% {
-            transform: translate(0, 0);
-          }
-          100% {
-            transform: translate(-40px, 40px);
-          }
-        }
-      `}</style>
 
       <div className="max-w-[80rem] mx-auto px-5 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 lg:gap-x-24 items-start">

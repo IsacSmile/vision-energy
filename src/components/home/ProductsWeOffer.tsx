@@ -78,7 +78,7 @@ export default function ProductsWeOffer() {
           alt="Vision Energy Certified Engineering Supplies"
           fill
           loading="lazy"
-          quality={85}
+          quality={75}
           sizes="100vw"
           className={`object-cover object-center transition-all duration-700 ease-out ${
             isHovered
@@ -162,6 +162,7 @@ export default function ProductsWeOffer() {
         <Reveal staggerIndex={2}>
           <Link
             href="/products"
+            prefetch={false}
             className="inline-flex items-center justify-center gap-3 px-8 sm:px-10 py-4 sm:py-4.5 rounded-full bg-[#0B65B3] hover:bg-[#0c72ca] text-white font-bold text-base sm:text-lg shadow-[0_12px_32px_rgba(0,0,0,0.7)] hover:shadow-[0_12px_32px_rgba(141,198,63,0.35)] border border-white/25 hover:border-[#8DC63F] transition-all duration-300 group hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
           >
             <span>Explore Our Products</span>

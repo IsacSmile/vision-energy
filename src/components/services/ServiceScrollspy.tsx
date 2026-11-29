@@ -127,7 +127,7 @@ export default function ServiceScrollspy({
         </LightningButton>
 
         <a
-          href={`tel:${dictionary.company.primaryPhone}`}
+          href={dictionary.company.primaryPhoneHref}
           className="inline-flex items-center gap-2 text-sm text-[#A9B4C0] hover:text-white transition-colors pt-1"
         >
           <Phone className="w-4 h-4 text-[#8DC63F]" />

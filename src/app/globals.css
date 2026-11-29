@@ -1311,13 +1311,13 @@ html.light .standards-clean-card:hover {
   height: 100%;
   transform-style: preserve-3d;
   transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
 }
 
 .flip-card-scene:hover .flip-card-inner,
 .flip-card-scene:focus-within .flip-card-inner,
 .flip-card-inner.is-flipped {
   transform: rotateY(180deg);
+  will-change: transform;
 }
 
 .flip-card-face {
@@ -1378,6 +1378,105 @@ html.light #products-explorer main .bg-\[\#0D1117\]\/40 {
 
 html.light #products-explorer main .hover\:bg-\[\#161B22\]\/50:hover {
   background-color: #F8FAFC !important;
+}
+
+/* 20. FinalCTA Radial Glow Drift */
+@keyframes glowDrift {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-40px, 40px);
+  }
+}
+
+/* 21. Homepage Industries/Projects We Serve Cards (avoids loading expertise.css on /) */
+.sector-card {
+  position: relative;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.04),
+    0 8px 20px -8px rgba(11, 101, 179, 0.08);
+  transition:
+    transform 250ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 250ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.sector-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #8dc63f;
+  transition: height 250ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.sector-card.accent-blue::before {
+  background-color: #0b65b3;
+}
+
+.sector-card:hover {
+  transform: translateY(-6px);
+  border-color: #8dc63f;
+  box-shadow:
+    0 14px 32px -10px rgba(11, 101, 179, 0.22),
+    0 6px 14px -4px rgba(15, 23, 42, 0.06);
+}
+
+.sector-card:hover::before {
+  height: 5px;
+}
+
+html.dark .sector-card {
+  background-color: #0d1117;
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 16px -4px rgba(0, 0, 0, 0.45);
+}
+
+html.dark .sector-card:hover {
+  border-color: #8dc63f;
+  box-shadow:
+    0 18px 36px -12px rgba(11, 101, 179, 0.32),
+    0 8px 18px -6px rgba(0, 0, 0, 0.55);
+}
+
+.sector-icon-tile {
+  transition:
+    background-color 250ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    color 250ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.group:hover .sector-icon-tile-green {
+  background-color: #8dc63f !important;
+  color: #ffffff !important;
+}
+
+.group:hover .sector-icon-tile-blue {
+  background-color: #0b65b3 !important;
+  color: #ffffff !important;
+}
+
+.group:hover .sector-icon-tile svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sector-card,
+  .sector-card:hover,
+  .sector-card::before,
+  .sector-card:hover::before {
+    transform: none !important;
+    transition: none !important;
+  }
 }
 
 
