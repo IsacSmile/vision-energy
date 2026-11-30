@@ -37,9 +37,6 @@ const TOP_BAR_ACTIONS = [
 export default function Header() {
   const pathname = usePathname() || '';
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
-  const [showTopNotch, setShowTopNotch] = useState(true);
-  const lastScrollY = useRef(0);
   const toggleBtnRef = useRef<HTMLButtonElement>(null);
   const firstLinkRef = useRef<HTMLAnchorElement>(null);
   const overlayRef = useRef<HTMLDivElement>(null);
@@ -72,33 +69,6 @@ export default function Header() {
     };
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
-  }, [isAdmin]);
-
-  // Scroll detection: throttled with requestAnimationFrame to prevent main-thread layout thrashing
-  useEffect(() => {
-    if (isAdmin) return;
-    let ticking = false;
-
-    const handleScroll = () => {
-      if (!ticking) {
-        window.requestAnimationFrame(() => {
-          const currentScrollY = window.scrollY;
-          const isScrolled = currentScrollY > 24;
-          const isAtHero = currentScrollY <= 80;
-
-          setScrolled((prev) => (prev !== isScrolled ? isScrolled : prev));
-          setShowTopNotch((prev) => (prev !== isAtHero ? isAtHero : prev));
-
-          lastScrollY.current = currentScrollY;
-          ticking = false;
-        });
-        ticking = true;
-      }
-    };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
-    return () => window.removeEventListener('scroll', handleScroll);
   }, [isAdmin]);
 
   // Lock body scroll on open, focus management, and restore focus on close
@@ -166,8 +136,8 @@ export default function Header() {
 
   // Header is solid with website background color (#050608), fully opaque and non-transparent
   const headerClasses = mobileMenuOpen
-    ? `fixed top-0 left-0 right-0 z-50 w-full bg-[#050608] border-b border-transparent pt-safe transition-all duration-300 translate-y-0`
-    : `sticky top-0 z-50 w-full transition-all duration-300 pt-safe translate-y-0 bg-[#050608] ${
+    ? `fixed top-0 left-0 right-0 z-50 w-full bg-[#050608] border-b border-transparent pt-safe`
+    : `sticky top-0 z-50 w-full pt-safe bg-[#050608] ${
         isHome ? 'border-b border-[#0B65B3]/30' : 'border-b border-[#1F2937]'
       } shadow-xl`;
 
@@ -182,15 +152,8 @@ export default function Header() {
 
   return (
     <>
-      <header ref={headerRef} className={headerClasses}>
-        {/* Top Notch / Sub-Header Utility Bar - Only shown at hero section, smoothly collapses on scroll away from hero */}
-        <div
-          className={`w-full bg-[#8DC63F] text-[#0A192F] z-50 border-b border-[#0A192F]/15 shadow-sm select-none transition-all duration-300 ease-in-out overflow-hidden ${
-            showTopNotch
-              ? 'max-h-[50px] opacity-100 translate-y-0'
-              : 'max-h-0 opacity-0 -translate-y-full border-b-0 pointer-events-none'
-          }`}
-        >
+      {/* Top Utility Bar - Scrolls naturally out of view above sticky header (no layout-shift vibration) */}
+      <div className="relative w-full bg-[#8DC63F] text-[#0A192F] z-50 border-b border-[#0A192F]/15 shadow-sm select-none overflow-hidden">
           {/* Mobile View (<md): Smooth Infinite Marquee with Icons & Numbers */}
           <div className="md:hidden relative flex items-center h-[36px] overflow-hidden">
             <div
@@ -296,6 +259,7 @@ export default function Header() {
           </div>
         </div>
 
+      <header ref={headerRef} className={headerClasses}>
         {/* Main Header Navigation Bar */}
         <div className="max-w-[80rem] mx-auto px-3.5 sm:px-6 lg:px-8 h-[86px] sm:h-[94px] lg:h-[100px] xl:h-[104px] flex items-center justify-between gap-3 sm:gap-4">
           {/* Brand Logo - Enlarged on Mobile & Desktop */}

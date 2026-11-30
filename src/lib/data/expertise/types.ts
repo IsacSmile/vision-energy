@@ -34,7 +34,7 @@ export interface TableColumnGroup {
 
 export interface DataTableConfig {
   id: string;
-  caption: string;
+  caption?: string;
   columnGroups?: TableColumnGroup[];
   headers: string[];
   rows: TableCellValue[][];

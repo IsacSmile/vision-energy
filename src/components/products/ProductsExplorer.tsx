@@ -1213,9 +1213,6 @@ export default function ProductsExplorer({
                     }`}
                   >
                     <span className="truncate">All products</span>
-                    <span className="text-[11px] text-[#A9B4C0] tabular-nums ml-2 shrink-0">
-                      {enrichedCategories.length}
-                    </span>
                   </Link>
 
                   {/* Hierarchical Main Category -> ↳ Subcategories Tree (Screenshot 3 style) */}

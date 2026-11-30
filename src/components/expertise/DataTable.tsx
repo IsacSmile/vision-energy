@@ -52,9 +52,11 @@ export default function DataTable({ table }: DataTableProps) {
     <div className="space-y-2.5">
       <div className="overflow-x-auto rounded-[12px] border border-slate-200/90 dark:border-white/10 bg-white dark:bg-[#0D1117] shadow-[0_4px_18px_-4px_rgba(10,25,47,0.08)]">
         <table className="expertise-table w-full border-collapse text-left text-sm sm:text-[15px]">
-          <caption className="px-4 py-3 text-left text-xs sm:text-[13px] font-semibold text-[#0A192F] dark:text-white bg-[#F4F8FC] dark:bg-[#111824] border-b border-slate-200 dark:border-white/10">
-            {table.caption}
-          </caption>
+          {table.caption && (
+            <caption className="px-4 py-3 text-left text-xs sm:text-[13px] font-semibold text-[#0A192F] dark:text-white bg-[#F4F8FC] dark:bg-[#111824] border-b border-slate-200 dark:border-white/10">
+              {table.caption}
+            </caption>
+          )}
 
           <thead data-preserve-contrast="true">
             {hasGroupedHeader && table.columnGroups && (

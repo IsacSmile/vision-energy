@@ -99,7 +99,7 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Electrical',
     badge: 'Industrial Electrical Systems',
     badgeIcon: Plug,
-    titleLine1: 'Advanced Electrical',
+    titleLine1: 'Electrical',
     titleLine2: 'Equipment & Solutions',
     subtitle: 'Engineered for Industrial & Infrastructure Applications',
     description:
@@ -135,7 +135,7 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Laboratory',
     badge: 'Research & Diagnostics',
     badgeIcon: Microscope,
-    titleLine1: 'Complete Laboratory',
+    titleLine1: 'Laboratory',
     titleLine2: 'Equipment & Instrumentation',
     subtitle: 'Quality Laboratory Equipment, Consumables & Accessories',
     description:
@@ -153,7 +153,7 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Gym',
     badge: 'Fitness & Gym Equipment',
     badgeIcon: Dumbbell,
-    titleLine1: 'Commercial Gym &',
+    titleLine1: 'Gym &',
     titleLine2: 'Fitness Equipment',
     subtitle: 'Premium Fitness Machinery & Gym Solutions',
     description:
@@ -171,7 +171,7 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Safety',
     badge: 'Workplace Protection & PPE',
     badgeIcon: HardHat,
-    titleLine1: 'Safety Equipment Supply',
+    titleLine1: 'Safety Equipment',
     titleLine2: '& Workplace Protection',
     subtitle: 'Reliable Safety Equipment Solutions & Certified PPE',
     description:

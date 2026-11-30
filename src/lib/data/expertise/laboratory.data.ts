@@ -72,7 +72,6 @@ export const laboratoryData: ExpertiseTabConfig = {
           tables: [
             {
               id: 'laboratory-groups-table',
-              caption: 'Vision Energy Laboratory Product Groups Across UAE & GCC',
               headers: ['Group', 'Range', 'Focus Area', 'Key Product Families Included'],
               rows: [
                 [
