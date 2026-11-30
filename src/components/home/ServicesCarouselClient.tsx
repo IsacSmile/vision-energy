@@ -66,38 +66,8 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     href: '/services/earthing-and-grounding',
   },
   {
-    id: 'custom-engraving',
-    number: '03',
-    title: 'Engraving & Equipment Identification',
-    eyebrow: 'Industrial Tagging',
-    summary:
-      'Laser-engraved 316 stainless steel plates, aluminium tags, warning signs, cable identification, and schematic mimic panels for UAE infrastructure.',
-    icon: Tag,
-    image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771993/Engraving.png',
-      alt: 'Custom engraved stainless steel plates, cable tags, caution and earthing system plates',
-    },
-    metaChip: 'Laser Engraved • 316 SS',
-    href: '/services/custom-engraving-and-identification',
-  },
-  {
-    id: 'manpower-supply',
-    number: '04',
-    title: 'Specialist Manpower Supply',
-    eyebrow: 'Certified Workforce',
-    summary:
-      'Skilled and certified electrical engineers, QA/QC inspectors, cable jointers, and site supervisors deployed across commercial, MEP, and industrial projects.',
-    icon: Users,
-    image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709252/Industrial_Safety_Team_Lineup.png',
-      alt: 'Specialist engineering manpower and certified technicians on site in UAE',
-    },
-    metaChip: 'Certified Technicians',
-    href: '/services/manpower-supply',
-  },
-  {
     id: 'surge-protection',
-    number: '05',
+    number: '03',
     title: 'Surge Protection & Bonding',
     eyebrow: 'Transient Defense',
     summary:
@@ -111,8 +81,23 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     href: '/services',
   },
   {
+    id: 'custom-engraving',
+    number: '04',
+    title: 'Engraving & Equipment Identification',
+    eyebrow: 'Industrial Tagging',
+    summary:
+      'Laser-engraved 316 stainless steel plates, aluminium tags, warning signs, cable identification, and schematic mimic panels for UAE infrastructure.',
+    icon: Tag,
+    image: {
+      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771993/Engraving.png',
+      alt: 'Custom engraved stainless steel plates, cable tags, caution and earthing system plates',
+    },
+    metaChip: 'Laser Engraved • 316 SS',
+    href: '/services/custom-engraving-and-identification',
+  },
+  {
     id: 'soil-testing',
-    number: '06',
+    number: '05',
     title: 'Testing & Commissioning',
     eyebrow: 'Geological Survey & NOC',
     summary:
@@ -123,6 +108,21 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       alt: 'Switchgear testing, earth loop impedance inspection, and commissioning verification UAE',
     },
     metaChip: 'IEEE 81 • Third-Party NOC',
+    href: '/services',
+  },
+  {
+    id: 'electrical-mechanical-solutions',
+    number: '06',
+    title: 'Electrical & Mechanical Solutions',
+    eyebrow: 'Turnkey MEP Integration',
+    summary:
+      'End-to-end electrical containment, cable management, switchgear installation, distribution boards, and heavy industrial utility infrastructure delivery.',
+    icon: Cog,
+    image: {
+      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796022183/electrical-mechanical.png',
+      alt: 'Electrical and mechanical turnkey solutions engineering UAE',
+    },
+    metaChip: 'Full Turnkey MEP',
     href: '/services',
   },
   {
@@ -141,19 +141,19 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     href: '/services',
   },
   {
-    id: 'electrical-mechanical-solutions',
+    id: 'manpower-supply',
     number: '08',
-    title: 'Electrical & Mechanical Solutions',
-    eyebrow: 'Turnkey MEP Integration',
+    title: 'Specialist Manpower Supply',
+    eyebrow: 'Certified Workforce',
     summary:
-      'End-to-end electrical containment, cable management, switchgear installation, distribution boards, and heavy industrial utility infrastructure delivery.',
-    icon: Cog,
+      'Skilled and certified electrical engineers, QA/QC inspectors, cable jointers, and site supervisors deployed across commercial, MEP, and industrial projects.',
+    icon: Users,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796022183/electrical-mechanical.png',
-      alt: 'Electrical and mechanical turnkey solutions engineering UAE',
+      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709252/Industrial_Safety_Team_Lineup.png',
+      alt: 'Specialist engineering manpower and certified technicians on site in UAE',
     },
-    metaChip: 'Full Turnkey MEP',
-    href: '/services',
+    metaChip: 'Certified Technicians',
+    href: '/services/manpower-supply',
   },
 ];
 

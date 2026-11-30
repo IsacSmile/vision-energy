@@ -68,94 +68,8 @@ export const lightningData: ExpertiseTabConfig = {
       ],
     },
     {
-      id: 'risks',
-      stepNumber: 2,
-      title: 'Risks Associated with Lightning',
-      intro:
-        'The lightning phenomenon highlights the raw power of nature and the importance of preparedness, mitigation measures, and resilient infrastructure to minimize their impact.',
-      cardColumns: 3,
-      cards: [
-        {
-          id: 'human-safety',
-          title: 'Human Safety',
-          description:
-            'Direct strikes can result in electrocution, cardiac arrest, burns, and other serious injuries. Indirect strikes hitting nearby objects or traveling through the ground can also injure or kill individuals.',
-        },
-        {
-          id: 'animals-wildlife',
-          title: 'Animals & Wildlife',
-          description:
-            'Animals are vulnerable to lightning strikes, particularly in open fields or exposed environments. Livestock, wildlife, and pets can suffer injuries or fatalities from direct or indirect strikes.',
-        },
-        {
-          id: 'buildings-infrastructure',
-          title: 'Buildings & Infrastructure',
-          description:
-            'Strikes can cause structural damage to buildings, especially without lightning protection systems. Fires ignited by lightning further exacerbate damage, leading to extensive property loss.',
-        },
-        {
-          id: 'equipment-damages',
-          title: 'Equipment & Device Damages',
-          description:
-            'Lightning-induced power surges can damage electrical and electronic equipment, appliances, and electrical systems, causing costly repairs and disruptions to essential services and communication networks.',
-        },
-        {
-          id: 'cultural-heritage',
-          title: 'Cultural & Heritage Impacts',
-          description:
-            'Lightning threatens cultural buildings, artifacts, and heritage sites, risking irreversible damage and jeopardizing their historical significance for future generations.',
-        },
-        {
-          id: 'economic-impacts',
-          title: 'Economic Impacts',
-          description:
-            'Disruption to manufacturing processes, interruption of critical services, property damage, and insurance claims contribute to significant financial losses for businesses and communities.',
-        },
-      ],
-    },
-    {
-      id: 'effects-requirement',
-      stepNumber: 3,
-      title: 'Effects & Requirement of an LPS',
-      intro:
-        'Occupied spaces—including government buildings, educational institutions, medical facilities, businesses, malls, recreational areas, and residences—require external and internal lightning protection systems, surge protectors, and emergency response plans to reduce damage, injury, and loss.',
-      cardColumns: 3,
-      cards: [
-        {
-          id: 'personnel-safety',
-          title: 'Personnel Safety',
-          description:
-            'Ensuring occupant safety during a storm is a crucial objective. By directing lightning current away from the structure via a low-risk path to ground, an LPS reduces injury or electrocution.',
-        },
-        {
-          id: 'direct-strike-protection',
-          title: 'Direct Strike Protection',
-          description:
-            'Lightning rods, air terminals, and conductors intercept the lightning strike and provide a safe path for lightning current to travel to ground, preventing damage to the structure and occupants.',
-        },
-        {
-          id: 'fire-prevention',
-          title: 'Fire Prevention',
-          description:
-            'Lightning strikes can ignite fires in buildings, especially near flammable materials or electrical wiring. A properly designed LPS dissipates electrical energy and minimizes sparks or arcs.',
-        },
-        {
-          id: 'structural-protection',
-          title: 'Structural Protection',
-          description:
-            'Lightning strikes can cause roof damage, fragmentation of masonry, and cracks in walls. Providing a low-resistance path to ground helps mitigate structural damage.',
-        },
-        {
-          id: 'equipment-protection',
-          title: 'Equipment Protection',
-          description:
-            'Electrical, mechanical, and electronic equipment are vulnerable to power surges. Surge protection devices and grounding systems safeguard sensitive equipment from voltage spikes and transient overvoltages.',
-        },
-      ],
-    },
-    {
       id: 'engineered-network',
-      stepNumber: 4,
+      stepNumber: 2,
       title: 'Components - We have used',
       intro:
         'A lightning protection system is not simply a lightning rod on a roof. It is a complete engineered protection network comprising air terminals, down conductors, bonding connections, earth electrodes and, where required, surge protection devices.',
@@ -240,7 +154,7 @@ export const lightningData: ExpertiseTabConfig = {
     },
     {
       id: 'functionality',
-      stepNumber: 5,
+      stepNumber: 3,
       title: 'Functionality of an LPS',
       intro:
         'A Lightning Protection System performs six core operational functions from early storm detection through compliant energy dissipation.',
@@ -286,7 +200,7 @@ export const lightningData: ExpertiseTabConfig = {
     },
     {
       id: 'risk-assessment',
-      stepNumber: 6,
+      stepNumber: 4,
       title: 'Risk Assessment & Level of Protection',
       intro:
         'Risk assessment involves evaluating key site factors to determine the required Lightning Protection System category and protection level.',
@@ -315,7 +229,7 @@ export const lightningData: ExpertiseTabConfig = {
     },
     {
       id: 'system-types',
-      stepNumber: 7,
+      stepNumber: 5,
       title: 'Types of Lightning Protection Systems',
       intro:
         'Explore Conventional methodologies (Rolling Sphere, Protection Angle, and Mesh / Faraday Cage), Early Streamer Emission (ESE) systems, and a direct technical comparison.',
@@ -628,101 +542,6 @@ export const lightningData: ExpertiseTabConfig = {
                 ],
               ],
             },
-          ],
-        },
-      ],
-    },
-    {
-      id: 'uae-impact',
-      stepNumber: 8,
-      title: 'Impact of Lightning in the UAE & GCC',
-      intro:
-        'High-rise towers, coastal industrial facilities, energy assets, and large infrastructure campuses across the UAE and GCC face seasonal electrical storm activity and surge hazards.',
-      paragraphs: [
-        'Engineered Lightning Protection Systems (LPS) and periodic maintenance inspections help safeguard occupants, structures, and sensitive building systems from direct lightning strikes and transient overvoltages.',
-        'These systems help safeguard buildings, infrastructure, and individuals from the destructive power of lightning. By incorporating lightning rods, surge protectors, and grounding systems, structures can be better equipped to withstand lightning strikes and mitigate potential damage.',
-        'Moreover, steps have been initiated for the latest advancement in lightning protection and lightning detection technologies, alongside public education on lightning safety protocols essential to reducing the impact of lightning-related incidents in the UAE.',
-      ],
-    },
-    {
-      id: 'safety-precautions',
-      stepNumber: 9,
-      title: 'Safety Precautions for Lightning & Thunderstorms',
-      intro:
-        'Thunderstorms bring with them a host of associated dangers, including tornadoes, powerful winds, hail, and flash flooding. Lightning strikes can also reach the ground, potentially igniting wildfires.',
-      subTabs: [
-        {
-          id: 'before',
-          label: 'Before',
-          iconItems: [
-            { id: 'avoid-open-area', title: 'Avoid open area', iconName: 'trees' },
-            {
-              id: 'remove-dead-trees',
-              title: 'Remove dead or decaying trees and branches',
-              iconName: 'axe',
-            },
-            { id: 'find-shelter', title: 'Find shelter in building', iconName: 'building' },
-            { id: 'close-windows', title: 'Close windows', iconName: 'window' },
-            { id: 'unplug-appliances', title: 'Unplug appliances', iconName: 'unplug' },
-            {
-              id: 'check-lps',
-              title: 'Check if the LPS devices are installed',
-              iconName: 'shield-zap',
-            },
-          ],
-        },
-        {
-          id: 'during',
-          label: 'During',
-          iconItems: [
-            { id: 'get-inside-car', title: 'Get inside a car', iconName: 'car' },
-            { id: 'avoid-metals', title: 'Avoid metals', iconName: 'ban-metal' },
-            { id: 'stay-away-windows', title: 'Stay away from windows', iconName: 'window-alert' },
-            { id: 'refrain-lps', title: 'Refrain from LPS systems', iconName: 'zap-off' },
-            { id: 'do-not-lean-walls', title: 'Do not lean on walls', iconName: 'wall-ban' },
-            {
-              id: 'avoid-plumbing',
-              title: 'Avoid contact with plumbing fixtures',
-              iconName: 'droplets',
-            },
-            { id: 'avoid-corded-phones', title: 'Avoid corded phones', iconName: 'phone-off' },
-            {
-              id: 'battery-radio',
-              title: 'Utilize a battery operated radio',
-              iconName: 'radio',
-            },
-          ],
-        },
-        {
-          id: 'after',
-          label: 'After',
-          iconItems: [
-            {
-              id: 'call-emergency',
-              title: 'Call emergency services for medical assistance',
-              iconName: 'ambulance',
-            },
-            {
-              id: 'avoid-flooded-roads',
-              title: 'Avoid driving through flooded roads',
-              iconName: 'waves',
-            },
-            {
-              id: 'steer-clear-damaged',
-              title: 'Steer clear of storm-damaged areas',
-              iconName: 'alert-triangle',
-            },
-            {
-              id: 'assist-special-attention',
-              title: 'Assist individuals requiring special attention',
-              iconName: 'accessibility',
-            },
-            {
-              id: 'report-power-lines',
-              title: 'Report downed power lines',
-              iconName: 'utility-pole',
-            },
-            { id: 'monitor-pets', title: 'Monitor your pets closely', iconName: 'paw-print' },
           ],
         },
       ],

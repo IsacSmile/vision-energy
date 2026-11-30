@@ -178,7 +178,9 @@ export default function StickyContactWidget() {
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
         onBlur={handleBlur}
-        className={`${hasServiceMobileBar ? 'flex' : 'hidden sm:flex'} fixed right-[calc(0.875rem+env(safe-area-inset-right,0px))] sm:right-[calc(1.5rem+env(safe-area-inset-right,0px))] ${bottomPositionClass} z-40 flex-col items-end`}
+        className={`${hasServiceMobileBar ? 'flex' : 'hidden sm:flex'} ${
+          isOpen ? 'pointer-events-auto' : 'pointer-events-none'
+        } fixed right-[calc(0.875rem+env(safe-area-inset-right,0px))] sm:right-[calc(1.5rem+env(safe-area-inset-right,0px))] ${bottomPositionClass} z-40 flex-col items-end`}
       >
       {/* Unified Professional Quick-Contact Popover Card */}
       <div
@@ -277,7 +279,7 @@ export default function StickyContactWidget() {
         aria-controls="sticky-contact-actions"
         aria-label={isOpen ? 'Close quick contact options' : 'Open quick contact options'}
         data-preserve-contrast="true"
-        className="relative w-[52px] h-[52px] sm:w-14 sm:h-14 rounded-full bg-[#0A192F] hover:bg-[#0F2442] border-2 border-[#F2C230] shadow-[0_12px_30px_rgba(5,10,20,0.38),0_0_0_1px_rgba(242,194,48,0.18)] hover:shadow-[0_14px_34px_rgba(5,10,20,0.48),0_0_20px_rgba(242,194,48,0.28)] flex items-center justify-center transition-all duration-200 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] focus-visible:ring-offset-2"
+        className="pointer-events-auto relative w-[52px] h-[52px] sm:w-14 sm:h-14 rounded-full bg-[#0A192F] hover:bg-[#0F2442] border-2 border-[#F2C230] shadow-[0_12px_30px_rgba(5,10,20,0.38),0_0_0_1px_rgba(242,194,48,0.18)] hover:shadow-[0_14px_34px_rgba(5,10,20,0.48),0_0_20px_rgba(242,194,48,0.28)] flex items-center justify-center transition-all duration-200 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] focus-visible:ring-offset-2"
       >
         {/* Online Green Indicator Dot (visible when collapsed) */}
         <span
