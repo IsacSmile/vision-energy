@@ -61,14 +61,6 @@ export const EXPERTISE_FAQ_ITEMS: ExpertiseFaqItem[] = [
     answer:
       'Vision Energy executes a structured 10-stage workflow: brief review, drawing and layout audit, roof/facade and earthing site survey, risk assessment and soil study, full CAD/calculation engineering design, consultant approval submittal, supervised installation, continuity and fall-of-potential testing, and complete as-built handover certification.',
   },
-  {
-    id: 'faq-gym-laboratory-scope',
-    topic: 'Gym & Laboratory',
-    priority: 2,
-    question:
-      'What technical and procurement support does Vision Energy offer for commercial Gym and Laboratory facilities?',
-    answer:
-      'Alongside our core lightning protection and earthing engineering practice, Vision Energy supports commercial gym facilities and scientific or industrial laboratories across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC with specialist equipment sourcing, analytical glassware and instruments, project compliance guidance, and regional supply scheduling.',
-  },
+  
 ];
 

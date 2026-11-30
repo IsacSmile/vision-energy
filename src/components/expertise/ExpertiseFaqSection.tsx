@@ -21,12 +21,10 @@ export default function ExpertiseFaqSection() {
               id="expertise-faq-heading"
               className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#0A192F] dark:text-white leading-[1.2] tracking-[-0.02em]"
             >
-              Engineering Answers on Lightning, Earthing, Gym &amp; Laboratory Solutions
+              Engineering Answers on Lightning, Earthing Solutions
             </h2>
 
-            <p className="text-[15px] sm:text-base text-[#475569] dark:text-[#A9B4C0] leading-[1.6]">
-              Direct answers covering UAE compliance standards, soil-resistivity design, surge coordination, and specialist facility procurement across the UAE and GCC.
-            </p>
+            
           </div>
 
           <a
