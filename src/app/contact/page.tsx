@@ -82,7 +82,7 @@ export default function ContactPage() {
             </h1>
 
             <p className="text-sm sm:text-base text-[#A9B4C0] leading-relaxed max-w-2xl mx-auto">
-              Our technical sales team across Ras Al Khaimah, Dubai, and Abu Dhabi is ready to assist with product submittals, BOQ pricing, and project execution.
+              Our technical sales team is ready to assist with product submittals, BOQ pricing, and project execution.
             </p>
 
             {/* Quick Credentials Row */}
