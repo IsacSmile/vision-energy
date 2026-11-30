@@ -100,7 +100,7 @@ const HERO_SLIDES: SlideData[] = [
     badge: 'Industrial Electrical Systems',
     badgeIcon: Plug,
     titleLine1: 'Electrical',
-    titleLine2: 'Equipment & Solutions',
+    titleLine2: 'Equipments',
     subtitle: 'Engineered for Industrial & Infrastructure Applications',
     description:
       'High-performance electrical distribution, switchgear accessories, cable containment, and industrial power systems delivered UAE-wide.',
@@ -117,7 +117,7 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Mechanical',
     badge: 'Industrial & Infrastructure',
     badgeIcon: Wrench,
-    titleLine1: 'Advanced Mechanical &',
+    titleLine1: 'Mechanical &',
     titleLine2: 'Pumping Solutions',
     subtitle: 'Engineered for Industrial & Infrastructure Applications',
     description:
@@ -171,8 +171,8 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Safety',
     badge: 'Workplace Protection & PPE',
     badgeIcon: HardHat,
-    titleLine1: 'Safety Equipment',
-    titleLine2: '& Workplace Protection',
+    titleLine1: 'Safety Equipments',
+    titleLine2: '',
     subtitle: 'Reliable Safety Equipment Solutions & Certified PPE',
     description:
       'Certified industrial PPE, hazard detection, and workplace protection systems built for UAE construction, oil & gas, and utility operations.',
@@ -189,8 +189,8 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Industrial',
     badge: 'Trusted Industrial Supplier',
     badgeIcon: ShieldCheck,
-    titleLine1: 'A Trusted Supplier of',
-    titleLine2: 'Industrial & Technical Products',
+    titleLine1: 'Industrial &',
+    titleLine2: 'Technical Products',
     subtitle: 'Delivering Quality Products & Dependable Solutions',
     description:
       'Delivering certified engineering products and dependable technical solutions to support industries, MEP contractors, and infrastructure projects across the UAE.',
@@ -207,8 +207,8 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Cables',
     badge: 'Cables & Connectivity',
     badgeIcon: Cable,
-    titleLine1: 'Industrial Cabling &',
-    titleLine2: 'Cables & Wire',
+    titleLine1: 'Industrial',
+    titleLine2: 'Cables & Wires',
     subtitle: 'Power, Control, Instrumentation & Earth Conductors',
     description:
       'Armoured power cables, control wires, braided conductors, and copper connectivity engineered for demanding UAE & GCC projects.',
@@ -226,7 +226,7 @@ const HERO_SLIDES: SlideData[] = [
     badge: 'Sports Equipment & Accessories',
     badgeIcon: Trophy,
     titleLine1: 'Sports Equipment &',
-    titleLine2: 'Court Accessories',
+    titleLine2: 'Accessories',
     subtitle: 'Premium sports products and accessories for every athletic facility.',
     description:
       'Professional athletic gear, court accessories, and institutional sports equipment supplied to academies, schools, and clubs across the Emirates.',
@@ -247,7 +247,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Across Multiple Sectors',
     subtitle: 'One Company. Multiple Solutions. A Commitment to Quality.',
     description:
-      'Backed by 18+ years of industry experience in the UAE, Vision Energy supports energy, MEP, solar PV, and industrial developments with turnkey supply.',
+      'Backed by decades of industry experience in the UAE, Vision Energy supports energy, MEP, solar PV, and industrial developments with turnkey supply.',
     ctaText: 'Explore All Solutions',
     ctaLink: '/products?group=EN',
     imageUrl:
