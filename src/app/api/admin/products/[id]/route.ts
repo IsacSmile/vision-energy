@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
-import { del } from "@vercel/blob";
 import { db } from "@/lib/db";
 import { getAdminSession } from "@/lib/auth";
 import { productSchema } from "@/lib/schemas/product";
 import { recordAuditLog } from "@/lib/audit";
 import { triggerCmsRevalidation } from "@/lib/revalidate";
 import { getCategoryPlaceholder } from "@/lib/utils/placeholders";
+import { cleanupUploadedProductImage } from "@/lib/products/sync-product-catalog";
 
 export async function GET(
   request: Request,
@@ -94,12 +94,8 @@ export async function PUT(
 
     // Explicit "remove_image" action (reverts to local category placeholder)
     if (body.action === "remove_image") {
-      if (!existing.isPlaceholder && existing.imageUrl && existing.imageUrl.includes("public.blob.vercel-storage.com")) {
-        try {
-          await del(existing.imageUrl);
-        } catch (blobErr) {
-          console.error("Failed to delete Vercel Blob file on remove:", blobErr);
-        }
+      if (!existing.isPlaceholder && existing.imageUrl) {
+        await cleanupUploadedProductImage(existing.imageUrl);
       }
 
       const fallback = getCategoryPlaceholder(
@@ -115,6 +111,11 @@ export async function PUT(
           imageAlt: fallback.imageAlt,
           isPlaceholder: true,
         },
+      });
+
+      const syncedCat = await (db as any).productCategory.findFirst({
+        where: { code: existing.code },
+        select: { slug: true },
       });
 
       await (db as any).productCategory.updateMany({
@@ -133,7 +134,7 @@ export async function PUT(
         summary: `Reverted image for product "${existing.title}" to local category placeholder`,
       });
 
-      triggerCmsRevalidation("product", existing.code);
+      triggerCmsRevalidation("product", syncedCat?.slug || existing.code);
       return NextResponse.json({ item: updated });
     }
 
@@ -153,31 +154,23 @@ export async function PUT(
       }
     }
 
-    let imageUrl = parsed.imageUrl;
-    let imageAlt = parsed.imageAlt;
+    let imageUrl = parsed.imageUrl?.trim() || null;
+    let imageAlt = parsed.imageAlt?.trim() || null;
     let isPlaceholder = existing.isPlaceholder;
 
-    const isNewImageProvided = Boolean(imageUrl && imageUrl.trim().length > 0);
-    const isRealUploadedBlob = isNewImageProvided && imageUrl?.includes("public.blob.vercel-storage.com");
+    const isNewImageProvided = Boolean(imageUrl && imageUrl.length > 0);
+    const isPlaceholderPath = Boolean(imageUrl && imageUrl.startsWith("/placeholders/"));
 
-    if (isRealUploadedBlob) {
-      // If previous image was a real Blob photo and URL changed, clean up old Blob
-      if (!existing.isPlaceholder && existing.imageUrl && existing.imageUrl !== imageUrl && existing.imageUrl.includes("public.blob.vercel-storage.com")) {
-        try {
-          await del(existing.imageUrl);
-        } catch (blobErr) {
-          console.error("Failed to delete old Vercel Blob image on update:", blobErr);
-        }
+    if (isNewImageProvided && !isPlaceholderPath) {
+      // Clean up previously uploaded asset if URL changed
+      if (!existing.isPlaceholder && existing.imageUrl && existing.imageUrl !== imageUrl) {
+        await cleanupUploadedProductImage(existing.imageUrl);
       }
       isPlaceholder = false;
     } else if (!isNewImageProvided) {
       // If image cleared, revert to local category placeholder
-      if (!existing.isPlaceholder && existing.imageUrl && existing.imageUrl.includes("public.blob.vercel-storage.com")) {
-        try {
-          await del(existing.imageUrl);
-        } catch (blobErr) {
-          console.error("Failed to delete Vercel Blob image on clearing image:", blobErr);
-        }
+      if (!existing.isPlaceholder && existing.imageUrl) {
+        await cleanupUploadedProductImage(existing.imageUrl);
       }
       const fallback = getCategoryPlaceholder(
         parsed.category,
@@ -186,6 +179,8 @@ export async function PUT(
       );
       imageUrl = fallback.imageUrl;
       imageAlt = fallback.imageAlt;
+      isPlaceholder = true;
+    } else {
       isPlaceholder = true;
     }
 
@@ -207,10 +202,11 @@ export async function PUT(
     });
 
     // Sync to ProductCategory table
+    let syncedSlug = parsed.code;
     try {
       const groupPrefix = parsed.code.split("-")[0] || "EL";
       const slug = parsed.code.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-      await (db as any).productCategory.upsert({
+      const syncedCategory = await (db as any).productCategory.upsert({
         where: { code: existing.code },
         update: {
           code: parsed.code,
@@ -235,6 +231,9 @@ export async function PUT(
           status: body.product.status === "ARCHIVED" ? "DRAFT" : "PUBLISHED",
         },
       });
+      if (syncedCategory?.slug) {
+        syncedSlug = syncedCategory.slug;
+      }
     } catch (catErr) {
       console.error("Failed to sync updated product to ProductCategory:", catErr);
     }
@@ -247,7 +246,7 @@ export async function PUT(
       summary: `Updated product "${parsed.title}" (${parsed.code})`,
     });
 
-    triggerCmsRevalidation("product", parsed.code);
+    triggerCmsRevalidation("product", syncedSlug);
     if (existing.code !== parsed.code) {
       triggerCmsRevalidation("product", existing.code);
     }
@@ -293,13 +292,9 @@ export async function DELETE(
       );
     }
 
-    // Delete Blob file if real uploaded photo (skip local /placeholders/... paths)
-    if (!product.isPlaceholder && product.imageUrl && product.imageUrl.includes("public.blob.vercel-storage.com")) {
-      try {
-        await del(product.imageUrl);
-      } catch (blobErr) {
-        console.error("Failed to delete Vercel Blob file on product deletion:", blobErr);
-      }
+    // Delete uploaded file if real uploaded photo (skip local /placeholders/... paths)
+    if (!product.isPlaceholder && product.imageUrl) {
+      await cleanupUploadedProductImage(product.imageUrl);
     }
 
     // Delete product row from DB

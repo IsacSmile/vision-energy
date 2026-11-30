@@ -62,6 +62,11 @@ function formatCategoryRecord(cat: any) {
   const groupPrefix = cat.groupPrefix || cat.group || "";
   const groupLabel = getGroupLabel(groupPrefix, cat.groupLabel);
 
+  const isPlaceholder =
+    typeof cat.isPlaceholder === "boolean"
+      ? cat.isPlaceholder
+      : !image || (typeof image === "string" && image.startsWith("/placeholders/"));
+
   return {
     ...cat,
     group: groupPrefix,
@@ -70,6 +75,7 @@ function formatCategoryRecord(cat: any) {
     image,
     imageUrl: image,
     imageAlt: cat.imageAlt || `${cat.title} (${cat.code})`,
+    isPlaceholder,
     productFamilies: familiesArr,
     families: familiesStr,
   };

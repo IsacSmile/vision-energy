@@ -2,6 +2,7 @@ import { db } from "@/lib/db";
 import { getAdminSession } from "@/lib/auth";
 import { redirect } from "next/navigation";
 import { ProductListTable } from "@/components/admin/ProductListTable";
+import { syncMissingProductsFromCategories } from "@/lib/products/sync-product-catalog";
 
 export const dynamic = "force-dynamic";
 
@@ -21,12 +22,14 @@ export default async function AdminProductsPage({
     redirect("/admin/login");
   }
 
+  await syncMissingProductsFromCategories();
+
   const search = searchParams.search || "";
   const status = searchParams.status || "";
   const category = searchParams.category || "";
   const subcategoryGroup = searchParams.subcategoryGroup || "";
   const page = parseInt(searchParams.page || "1", 10);
-  const limit = 100;
+  const limit = 200;
 
   const where: any = {};
 

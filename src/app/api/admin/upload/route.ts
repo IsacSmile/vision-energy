@@ -123,7 +123,7 @@ export async function POST(request: Request) {
       const filePath = path.join(uploadDir, randomName);
       await fs.writeFile(filePath, buffer);
 
-      const localUrl = `/uploads/cms/${type}/${randomName}`;
+      const localUrl = `/api/uploads/cms/${type}/${randomName}`;
       return NextResponse.json({
         url: localUrl,
         pathname: localUrl,
@@ -157,12 +157,20 @@ export async function DELETE(request: Request) {
     const { url } = await request.json();
 
     // Handle local file deletion
-    if (url && typeof url === "string" && url.startsWith("/uploads/")) {
-      const filePath = path.join(process.cwd(), "public", url.replace(/^\//, ""));
-      try {
-        await fs.unlink(filePath);
-      } catch (err) {
-        // ignore if already deleted
+    if (
+      url &&
+      typeof url === "string" &&
+      (url.startsWith("/uploads/") || url.startsWith("/api/uploads/"))
+    ) {
+      const relativeUploadPath = url.replace(/^\/api\/uploads\//, "uploads/").replace(/^\//, "");
+      const uploadsRoot = path.resolve(process.cwd(), "public", "uploads");
+      const filePath = path.resolve(process.cwd(), "public", relativeUploadPath);
+      if (filePath.startsWith(`${uploadsRoot}${path.sep}`)) {
+        try {
+          await fs.unlink(filePath);
+        } catch {
+          // ignore if already deleted
+        }
       }
       return NextResponse.json({ success: true });
     }

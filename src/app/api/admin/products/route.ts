@@ -5,12 +5,15 @@ import { productSchema } from "@/lib/schemas/product";
 import { recordAuditLog } from "@/lib/audit";
 import { triggerCmsRevalidation } from "@/lib/revalidate";
 import { getCategoryPlaceholder } from "@/lib/utils/placeholders";
+import { syncMissingProductsFromCategories } from "@/lib/products/sync-product-catalog";
 
 export async function GET(request: Request) {
   const session = await getAdminSession();
   if (!session) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
+
+  await syncMissingProductsFromCategories();
 
   const { searchParams } = new URL(request.url);
   const search = searchParams.get("search") || "";
@@ -134,10 +137,11 @@ export async function POST(request: Request) {
     });
 
     // Sync to ProductCategory table for UI pages
+    let syncedSlug = parsed.code;
     try {
       const groupPrefix = parsed.code.split("-")[0] || "EL";
       const slug = parsed.code.toLowerCase().replace(/[^a-z0-9]+/g, "-");
-      await (db as any).productCategory.upsert({
+      const syncedCategory = await (db as any).productCategory.upsert({
         where: { code: parsed.code },
         update: {
           title: parsed.title,
@@ -161,6 +165,9 @@ export async function POST(request: Request) {
           status: "PUBLISHED",
         },
       });
+      if (syncedCategory?.slug) {
+        syncedSlug = syncedCategory.slug;
+      }
     } catch (catErr) {
       console.error("Failed to sync created product to ProductCategory:", catErr);
     }
@@ -173,7 +180,7 @@ export async function POST(request: Request) {
       summary: `Created product "${created.title}" (${created.code})`,
     });
 
-    triggerCmsRevalidation("product", created.code);
+    triggerCmsRevalidation("product", syncedSlug);
 
     return NextResponse.json({ item: created }, { status: 201 });
   } catch (error: any) {

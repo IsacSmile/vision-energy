@@ -202,7 +202,9 @@ export default function BrandImage({
     onError?.(e);
   };
 
-  const isDataUrl = typeof src === 'string' && src.startsWith('data:');
+  const isUnoptimizedSrc =
+    typeof src === 'string' &&
+    (src.startsWith('data:') || src.startsWith('/api/uploads/') || src.startsWith('/uploads/'));
 
   return (
     <>
@@ -214,7 +216,7 @@ export default function BrandImage({
         onError={handleError}
         className={`${className} ${hasError ? 'opacity-0' : ''}`}
         {...rest}
-        unoptimized={rest.unoptimized ?? isDataUrl}
+        unoptimized={rest.unoptimized ?? isUnoptimizedSrc}
       />
 
       {/* Revealed only after the underlying image loads cleanly */}

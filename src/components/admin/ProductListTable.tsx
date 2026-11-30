@@ -308,6 +308,11 @@ export function ProductListTable({
                           fill
                           sizes="48px"
                           className="object-cover"
+                          unoptimized={
+                            imageUrl.startsWith("data:") ||
+                            imageUrl.startsWith("/api/uploads/") ||
+                            imageUrl.startsWith("/uploads/")
+                          }
                         />
                       </div>
                     </td>

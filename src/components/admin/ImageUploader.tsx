@@ -72,7 +72,12 @@ export default function ImageUploader({
   };
 
   const handleRemove = async () => {
-    if (value && value.includes("public.blob.vercel-storage.com")) {
+    if (
+      value &&
+      (value.includes("public.blob.vercel-storage.com") ||
+        value.startsWith("/api/uploads/") ||
+        value.startsWith("/uploads/"))
+    ) {
       try {
         await fetch("/api/admin/upload", {
           method: "DELETE",
@@ -128,7 +133,17 @@ export default function ImageUploader({
       {value ? (
         <div className="relative rounded-xl overflow-hidden border border-[#1F2937] bg-[#050608] p-2 flex items-center gap-4">
           <div className="w-20 h-20 relative bg-black/40 rounded-lg overflow-hidden shrink-0 border border-[#1F2937]">
-            <Image src={value} alt={altValue || "Preview"} fill className="object-cover" />
+            <Image
+              src={value}
+              alt={altValue || "Preview"}
+              fill
+              className="object-cover"
+              unoptimized={
+                value.startsWith("data:") ||
+                value.startsWith("/api/uploads/") ||
+                value.startsWith("/uploads/")
+              }
+            />
           </div>
           <div className="flex-1 min-w-0 space-y-1">
             <p className="text-xs font-mono text-gray-300 truncate">{value}</p>

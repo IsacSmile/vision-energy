@@ -1,6 +1,16 @@
 import { z } from "zod";
 
-export const PRODUCT_CATEGORIES = ["Electrical", "Mechanical", "Solar", "Laboratory"] as const;
+export const PRODUCT_CATEGORIES = [
+  "Electrical",
+  "Mechanical",
+  "Solar",
+  "Laboratory",
+  "Security & Fire Systems",
+  "Safety & Traffic Equipment",
+  "Industrial Packaging",
+  "Identification & Marking",
+  "Sports & Fitness Equipment",
+] as const;
 export type ProductCategoryType = (typeof PRODUCT_CATEGORIES)[number];
 
 export const productSchema = z
@@ -26,12 +36,12 @@ export const productSchema = z
           .string()
           .trim()
           .min(1, "Include item cannot be empty")
-          .max(60, "Include item must be at most 60 characters")
+          .max(120, "Include item must be at most 120 characters")
       )
       .min(1, "At least 1 included item is required")
       .max(15, "At most 15 included items allowed"),
     category: z.enum(PRODUCT_CATEGORIES, {
-      message: "Category must be Electrical, Mechanical, Solar, or Laboratory",
+      message: "Please select a valid product category",
     }),
     subcategoryGroup: z
       .string()

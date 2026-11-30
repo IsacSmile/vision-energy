@@ -585,6 +585,11 @@ export function ProductForm({ initialData, isEdit = false }: ProductFormProps) {
                 fill
                 sizes="400px"
                 className="object-cover"
+                unoptimized={
+                  imageUrl.startsWith("data:") ||
+                  imageUrl.startsWith("/api/uploads/") ||
+                  imageUrl.startsWith("/uploads/")
+                }
               />
               {isPlaceholder && (
                 <div className="absolute bottom-3 right-3 rounded-md bg-slate-950/85 px-2.5 py-1 text-xs font-semibold text-slate-300 border border-slate-800 backdrop-blur-sm">
@@ -605,7 +610,10 @@ export function ProductForm({ initialData, isEdit = false }: ProductFormProps) {
                 <input
                   type="file"
                   accept="image/jpeg,image/png,image/webp"
-                  onChange={(e) => handleFileUpload(e.target.files)}
+                  onChange={(e) => {
+                    handleFileUpload(e.target.files);
+                    e.target.value = "";
+                  }}
                   disabled={isUploading}
                   className="absolute inset-0 cursor-pointer opacity-0"
                 />
