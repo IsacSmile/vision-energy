@@ -6,8 +6,8 @@ import { ArrowUpRight, X } from 'lucide-react';
 
 const OFFICE_LANDLINE_DISPLAY = '+971 7 204 2763';
 const OFFICE_LANDLINE_TEL = '+97172042763';
-const WHATSAPP_DISPLAY = '+971 54 700 4616';
-const WHATSAPP_URL = 'https://wa.me/971547004616';
+const WHATSAPP_DISPLAY = '+971 50 768 6700';
+const WHATSAPP_URL = 'https://wa.me/971507686700';
 
 /**
  * Desk landline telephone SVG icon for the Office Land Phone action.

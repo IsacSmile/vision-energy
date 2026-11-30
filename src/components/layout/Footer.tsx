@@ -133,7 +133,7 @@ export default function Footer({ services = [] }: FooterProps) {
                 A Commitment to Quality
               </p>
               <p className="text-xs !text-white/80 leading-relaxed">
-                Established 2018 · Over 160 projects completed. Specialist lightning protection, earthing, electrical, mechanical, renewable, gym &amp; laboratory solutions across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.
+                Established in 2018. Specialist lightning protection, earthing, electrical, mechanical, renewable, gym &amp; laboratory solutions across UAE, and GCC.
               </p>
             </div>
 

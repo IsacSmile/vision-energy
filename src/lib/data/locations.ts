@@ -353,7 +353,7 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
         id: 'faq-rak-hq',
         question: 'Where is Vision Energy International located in Ras Al Khaimah?',
         answer:
-          'Our head office is located at RAK Business Centre BC4, RAK FTZ Business Park, P.O Box 17111, Al Nakheel, Ras Al Khaimah, UAE. Reach our desk on +971 7 204 2763 or WhatsApp +971 54 700 4616.',
+          'Our head office is located at RAK Business Centre BC4, RAK FTZ Business Park, P.O Box 17111, Al Nakheel, Ras Al Khaimah, UAE. Reach our desk on +971 7 204 2763 or WhatsApp +971 50 768 6700.',
       },
       {
         id: 'faq-rak-industrial',
@@ -432,7 +432,7 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
         id: 'faq-rak-contact',
         question: 'How can contractors in RAK book an urgent earthing survey or BOQ review?',
         answer:
-          'Call our Ras Al Khaimah landline directly at +971 7 204 2763, message +971 54 700 4616 on WhatsApp, or email drawings to info@visionenergyme.com.',
+          'Call our Ras Al Khaimah landline directly at +971 7 204 2763, message +971 50 768 6700 on WhatsApp, or email drawings to info@visionenergyme.com.',
       },
     ],
   },
@@ -499,7 +499,7 @@ const WAVE1_DATA: Record<`${Wave1LocationSlug}:${Wave1ServiceSlug}`, LocationSer
         id: 'faq-gcc-quotes',
         question: 'How do GCC contractors request LPS datasheets or BOQ pricing?',
         answer:
-          'Send your project drawings or bill of quantities to info@visionenergyme.com, call +971 7 204 2763, or message +971 54 700 4616 on WhatsApp with GCC specified as the delivery location.',
+          'Send your project drawings or bill of quantities to info@visionenergyme.com, call +971 7 204 2763, or message +971 50 768 6700 on WhatsApp with GCC specified as the delivery location.',
       },
     ],
   },

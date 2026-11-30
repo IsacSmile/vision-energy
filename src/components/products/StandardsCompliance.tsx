@@ -41,8 +41,8 @@ const LPS_STANDARDS: ComplianceItem[] = [
 
 const AUTHORITY_COMPLIANCE: ComplianceItem[] = [
   {
-    code: 'ADDC',
-    description: 'Abu Dhabi Distribution',
+    code: 'TAQA (ADWEA)',
+    description: 'Abu Dhabi Water and Electricity Authority',
   },
   {
     code: 'DoE',
@@ -67,6 +67,10 @@ const AUTHORITY_COMPLIANCE: ComplianceItem[] = [
   {
     code: 'Etihad WE',
     description: 'Federal Utility (FEWA)',
+  },
+  {
+    code: 'ADDC',
+    description: 'Abu Dhabi Distribution Company',
   },
 ];
 

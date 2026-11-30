@@ -108,7 +108,7 @@ export default function ContactPage() {
 
             {/* Tappable Card 3: Direct Email */}
             <a
-              href={`mailto:${dictionary.company.email}`}
+              href="mailto:engineering@visionenergyme.com"
               className="w-full bg-[#0D1117] border border-white/10 hover:border-[#8DC63F] p-4 rounded-xl flex items-center justify-between transition-all active:scale-[0.98] group shadow-lg"
             >
               <div className="flex items-center gap-3">
@@ -118,7 +118,7 @@ export default function ContactPage() {
                 <div>
                   <span className="text-xs font-bold text-gray-400 block uppercase tracking-wider">Email Technical Team</span>
                   <span className="text-sm font-extrabold text-white group-hover:text-[#8DC63F] transition-colors">
-                    {dictionary.company.email}
+                    engineering@visionenergyme.com
                   </span>
                 </div>
               </div>
@@ -148,27 +148,34 @@ export default function ContactPage() {
           </div>
 
           {/* Regional Coverage & Company Facts Block */}
-          <div className="p-4 bg-[#0D1117] border border-white/10 rounded-xl space-y-3">
-            <span className="text-xs font-bold text-[#8DC63F] uppercase tracking-wider block">
-              Offices &amp; Markets Served
-            </span>
-            <div className="flex flex-wrap gap-2 text-xs">
-              <span className="px-3 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
-                Ras Al Khaimah (Head Office)
+          <div className="p-4 bg-[#0D1117] border border-white/10 rounded-xl space-y-4">
+            <div className="space-y-2.5">
+              <span className="text-xs font-bold text-[#8DC63F] uppercase tracking-wider block">
+                Offices
               </span>
-              <span className="px-3.5 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
-                Dubai Branch
-              </span>
-              <span className="px-3.5 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
-                Abu Dhabi Branch
-              </span>
-              <span className="px-3.5 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
-                GCC (Project Supply &amp; Technical Support)
-              </span>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <span className="px-3 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
+                  Ras Al Khaimah (Head Office)
+                </span>
+                <span className="px-3.5 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
+                  Dubai Branch
+                </span>
+                <span className="px-3.5 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
+                  Abu Dhabi Branch
+                </span>
+              </div>
             </div>
-            <p className="text-[11px] text-[#A9B4C0] leading-relaxed">
-              Established 2018 · Over 160 projects completed · Operating Hours: Gulf Standard Time (GMT+4) — call +971 7 204 2763 or WhatsApp +971 54 700 4616 for immediate technical assistance.
-            </p>
+
+            <div className="space-y-2.5">
+              <span className="text-xs font-bold text-[#8DC63F] uppercase tracking-wider block">
+                Markets Served
+              </span>
+              <div className="flex flex-wrap gap-2 text-xs">
+                <span className="px-3 py-1 bg-[#050608] border border-white/10 rounded-full text-white font-medium">
+                  UAE &amp; GCC
+                </span>
+              </div>
+            </div>
           </div>
 
           {/* Lazy-loaded Interactive Map Container */}

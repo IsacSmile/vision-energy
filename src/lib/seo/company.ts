@@ -31,7 +31,7 @@ export const COMPANY_FACTS = {
     landlineHref: 'tel:+97172042763',
     mobile: '+971 54 700 4616',
     mobileHref: 'tel:+971547004616',
-    whatsappUrl: 'https://wa.me/971547004616',
+    whatsappUrl: 'https://wa.me/971507686700',
   },
   email: 'info@visionenergyme.com',
   emailHref: 'mailto:info@visionenergyme.com',

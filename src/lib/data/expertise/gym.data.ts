@@ -123,7 +123,7 @@ export const gymData: ExpertiseTabConfig = {
           },
         ],
         footnote:
-          'Direct technical support available via +971 7 204 2763, WhatsApp +971 54 700 4616, or info@visionenergyme.com.',
+          'Direct technical support available via +971 7 204 2763, WhatsApp +971 50 768 6700, or info@visionenergyme.com.',
       },
     },
   ],

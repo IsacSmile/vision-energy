@@ -192,46 +192,23 @@ export default async function ServicesListingPage() {
               ))}
             </ol>
 
-            {/* Regional Delivery Coverage Links (UAE Primary & GCC Secondary) */}
-            <nav
+            {/* Regional Delivery Coverage */}
+            <div
               aria-label="Regional engineering service coverage"
-              className="mt-12 p-6 rounded-2xl bg-[#0D1117] border border-white/10 space-y-4"
+              className="mt-12 p-8 rounded-2xl bg-[#0D1117] border border-white/10 text-center space-y-5"
             >
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                <h3 className="text-sm sm:text-base font-bold text-white">
-                  Regional Engineering Coverage: UAE &amp; GCC
-                </h3>
-                <span className="text-xs text-[#A9B4C0]">
-                  Ras Al Khaimah HQ · Dubai &amp; Abu Dhabi Branches · GCC Supply
-                </span>
-              </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-semibold">
-                <Link href="/uae/dubai/lightning-protection" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
-                  Dubai Lightning Protection →
-                </Link>
-                <Link href="/uae/dubai/earthing-grounding" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
-                  Dubai Earthing &amp; Grounding →
-                </Link>
-                <Link href="/uae/abu-dhabi/lightning-protection" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
-                  Abu Dhabi Lightning Protection →
-                </Link>
-                <Link href="/uae/abu-dhabi/earthing-grounding" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
-                  Abu Dhabi Earthing &amp; Grounding →
-                </Link>
-                <Link href="/uae/ras-al-khaimah/lightning-protection" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
-                  Ras Al Khaimah LPS (HQ) →
-                </Link>
-                <Link href="/uae/ras-al-khaimah/earthing-grounding" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-white transition-colors">
-                  Ras Al Khaimah Earthing →
-                </Link>
-                <Link href="/gcc/lightning-protection" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-[#8DC63F] transition-colors">
-                  GCC Lightning Supply →
-                </Link>
-                <Link href="/gcc/earthing-grounding" className="px-3.5 py-2.5 rounded-xl bg-[#050608] border border-white/10 hover:border-[#8DC63F] text-[#8DC63F] transition-colors">
-                  GCC Earthing &amp; SPDs →
+              <h3 className="text-lg sm:text-xl font-bold text-white">
+                Regional Engineering Coverage
+              </h3>
+              <div className="flex justify-center">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center justify-center px-7 py-2.5 rounded-full bg-[#0B65B3] hover:bg-[#0c72ca] text-white font-semibold text-sm transition-colors shadow-sm"
+                >
+                  UAE &amp; GCC
                 </Link>
               </div>
-            </nav>
+            </div>
           </div>
         </section>
 
