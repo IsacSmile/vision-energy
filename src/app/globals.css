@@ -596,9 +596,13 @@ html.light .text-white\/50:not(footer *):not([data-dark-hero="true"] *):not(.ser
   color: #334155 !important;
 }
 
-/* Ensure all paragraphs inside sections have high-contrast clear readable text in light mode */
+/* Ensure all paragraphs and lists inside sections/articles have high-contrast clear readable text in light mode */
 html.light section:not([data-dark-hero="true"]):not([data-hero-section]):not(.services-hero):not(.service-detail-hero):not([data-preserve-contrast="true"]):not([data-preserve-contrast="true"] *) p:not([data-preserve-contrast] *),
+html.light article:not([data-preserve-contrast="true"]),
 html.light article p:not([data-preserve-contrast] *),
+html.light article li:not([data-preserve-contrast] *),
+html.light article ul:not([data-preserve-contrast] *),
+html.light article ol:not([data-preserve-contrast] *),
 html.light main:not([data-dark-hero="true"]):not([data-preserve-contrast="true"]):not([data-preserve-contrast="true"] *) p:not([data-preserve-contrast] *) {
   color: #334155;
 }

@@ -235,7 +235,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       )}
 
       {/* Article Body Content */}
-      <article className="border-t border-[#1F2937]/80 pt-8 text-[#D1D5DB] text-base sm:text-[18px] leading-[1.85] space-y-6">
+      <article className="border-t border-[#1F2937]/80 pt-8 text-[#334155] dark:text-[#D1D5DB] text-base sm:text-[18px] leading-[1.85] space-y-6">
         <section aria-labelledby="article-technical-context" className="p-5 rounded-xl bg-[#0D1117] border border-white/10 space-y-2">
           <h2 id="article-technical-context" className="text-lg sm:text-xl font-bold text-white">
             Technical Engineering Overview

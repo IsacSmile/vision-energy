@@ -84,7 +84,7 @@ export async function GET() {
           ...oldDraftServices.map((s) => ({
             type: "Service Scope",
             title: s.title,
-            href: `/admin/services/${s.id}`,
+            href: `/admin/services/${s.id}/edit`,
             updatedAt: s.updatedAt.toISOString(),
           })),
           ...oldDraftPosts.map((b) => ({
@@ -97,7 +97,7 @@ export async function GET() {
         servicesWithUnconfirmedSteps: servicesWithUnconfirmedSteps.map((s) => ({
           id: s.id,
           title: s.title,
-          href: `/admin/services/${s.id}`,
+          href: `/admin/services/${s.id}/edit`,
         })),
       },
       latestEnquiries: {

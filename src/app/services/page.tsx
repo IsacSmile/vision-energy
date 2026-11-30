@@ -55,14 +55,14 @@ export default async function ServicesListingPage() {
   const publishedServices = rawServices.map((service) => {
     const rawImg = service.content?.image;
     const safeImage =
-      typeof rawImg === 'string' && !rawImg.startsWith('data:')
+      typeof rawImg === 'string' && rawImg.trim().length > 0
         ? rawImg
         : service.slug === 'surge-protection-and-bonding'
         ? '/images/surge-protection-bonding.webp'
         : undefined;
     const rawHeroImg = service.content?.hero?.imageUrl;
     const safeHeroImage =
-      typeof rawHeroImg === 'string' && !rawHeroImg.startsWith('data:')
+      typeof rawHeroImg === 'string' && rawHeroImg.trim().length > 0
         ? rawHeroImg
         : safeImage;
 
