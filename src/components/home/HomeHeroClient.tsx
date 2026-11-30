@@ -586,6 +586,9 @@ export default function HomeHeroClient() {
           aria-label="Hero product & solution categories"
         >
           {HERO_SLIDES.map((slide, idx) => {
+            if (slide.id === 'delivering-excellence-multiple-sectors') {
+              return null;
+            }
             const isSelected = idx === currentSlide;
             const SlideIcon = slide.badgeIcon;
             return (
