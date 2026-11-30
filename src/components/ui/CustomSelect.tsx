@@ -19,6 +19,8 @@ interface CustomSelectProps {
   buttonClassName?: string;
   size?: 'sm' | 'md';
   align?: 'left' | 'right';
+  variant?: 'pill' | 'field';
+  hasError?: boolean;
 }
 
 export default function CustomSelect({
@@ -32,6 +34,8 @@ export default function CustomSelect({
   buttonClassName = '',
   size = 'md',
   align = 'right',
+  variant = 'pill',
+  hasError = false,
 }: CustomSelectProps) {
   const [isOpen, setIsOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -68,12 +72,33 @@ export default function CustomSelect({
   const sizeClasses =
     size === 'sm'
       ? 'h-9 px-3 text-xs gap-1.5'
-      : 'h-11 px-4 text-sm gap-2';
+      : 'h-11 px-3.5 text-sm gap-2';
 
   const alignClasses = align === 'right' ? 'right-0' : 'left-0';
 
+  const isField = variant === 'field';
+  const triggerBaseClasses = isField
+    ? `w-full rounded-xl bg-[#F8FAFC] dark:bg-[#050608] border ${
+        hasError
+          ? 'border-red-500/80'
+          : isOpen
+            ? 'border-[#0B65B3] dark:border-[#8DC63F]'
+            : 'border-slate-300 dark:border-[#1F2937] hover:border-[#0B65B3]/70 dark:hover:border-[#8DC63F]/60'
+      } font-medium flex items-center justify-between transition-colors select-none focus:outline-none focus:border-[#0B65B3] dark:focus:border-[#8DC63F]`
+    : `w-full rounded-full bg-[#050608] border border-[#1F2937] hover:border-[#8DC63F]/50 text-white font-medium flex items-center justify-between transition-colors select-none focus:outline-none focus:ring-2 focus:ring-[#8DC63F] focus:border-[#8DC63F]`;
+
+  const triggerTextClass = isField
+    ? selectedOption
+      ? 'text-slate-900 dark:text-white'
+      : 'text-slate-400 dark:text-[#6B7280] font-normal'
+    : '';
+
+  const popoverClasses = isField
+    ? `absolute top-full mt-1.5 min-w-[180px] w-full max-h-60 overflow-y-auto custom-scrollbar z-50 bg-white dark:bg-[#0D1117] border border-slate-200 dark:border-[#1F2937] rounded-xl shadow-xl p-1.5 space-y-0.5 backdrop-blur-md animate-in fade-in zoom-in-95 duration-150 ${alignClasses}`
+    : `absolute top-full mt-2 min-w-[180px] w-full max-h-60 overflow-y-auto custom-scrollbar z-50 bg-[#0D1117] border border-[#1F2937] rounded-2xl shadow-2xl p-1.5 space-y-0.5 backdrop-blur-md animate-in fade-in zoom-in-95 duration-150 ${alignClasses}`;
+
   return (
-    <div ref={containerRef} className={`relative inline-block ${className}`}>
+    <div ref={containerRef} className={`relative ${isField ? 'block w-full' : 'inline-block'} ${className}`}>
       {/* Trigger Button */}
       <button
         id={id}
@@ -83,42 +108,49 @@ export default function CustomSelect({
         aria-haspopup="listbox"
         aria-label={ariaLabel || selectedOption?.label || placeholder}
         onClick={() => setIsOpen(!isOpen)}
-        className={`w-full rounded-full bg-[#050608] border border-[#1F2937] hover:border-[#8DC63F]/50 text-white font-medium flex items-center justify-between transition-colors select-none focus:outline-none focus:ring-2 focus:ring-[#8DC63F] focus:border-[#8DC63F] ${sizeClasses} ${buttonClassName}`}
+        className={`${triggerBaseClasses} ${sizeClasses} ${buttonClassName}`}
       >
-        <span className="truncate">
+        <span className={`truncate ${triggerTextClass}`}>
           {selectedOption ? selectedOption.label : placeholder}
         </span>
         <ChevronDown
-          className={`w-4 h-4 text-[#8DC63F] shrink-0 transition-transform duration-250 ${
-            isOpen ? 'rotate-180' : ''
-          }`}
+          className={`w-4 h-4 shrink-0 transition-transform duration-200 ${
+            isField ? 'text-slate-400 dark:text-[#8DC63F]' : 'text-[#8DC63F]'
+          } ${isOpen ? 'rotate-180' : ''}`}
         />
       </button>
 
       {/* Custom Dropdown Popover Panel */}
       {isOpen && (
-        <div
-          role="listbox"
-          tabIndex={-1}
-          className={`absolute top-full mt-2 min-w-[180px] w-full max-h-60 overflow-y-auto z-50 bg-[#0D1117] border border-[#1F2937] rounded-2xl shadow-2xl p-1.5 space-y-0.5 backdrop-blur-md animate-in fade-in zoom-in-95 duration-150 ${alignClasses}`}
-        >
+        <div role="listbox" tabIndex={-1} className={popoverClasses}>
           {options.map((opt) => {
             const isSelected = opt.value === value;
+            const optionClasses = isField
+              ? isSelected
+                ? 'bg-[#0B65B3]/10 text-[#0B65B3] dark:bg-[#8DC63F]/15 dark:text-[#8DC63F] font-semibold'
+                : 'text-slate-700 hover:bg-slate-100 hover:text-slate-900 dark:text-white/80 dark:hover:text-white dark:hover:bg-white/5'
+              : isSelected
+                ? 'bg-[#8DC63F]/15 text-[#8DC63F] font-semibold'
+                : 'text-white/80 hover:text-white hover:bg-white/5';
+
             return (
-              <div
+              <button
                 key={opt.value}
+                type="button"
                 role="option"
                 aria-selected={isSelected}
                 onClick={() => handleSelect(opt.value)}
-                className={`w-full px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium flex items-center justify-between cursor-pointer transition-colors select-none ${
-                  isSelected
-                    ? 'bg-[#8DC63F]/15 text-[#8DC63F] font-semibold'
-                    : 'text-white/80 hover:text-white hover:bg-white/5'
-                }`}
+                className={`w-full px-3 py-2 rounded-lg text-left text-xs sm:text-sm font-medium flex items-center justify-between cursor-pointer transition-colors select-none ${optionClasses}`}
               >
                 <span className="truncate">{opt.label}</span>
-                {isSelected && <Check className="w-4 h-4 text-[#8DC63F] shrink-0 ml-2" />}
-              </div>
+                {isSelected && (
+                  <Check
+                    className={`w-4 h-4 shrink-0 ml-2 ${
+                      isField ? 'text-[#0B65B3] dark:text-[#8DC63F]' : 'text-[#8DC63F]'
+                    }`}
+                  />
+                )}
+              </button>
             );
           })}
         </div>

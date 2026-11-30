@@ -5,7 +5,7 @@ import { serviceEnquirySchema } from '@/lib/validation';
 export const dynamic = 'force-dynamic';
 import { checkRateLimit } from '@/lib/rate-limit';
 import { sendNotificationEmail } from '@/lib/email';
-import { crypto } from 'next/dist/compiled/@edge-runtime/primitives';
+import crypto from 'crypto';
 
 export async function POST(request: Request) {
   try {
@@ -35,7 +35,7 @@ export async function POST(request: Request) {
 
     // Generate unique reference string: SRV-20260919-A1B2
     const dateStr = new Date().toISOString().slice(0, 10).replace(/-/g, '');
-    const randStr = Math.random().toString(36).substring(2, 6).toUpperCase();
+    const randStr = crypto.randomBytes(2).toString('hex').toUpperCase();
     const reference = `SRV-${dateStr}-${randStr}`;
 
     const enquiry = await db.serviceEnquiry.create({
