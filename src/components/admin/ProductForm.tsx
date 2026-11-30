@@ -6,7 +6,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useForm, useFieldArray } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { upload } from "@vercel/blob/client";
 import {
   Upload,
   AlertCircle,
@@ -150,16 +149,23 @@ export function ProductForm({ initialData, isEdit = false }: ProductFormProps) {
     setUploadProgress(10);
 
     try {
-      const newBlob = await upload(file.name, file, {
-        access: "public",
-        handleUploadUrl: "/api/admin/products/upload-token",
-        clientPayload: JSON.stringify({
-          productId: initialData?.id || "draft",
-        }),
-        onUploadProgress: (p) => setUploadProgress(Math.round(p.percentage)),
+      const formData = new FormData();
+      formData.append("file", file);
+      formData.append("type", "products");
+
+      setUploadProgress(45);
+      const res = await fetch("/api/admin/upload", {
+        method: "POST",
+        body: formData,
       });
 
-      setImageUrl(newBlob.url);
+      const data = await res.json();
+      if (!res.ok) {
+        throw new Error(data.error || "Upload failed.");
+      }
+
+      setUploadProgress(100);
+      setImageUrl(data.url);
       setIsPlaceholder(false);
       if (!imageAlt || imageAlt.includes("— sample image")) {
         setImageAlt(watch("title") || file.name.replace(/\.[^/.]+$/, ""));

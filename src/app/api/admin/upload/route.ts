@@ -63,8 +63,14 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "No file uploaded" }, { status: 400 });
     }
 
-    const maxSizeBytes = type === "services" ? 500 * 1024 : MAX_FILE_SIZE_BYTES;
-    const maxSizeLabel = type === "services" ? "500 KB" : "3 MB";
+    const maxSizeBytes =
+      type === "services"
+        ? 500 * 1024
+        : type === "products"
+          ? 5 * 1024 * 1024
+          : MAX_FILE_SIZE_BYTES;
+    const maxSizeLabel =
+      type === "services" ? "500 KB" : type === "products" ? "5 MB" : "3 MB";
 
     if (file.size > maxSizeBytes) {
       return NextResponse.json(
