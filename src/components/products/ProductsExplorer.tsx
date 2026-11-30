@@ -633,32 +633,6 @@ export default function ProductsExplorer({
     return null;
   }, [fullTree, effectiveSubId]);
 
-  // Human-readable live summary string for desktop & mobile toolbars
-  const liveSummaryText = useMemo(() => {
-    const count = filteredCategories.length;
-    const itemWord = count === 1 ? 'product' : 'products';
-    if (isSearchActive) {
-      return `Showing ${count} ${itemWord}`;
-    }
-    if (activeSubNode) {
-      return `Showing ${count} ${itemWord} in ${activeSubNode.label}`;
-    }
-    if (activeMainNode && !rawGroupParamActive(groupParam)) {
-      return `Showing ${count} ${itemWord} across ${activeMainNode.subcategories.length} subcategories`;
-    }
-    if (groupParam && groupParam !== 'ALL') {
-      return `Showing ${count} ${itemWord} in ${getGroupLabel(groupParam)}`;
-    }
-    return `Showing ${count} ${itemWord} across ${fullTree.length} categories`;
-  }, [
-    filteredCategories.length,
-    isSearchActive,
-    activeSubNode,
-    activeMainNode,
-    groupParam,
-    fullTree.length,
-  ]);
-
   // Scroll active chip into view on mobile strip
   useEffect(() => {
     if (activeChipRef.current) {
@@ -845,10 +819,6 @@ export default function ProductsExplorer({
 
           {/* DESKTOP TOOLBAR RIGHT */}
           <div className="hidden lg:flex items-center gap-6">
-            <span className="text-sm font-medium text-[#A9B4C0]" aria-live="polite">
-              {liveSummaryText}
-            </span>
-
             <div className="flex items-center gap-2">
               <label htmlFor="desktop-sort" className="text-sm text-[#A9B4C0] font-medium">
                 Sort:
@@ -988,12 +958,8 @@ export default function ProductsExplorer({
           </div>
         )}
 
-        {/* Mobile Summary Row */}
-        <div className="px-5 py-2.5 flex items-center justify-between border-t border-[#1F2937]/40 text-xs text-[#A9B4C0]">
-          <span aria-live="polite" aria-atomic="true" className="truncate pr-2">
-            {liveSummaryText}
-          </span>
-
+        {/* Mobile Sort Row */}
+        <div className="px-5 py-2.5 flex items-center justify-end border-t border-[#1F2937]/40 text-xs text-[#A9B4C0]">
           <div className="flex items-center gap-1.5 shrink-0">
             <span className="text-xs text-[#A9B4C0] font-medium">Sort:</span>
             <CustomSelect
@@ -1378,11 +1344,11 @@ export default function ProductsExplorer({
                   </p>
                   <div className="flex flex-col space-y-1.5 text-xs">
                     <a
-                      href="tel:+97172042763"
+                      href="tel:+971507686700"
                       className="inline-flex items-center gap-2 text-[#8DC63F] hover:underline font-semibold"
                     >
                       <Phone className="w-3.5 h-3.5" />
-                      <span>+971 7 204 2763</span>
+                      <span>+971 50 768 6700</span>
                     </a>
                     <button
                       type="button"

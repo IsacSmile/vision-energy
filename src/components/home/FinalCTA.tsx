@@ -180,7 +180,7 @@ export default function FinalCTA({
                       <div className="relative inline-block group/item">
                         <a
                           href="tel:+97172042763"
-                          className="relative text-[22px] lg:text-[clamp(1.5rem,2.2vw,2rem)] font-medium text-white tabular-nums hover:text-[#8DC63F] transition-colors inline-flex items-center gap-2 min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 active:opacity-70"
+                          className="relative text-[18px] sm:text-[20px] lg:text-[22px] font-medium text-white tabular-nums hover:text-[#8DC63F] transition-colors inline-flex items-center gap-2 min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 active:opacity-70"
                         >
                           +971 7 204 2763
                           <ArrowUpRight className="w-5 h-5 text-[#8DC63F] opacity-0 group-hover/item:opacity-100 group-hover/item:translate-x-1 transition-all shrink-0" />
@@ -190,7 +190,7 @@ export default function FinalCTA({
                       <div className="relative block group/item">
                         <a
                           href="tel:+971547004616"
-                          className="relative text-[22px] lg:text-[clamp(1.5rem,2.2vw,2rem)] font-medium text-white tabular-nums hover:text-[#8DC63F] transition-colors inline-flex items-center gap-2 min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 active:opacity-70"
+                          className="relative text-[18px] sm:text-[20px] lg:text-[22px] font-medium text-white tabular-nums hover:text-[#8DC63F] transition-colors inline-flex items-center gap-2 min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 active:opacity-70"
                         >
                           +971 54 700 4616
                           <ArrowUpRight className="w-5 h-5 text-[#8DC63F] opacity-0 group-hover/item:opacity-100 group-hover/item:translate-x-1 transition-all shrink-0" />

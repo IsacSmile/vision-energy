@@ -128,7 +128,9 @@ export default function Footer({ services = [] }: FooterProps) {
 
             <div className="space-y-2 max-w-[34ch]">
               <p className="text-sm font-semibold !text-white leading-snug">
-                One Company. Multiple Solutions. A Commitment to Quality
+                One Company. Multiple Solutions.
+                <br />
+                A Commitment to Quality
               </p>
               <p className="text-xs !text-white/80 leading-relaxed">
                 Established 2018 · Over 160 projects completed. Specialist lightning protection, earthing, electrical, mechanical, renewable, gym &amp; laboratory solutions across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.
@@ -308,8 +310,8 @@ export default function Footer({ services = [] }: FooterProps) {
                     <span className="block !text-white/90 font-medium">
                       HQ: Ras Al Khaimah, UAE
                     </span>
-                    <span className="block !text-white/70">
-                      Branches: Dubai &amp; Abu Dhabi · Markets: UAE &amp; GCC
+                    <span className="block !text-white/70 whitespace-nowrap">
+                      Branches: Dubai &amp; Abu Dhabi
                     </span>
                   </div>
                 </div>

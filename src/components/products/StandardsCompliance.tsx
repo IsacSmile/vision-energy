@@ -50,19 +50,19 @@ const AUTHORITY_COMPLIANCE: ComplianceItem[] = [
   },
   {
     code: 'ADCDA',
-    description: 'Civil Defence Authority',
+    description: 'Abu Dhabi Civil Defence Authority',
   },
   {
-    code: 'Abu Dhabi Municipality',
-    description: 'Municipal Town Planning',
+    code: 'ADM',
+    description: 'Abu Dhabi Municipality',
   },
   {
     code: 'DEWA',
-    description: 'Dubai Electricity & Water',
+    description: 'Dubai Electricity & Water Authority',
   },
   {
     code: 'SEWA',
-    description: 'Sharjah Electricity & Water',
+    description: 'Sharjah Electricity & Water Authority',
   },
   {
     code: 'Etihad WE',

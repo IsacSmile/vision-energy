@@ -260,32 +260,6 @@ export const MAIN_CATEGORIES: MainCategoryDef[] = [
     ],
   },
   {
-    id: 'safety-security-id',
-    label: 'Safety, Security & Identification',
-    description:
-      'CCTV surveillance, emergency alarm systems, weather stations, fire protection gear, PPE, safety marking tapes, engraved nameplates, and packaging.',
-    iconGroup: 'SG',
-    subcategories: [
-      {
-        id: 'cctv-alarms-weather',
-        label: 'CCTV, Alarms & Weather Monitoring',
-        codes: ['SG-01', 'SG-02', 'SG-04'],
-      },
-      {
-        id: 'fire-safety-ppe',
-        label: 'Fire Protection, Marking & PPE',
-        codes: ['SG-03', 'SF-01', 'SF-02'],
-        groupPrefixes: ['SG', 'SF'],
-      },
-      {
-        id: 'engraving-tagging-packaging',
-        label: 'Engraved Plates, Tags & Packaging',
-        codes: ['ID-01', 'PK-01'],
-        groupPrefixes: ['ID', 'PK'],
-      },
-    ],
-  },
-  {
     id: 'laboratory',
     label: 'Laboratory Equipment & Supplies',
     description:
@@ -351,6 +325,32 @@ export const MAIN_CATEGORIES: MainCategoryDef[] = [
         id: 'lab-furniture',
         label: 'Laboratory Furniture & Storage',
         groupPrefixes: ['LF'],
+      },
+    ],
+  },
+  {
+    id: 'safety-security-id',
+    label: 'Safety, Security & Identification',
+    description:
+      'CCTV surveillance, emergency alarm systems, weather stations, fire protection gear, PPE, safety marking tapes, engraved nameplates, and packaging.',
+    iconGroup: 'SG',
+    subcategories: [
+      {
+        id: 'cctv-alarms-weather',
+        label: 'CCTV, Alarms & Weather Monitoring',
+        codes: ['SG-01', 'SG-02', 'SG-04'],
+      },
+      {
+        id: 'fire-safety-ppe',
+        label: 'Fire Protection, Marking & PPE',
+        codes: ['SG-03', 'SF-01', 'SF-02'],
+        groupPrefixes: ['SG', 'SF'],
+      },
+      {
+        id: 'engraving-tagging-packaging',
+        label: 'Engraved Plates, Tags & Packaging',
+        codes: ['ID-01', 'PK-01'],
+        groupPrefixes: ['ID', 'PK'],
       },
     ],
   },
