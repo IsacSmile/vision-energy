@@ -74,17 +74,27 @@ export async function PUT(request: Request, { params }: { params: { id: string }
       );
     }
 
-    // Slug redirect check
-    if (existing.status === "PUBLISHED" && existing.slug !== parsedBasics.slug) {
-      await db.slugRedirect.upsert({
-        where: { fromPath: `/services/${existing.slug}` },
-        update: { toPath: `/services/${parsedBasics.slug}` },
-        create: {
-          entity: "SERVICE",
-          fromPath: `/services/${existing.slug}`,
-          toPath: `/services/${parsedBasics.slug}`,
-        },
-      });
+    // Slug uniqueness & redirect check
+    if (existing.slug !== parsedBasics.slug) {
+      const conflicting = await db.service.findUnique({ where: { slug: parsedBasics.slug } });
+      if (conflicting && conflicting.id !== id) {
+        if (conflicting.deletedAt) {
+          await db.service.delete({ where: { id: conflicting.id } });
+        } else {
+          return NextResponse.json({ error: `Slug "${parsedBasics.slug}" is already in use` }, { status: 400 });
+        }
+      }
+      if (existing.status === "PUBLISHED") {
+        await db.slugRedirect.upsert({
+          where: { fromPath: `/services/${existing.slug}` },
+          update: { toPath: `/services/${parsedBasics.slug}` },
+          create: {
+            entity: "SERVICE",
+            fromPath: `/services/${existing.slug}`,
+            toPath: `/services/${parsedBasics.slug}`,
+          },
+        });
+      }
     }
 
     const updated = await db.service.update({
@@ -123,12 +133,16 @@ export async function PUT(request: Request, { params }: { params: { id: string }
     });
 
     triggerCmsRevalidation("service", updated.slug);
+    if (existing.slug !== updated.slug) {
+      triggerCmsRevalidation("service", existing.slug);
+    }
 
     return NextResponse.json({ item: updated });
   } catch (error: any) {
     console.error("PUT service error:", error);
-    if (error?.name === "ZodError" || error?.errors) {
-      const messages = error.errors?.map((e: any) => e.message).join(", ");
+    if (error?.name === "ZodError" || Array.isArray(error?.issues) || error?.errors) {
+      const issues = error.issues || error.errors || [];
+      const messages = issues.map((e: any) => e.message).join(", ");
       return NextResponse.json({ error: messages || "Validation error" }, { status: 400 });
     }
     return NextResponse.json({ error: error?.message || "Failed to update service" }, { status: 500 });

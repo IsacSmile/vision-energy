@@ -82,6 +82,9 @@ export default async function ServicesListingPage() {
             systems: service.content.systems?.[0]
               ? [{ points: service.content.systems[0].points }]
               : undefined,
+            included: Array.isArray(service.content.included)
+              ? service.content.included.filter(Boolean)
+              : undefined,
           }
         : null,
     };

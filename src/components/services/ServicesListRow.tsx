@@ -127,9 +127,17 @@ export default function ServicesListRow({ service, index }: ServicesListRowProps
     DEFAULT_SERVICE_IMAGES[service.slug]?.alt ||
     service.title;
 
+  const customIncluded = Array.isArray(service.content?.included)
+    ? service.content.included.map((item: string) => item.trim()).filter(Boolean)
+    : [];
+  const customSystemPoints = Array.isArray(service.content?.systems?.[0]?.points)
+    ? service.content.systems[0].points.map((item: string) => item.trim()).filter(Boolean)
+    : [];
+
   const highlights =
     SERVICE_HIGHLIGHTS[service.slug] ||
-    service.content?.systems?.[0]?.points || [
+    (customIncluded.length > 0 ? customIncluded : null) ||
+    (customSystemPoints.length > 0 ? customSystemPoints : null) || [
       'Engineered system design and compliant site execution',
       'High-grade certified materials and precision installation',
       'Testing, continuity verification, and inspection records',

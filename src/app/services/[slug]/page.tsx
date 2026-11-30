@@ -529,15 +529,31 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
 
   // Confirmed process steps (unconfirmed filtered out by data layer)
   const confirmedProcessSteps = (content.process || []).filter((s: any) => s.confirmed !== false);
+  const cleanIncluded: string[] = Array.isArray(content.included)
+    ? content.included.map((item: string) => item.trim()).filter(Boolean)
+    : [];
+  const cleanWhereWeInstall: string[] = Array.isArray(content.whereWeInstall)
+    ? content.whereWeInstall.map((item: string) => item.trim()).filter(Boolean)
+    : [];
+  const cleanStandards: string[] = Array.isArray(content.standards)
+    ? content.standards.map((item: string) => item.trim()).filter(Boolean)
+    : [];
+  const heroImageUrl: string | null =
+    typeof content.image === "string" && content.image.trim().length > 0
+      ? content.image.trim()
+      : typeof content.hero?.imageUrl === "string" && content.hero.imageUrl.trim().length > 0
+      ? content.hero.imageUrl.trim()
+      : null;
 
   // Build Scrollspy sections
   const navSections: NavSection[] = [];
   if (content.overview) navSections.push({ id: "overview", label: "Overview" });
+  if (cleanIncluded.length > 0) navSections.push({ id: "included", label: "What's Included" });
   if (content.systems && content.systems.length > 0) navSections.push({ id: "systems", label: "Systems" });
   if (slug === "external-lightning-protection-installation") navSections.push({ id: "visual", label: "Visual System" });
-  if (content.whereWeInstall && content.whereWeInstall.length > 0) navSections.push({ id: "where-we-install", label: "Where We Install" });
+  if (cleanWhereWeInstall.length > 0) navSections.push({ id: "where-we-install", label: "Where We Install" });
   if (confirmedProcessSteps.length > 0) navSections.push({ id: "process", label: "Process" });
-  if (content.standards && content.standards.length > 0) navSections.push({ id: "standards", label: "Standards" });
+  if (cleanStandards.length > 0) navSections.push({ id: "standards", label: "Standards" });
   if (relatedCategories.length > 0) navSections.push({ id: "related-products", label: "Related Products" });
   if (content.faq && content.faq.length > 0) navSections.push({ id: "faq", label: "FAQ" });
 
@@ -558,7 +574,24 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
         data-preserve-contrast="true"
         className="service-detail-hero relative overflow-hidden bg-[#050608] pt-[calc(var(--header-offset,0px)+40px)] lg:pt-[calc(var(--header-offset,0px)+72px)] pb-16 lg:pb-24 border-b border-white/10"
       >
-        <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#8DC63F_1px,transparent_1px)] [background-size:24px_24px]" />
+        {heroImageUrl ? (
+          <div className="absolute inset-0 z-0 pointer-events-none">
+            <BrandImage
+              src={heroImageUrl}
+              alt={content.imageAlt || service.title}
+              fill
+              priority
+              surface="dark"
+              logoSize="lg"
+              sizes="100vw"
+              className="object-cover object-center opacity-35"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-[#050608] via-[#050608]/85 to-[#050608]/60" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#050608] via-transparent to-[#050608]/50" />
+          </div>
+        ) : (
+          <div className="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#8DC63F_1px,transparent_1px)] [background-size:24px_24px]" />
+        )}
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
           <nav aria-label="Breadcrumb" className="mb-2">
@@ -629,6 +662,21 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
                 <span className="text-xs font-semibold text-[#8DC63F] uppercase tracking-widest block">Overview</span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">System Concept & Scope</h2>
                 <p className="text-base sm:text-lg text-[#A9B4C0] leading-relaxed">{content.overview}</p>
+              </section>
+            )}
+
+            {cleanIncluded.length > 0 && (
+              <section id="included" className="scroll-mt-28 space-y-5">
+                <span className="text-xs font-semibold text-[#8DC63F] uppercase tracking-widest block">Scope</span>
+                <h2 className="text-2xl sm:text-3xl font-bold text-white">What&apos;s Included</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  {cleanIncluded.map((item: string, i: number) => (
+                    <div key={i} className="p-4 bg-[#0D1117] border border-white/10 rounded-xl flex items-center gap-3">
+                      <Check className="w-4 h-4 text-[#8DC63F] shrink-0" />
+                      <span className="text-xs sm:text-sm text-gray-200 font-medium">{item}</span>
+                    </div>
+                  ))}
+                </div>
               </section>
             )}
 
@@ -706,12 +754,12 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
               </section>
             )}
 
-            {content.whereWeInstall && content.whereWeInstall.length > 0 && (
+            {cleanWhereWeInstall.length > 0 && (
               <section id="where-we-install" className="scroll-mt-28 space-y-5">
                 <span className="text-xs font-semibold text-[#8DC63F] uppercase tracking-widest block">Deployment</span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white">Where We Install</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                  {content.whereWeInstall.map((item: string, i: number) => (
+                  {cleanWhereWeInstall.map((item: string, i: number) => (
                     <div key={i} className="p-4 bg-[#0D1117] border border-white/10 rounded-xl flex items-center gap-3">
                       <Check className="w-4 h-4 text-[#8DC63F] shrink-0" />
                       <span className="text-xs sm:text-sm text-gray-200 font-medium">{item}</span>
@@ -729,12 +777,12 @@ export default async function ServiceDetailPage({ params }: ServiceDetailPagePro
               </section>
             )}
 
-            {content.standards && content.standards.length > 0 && (
+            {cleanStandards.length > 0 && (
               <section id="standards" className="scroll-mt-28 space-y-5">
                 <span className="text-xs font-semibold text-[#8DC63F] uppercase tracking-widest block">Compliance</span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white">Applicable Standards & Certifications</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                  {content.standards.map((std: string, i: number) => (
+                  {cleanStandards.map((std: string, i: number) => (
                     <div key={i} className="p-4 bg-[#0D1117] border border-white/10 rounded-xl flex items-center gap-3">
                       <Check className="w-4 h-4 text-[#8DC63F] shrink-0" />
                       <span className="text-xs sm:text-sm text-gray-200 font-medium">{std}</span>

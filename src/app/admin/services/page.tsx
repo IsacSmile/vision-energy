@@ -40,7 +40,7 @@ function AdminServicesContent() {
         status,
         sortBy,
         page: page.toString(),
-        limit: "25",
+        limit: "100",
       });
       const res = await fetch(`/api/admin/services?${params.toString()}`);
       if (res.ok) {
@@ -73,7 +73,9 @@ function AdminServicesContent() {
   };
 
   const handleSelectOne = (id: string, checked: boolean) => {
-    if (checked) setSelectedIds((prev) => (checked ? [...prev, id] : prev.filter((i) => i !== id)));
+    setSelectedIds((prev) =>
+      checked ? (prev.includes(id) ? prev : [...prev, id]) : prev.filter((i) => i !== id)
+    );
   };
 
   const handleBulkAction = async (action: "bulk_publish" | "bulk_unpublish" | "bulk_trash") => {

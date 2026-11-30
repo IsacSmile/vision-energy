@@ -80,7 +80,12 @@ export async function POST(request: Request) {
 
     const existingSlug = await db.service.findUnique({ where: { slug: parsedBasics.slug } });
     if (existingSlug) {
-      return NextResponse.json({ error: `Slug "${parsedBasics.slug}" is already in use` }, { status: 400 });
+      if (existingSlug.deletedAt) {
+        // Free slug held only by a previously trashed service
+        await db.service.delete({ where: { id: existingSlug.id } });
+      } else {
+        return NextResponse.json({ error: `Slug "${parsedBasics.slug}" is already in use` }, { status: 400 });
+      }
     }
 
     const created = await db.service.create({
@@ -111,6 +116,10 @@ export async function POST(request: Request) {
 
     return NextResponse.json({ item: created }, { status: 201 });
   } catch (error: any) {
+    if (error?.name === "ZodError" || Array.isArray(error?.issues)) {
+      const messages = (error.issues || []).map((e: any) => e.message).join(", ");
+      return NextResponse.json({ error: messages || "Validation error" }, { status: 400 });
+    }
     return NextResponse.json({ error: error?.message || "Failed to create service" }, { status: 500 });
   }
 }
