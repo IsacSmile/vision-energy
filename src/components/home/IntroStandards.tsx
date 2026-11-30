@@ -41,7 +41,7 @@ export default function IntroStandards({ productCategoryCount }: IntroStandardsP
                 Established in 2018, Vision Energy International combines technical expertise, industry knowledge and a diversified portfolio to serve industries across the UAE and GCC.
               </p>
               <p className="text-base md:text-lg text-slate-600 dark:text-[#A9B4C0] leading-[1.7]">
-                We specialize in Lightning Protection, Earthing &amp; Grounding, and Surge Protection Systems, alongside a diverse range of electrical, mechanical and renewable energy solutions, laboratory equipment, Gym and sports equipment, catering to the needs of multiple industry sectors.
+                We specialize in Lightning Protection, Earthing &amp; Grounding, and Surge Protection Systems, alongside a diverse range of electrical, mechanical and renewable energy solutions, laboratory equipment, Gym equipment, sports equipment, and other specialized products and services catering to the evolving needs of diverse industry sectors.
               </p>
               <p className="text-base md:text-lg text-slate-600 dark:text-[#A9B4C0] leading-[1.7]">
                 We are committed to delivering quality products and reliable engineering solutions in accordance with international standards and local regulations, with a focus on technical excellence and customer satisfaction.
