@@ -38,10 +38,13 @@ export default function IntroStandards({ productCategoryCount }: IntroStandardsP
           <div className="lg:col-span-7 space-y-5 pt-2 lg:pt-0">
             <Reveal staggerIndex={1} className="space-y-3.5">
               <p className="text-base md:text-lg text-slate-600 dark:text-[#A9B4C0] leading-[1.7]">
-                Established in 2018, Vision Energy International has successfully completed more than 160 projects across the UAE and GCC. We specialize in supplying electrical, mechanical, renewable energy, laboratory, and gym equipment, along with expert solutions in lightning protection, earthing, and surge protection systems.
+                Established in 2018, Vision Energy International combines technical expertise, industry knowledge and a diversified portfolio to serve industries across the UAE and GCC.
               </p>
               <p className="text-base md:text-lg text-slate-600 dark:text-[#A9B4C0] leading-[1.7]">
-                We are committed to providing quality products and reliable engineering solutions that meet international standards and UAE requirements, building lasting partnerships through technical excellence and customer satisfaction.
+                We specialize in Lightning Protection, Earthing &amp; Grounding, and Surge Protection Systems, alongside a diverse range of electrical, mechanical and renewable energy solutions, laboratory equipment, Gym and sports equipment, catering to the needs of multiple industry sectors.
+              </p>
+              <p className="text-base md:text-lg text-slate-600 dark:text-[#A9B4C0] leading-[1.7]">
+                We are committed to delivering quality products and reliable engineering solutions in accordance with international standards and local regulations, with a focus on technical excellence and customer satisfaction.
               </p>
             </Reveal>
           </div>
