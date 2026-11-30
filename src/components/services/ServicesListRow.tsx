@@ -41,6 +41,17 @@ const FALLBACK_SERVICE_IMAGE = {
   alt: 'Technical engineering services and industrial support',
 };
 
+const HEAVY_EQUIPMENT_HIGHLIGHTS: string[] = [
+  'Wide range of construction and industrial equipment',
+  'Flexible short-term and long-term rental options',
+  'Well-maintained and reliable machinery',
+  'Competitive rental rates',
+  'Equipment with or without qualified operators',
+  'Timely delivery and mobilization',
+  'Technical and operational support',
+  'Compliance with applicable safety requirements',
+];
+
 const SERVICE_HIGHLIGHTS: Record<string, string[]> = {
   'external-lightning-protection-installation': [
     'IEC / BS EN 62305 & NFC 17-102 compliant external protection systems',
@@ -84,6 +95,8 @@ const SERVICE_HIGHLIGHTS: Record<string, string[]> = {
     'Lightning impulse current discharge capacity up to 100kA (10/350µs)',
     'Pre-installation electrical audit and post-commissioning verification testing',
   ],
+  'heavy-equipment-rental': HEAVY_EQUIPMENT_HIGHLIGHTS,
+  'heavy-equipment-rentals': HEAVY_EQUIPMENT_HIGHLIGHTS,
 };
 
 interface ServicesListRowProps {
