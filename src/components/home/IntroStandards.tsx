@@ -30,7 +30,7 @@ export default function IntroStandards({ productCategoryCount }: IntroStandardsP
             <SectionHeader
               id="intro-standards-heading"
               eyebrow="About Vision Energy"
-              title="Specialist Supply. Practical Engineering."
+              title="Specialist Supplier Practical Engineering."
             />
           </div>
 

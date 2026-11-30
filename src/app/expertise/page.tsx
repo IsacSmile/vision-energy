@@ -172,7 +172,7 @@ export default function ExpertisePage() {
                   textShadow: '0 3px 18px rgba(0, 0, 0, 0.92), 0 1px 4px rgba(0, 0, 0, 0.9)',
                 }}
               >
-                Lightning &amp; Earthing Engineering Expertise
+                Expertise in Lightning &amp; Earthing
               </h1>
 
               <p
