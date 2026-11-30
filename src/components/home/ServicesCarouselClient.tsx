@@ -149,7 +149,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'End-to-end electrical containment, cable management, switchgear installation, distribution boards, and heavy industrial utility infrastructure delivery.',
     icon: Cog,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795759864/Mechanical_600x750.jpg',
+      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796022183/electrical-mechanical.png',
       alt: 'Electrical and mechanical turnkey solutions engineering UAE',
     },
     metaChip: 'Full Turnkey MEP',
