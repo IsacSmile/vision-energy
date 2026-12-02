@@ -41,9 +41,9 @@ export const metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://www.visionenergyme.com/images/expertise-hero-bg.webp',
-        width: 1024,
-        height: 576,
+        url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796185858/Expertise.png',
+        width: 1920,
+        height: 1080,
         alt: 'Vision Energy electrical engineer testing earthing resistance beneath rooftop copper lightning protection rods',
       },
     ],
@@ -53,7 +53,7 @@ export const metadata = {
     title: 'Lightning & Earthing Expertise UAE & GCC | Vision Energy',
     description:
       'Lightning protection and earthing systems across the UAE & GCC, plus gym and laboratory equipment solutions.',
-    images: ['https://www.visionenergyme.com/images/expertise-hero-bg.webp'],
+    images: ['https://res.cloudinary.com/m6fi2bs5/image/upload/v1796185858/Expertise.png'],
   },
   robots: {
     index: true,
@@ -98,13 +98,13 @@ export default function ExpertisePage() {
           {/* Full Background Hero Image */}
           <div className="absolute inset-0 z-0">
             <Image
-              src="/images/expertise-hero-bg.webp"
+              src="https://res.cloudinary.com/m6fi2bs5/image/upload/v1796185858/Expertise.png"
               alt="Vision Energy electrical engineer testing earthing resistance beneath rooftop copper lightning protection rods"
               fill
               priority
               quality={70}
               sizes="(max-width: 640px) 640px, 100vw"
-              className="object-cover object-[82%_38%] lg:object-[right_38%]"
+              className="object-cover object-center"
             />
             {/* Mobile & tablet scrim: balanced readability across full width while keeping background clear */}
             <div
