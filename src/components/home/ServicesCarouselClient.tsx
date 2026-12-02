@@ -9,7 +9,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Zap,
-  Tag,
+  Truck,
   Users,
   Layers,
   Wrench,
@@ -66,38 +66,8 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     href: '/services/earthing-and-grounding',
   },
   {
-    id: 'surge-protection',
-    number: '03',
-    title: 'Surge Protection & Bonding',
-    eyebrow: 'Transient Defense',
-    summary:
-      'Type 1, Type 2, and Type 3 SPD panel integration, equipotential bonding bars, and transient voltage suppression protecting sensitive automation equipment.',
-    icon: ShieldCheck,
-    image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709257/DIN-Rail_Surge_Protection_Panel.png',
-      alt: 'Surge protection device SPD switchboard installation and copper bonding',
-    },
-    metaChip: 'IEC 61643 • IEEE C62.41',
-    href: '/services',
-  },
-  {
-    id: 'custom-engraving',
-    number: '04',
-    title: 'Engraving & Equipment Identification',
-    eyebrow: 'Industrial Tagging',
-    summary:
-      'Laser-engraved 316 stainless steel plates, aluminium tags, warning signs, cable identification, and schematic mimic panels for UAE infrastructure.',
-    icon: Tag,
-    image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771993/Engraving.png',
-      alt: 'Custom engraved stainless steel plates, cable tags, caution and earthing system plates',
-    },
-    metaChip: 'Laser Engraved • 316 SS',
-    href: '/services/custom-engraving-and-identification',
-  },
-  {
     id: 'soil-testing',
-    number: '05',
+    number: '03',
     title: 'Testing & Commissioning',
     eyebrow: 'Geological Survey & NOC',
     summary:
@@ -109,6 +79,36 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     },
     metaChip: 'IEEE 81 • Third-Party NOC',
     href: '/services',
+  },
+  {
+    id: 'manpower-supply',
+    number: '04',
+    title: 'Specialist Manpower Supply',
+    eyebrow: 'Certified Workforce',
+    summary:
+      'Skilled and certified electrical engineers, QA/QC inspectors, cable jointers, and site supervisors deployed across commercial, MEP, and industrial projects.',
+    icon: Users,
+    image: {
+      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709252/Industrial_Safety_Team_Lineup.png',
+      alt: 'Specialist engineering manpower and certified technicians on site in UAE',
+    },
+    metaChip: 'Certified Technicians',
+    href: '/services/manpower-supply',
+  },
+  {
+    id: 'heavy-equipment-rental',
+    number: '05',
+    title: 'Heavy Equipment Rental',
+    eyebrow: 'Fleet & Plant Mobilization',
+    summary:
+      'Certified mobile cranes, excavators, boom lifts, generators, and site machinery supplied with qualified operators across Dubai, Abu Dhabi, and the UAE.',
+    icon: Truck,
+    image: {
+      url: '/images/heavy-equipment-rental.webp',
+      alt: 'Heavy equipment, mobile crane, excavator, boom lift, and industrial generator rental UAE',
+    },
+    metaChip: '3rd-Party Certified • 24/7',
+    href: '/services/heavy-equipment-rental',
   },
   {
     id: 'electrical-mechanical-solutions',
@@ -126,8 +126,23 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     href: '/services',
   },
   {
-    id: 'equipment-maintenance',
+    id: 'surge-protection',
     number: '07',
+    title: 'Surge Protection & Bonding',
+    eyebrow: 'Transient Defense',
+    summary:
+      'Type 1, Type 2, and Type 3 SPD panel integration, equipotential bonding bars, and transient voltage suppression protecting sensitive automation equipment.',
+    icon: ShieldCheck,
+    image: {
+      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709257/DIN-Rail_Surge_Protection_Panel.png',
+      alt: 'Surge protection device SPD switchboard installation and copper bonding',
+    },
+    metaChip: 'IEC 61643 • IEEE C62.41',
+    href: '/services',
+  },
+  {
+    id: 'equipment-maintenance',
+    number: '08',
     title: 'Equipment Maintenance & AMC',
     eyebrow: 'Preventive Lifecycle Care',
     summary:
@@ -139,21 +154,6 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
     },
     metaChip: 'Preventive AMC Contracts',
     href: '/services',
-  },
-  {
-    id: 'manpower-supply',
-    number: '08',
-    title: 'Specialist Manpower Supply',
-    eyebrow: 'Certified Workforce',
-    summary:
-      'Skilled and certified electrical engineers, QA/QC inspectors, cable jointers, and site supervisors deployed across commercial, MEP, and industrial projects.',
-    icon: Users,
-    image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709252/Industrial_Safety_Team_Lineup.png',
-      alt: 'Specialist engineering manpower and certified technicians on site in UAE',
-    },
-    metaChip: 'Certified Technicians',
-    href: '/services/manpower-supply',
   },
 ];
 
