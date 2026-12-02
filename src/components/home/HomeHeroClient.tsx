@@ -136,7 +136,7 @@ const HERO_SLIDES: SlideData[] = [
     badge: 'Research & Diagnostics',
     badgeIcon: Microscope,
     titleLine1: 'Laboratory',
-    titleLine2: 'Equipment & Instrumentation',
+    titleLine2: 'Equipments & Instrumentation',
     subtitle: 'Quality Laboratory Equipment, Consumables & Accessories',
     description:
       'Precision analytical balances, optical instruments, lab glassware, and certified consumables supporting UAE testing & research facilities.',
@@ -154,7 +154,7 @@ const HERO_SLIDES: SlideData[] = [
     badge: 'Fitness & Gym Equipment',
     badgeIcon: Dumbbell,
     titleLine1: 'Gym &',
-    titleLine2: 'Fitness Equipment',
+    titleLine2: 'Fitness Equipments',
     subtitle: 'Premium Fitness Machinery & Gym Solutions',
     description:
       'Commercial-grade gym machinery, strength training systems, and turnkey equipment maintenance across hospitality, residential, and corporate clubs.',
@@ -225,7 +225,7 @@ const HERO_SLIDES: SlideData[] = [
     shortName: 'Sports',
     badge: 'Sports Equipment & Accessories',
     badgeIcon: Trophy,
-    titleLine1: 'Sports Equipment &',
+    titleLine1: 'Sports Equipments &',
     titleLine2: 'Accessories',
     subtitle: 'Premium sports products and accessories for every athletic facility.',
     description:

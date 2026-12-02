@@ -305,7 +305,6 @@ export default function ServicesCarouselClient({
             id="services-preview-heading"
             eyebrow="Specialised Services"
             title="Engineered Turnkey Solutions"
-            description="From consultation and risk evaluation to site installation guidance and after-sales support."
           />
 
           {/* Right Action: All Services Link + Prev/Next Controls */}

@@ -42,8 +42,8 @@ export const metadata = {
     images: [
       {
         url: 'https://www.visionenergyme.com/images/expertise-hero-bg.webp',
-        width: 1920,
-        height: 1072,
+        width: 1024,
+        height: 576,
         alt: 'Vision Energy electrical engineer testing earthing resistance beneath rooftop copper lightning protection rods',
       },
     ],
@@ -104,7 +104,7 @@ export default function ExpertisePage() {
               priority
               quality={70}
               sizes="(max-width: 640px) 640px, 100vw"
-              className="object-cover object-[72%_44%] lg:object-[right_42%]"
+              className="object-cover object-[82%_38%] lg:object-[right_38%]"
             />
             {/* Mobile & tablet scrim: balanced readability across full width while keeping background clear */}
             <div

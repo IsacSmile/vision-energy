@@ -33,8 +33,8 @@ export function buildExpertiseJsonLd() {
         primaryImageOfPage: {
           '@type': 'ImageObject',
           url: `${SITE_URL}/images/expertise-hero-bg.webp`,
-          width: 1920,
-          height: 1072,
+          width: 1024,
+          height: 576,
           caption:
             'Vision Energy electrical engineer testing earthing resistance beneath rooftop copper lightning protection rods',
         },
