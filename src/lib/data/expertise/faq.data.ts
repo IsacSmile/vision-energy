@@ -1,9 +1,29 @@
+export interface ExpertiseFaqTable {
+  title: string;
+  headers: string[];
+  rows: string[][];
+  caption?: string;
+}
+
+export interface ExpertiseFaqListItem {
+  label: string;
+  value: string;
+}
+
+export interface ExpertiseFaqStructuredList {
+  title: string;
+  items: ExpertiseFaqListItem[];
+  footer?: string;
+}
+
 export interface ExpertiseFaqItem {
   id: string;
   topic: 'Lightning' | 'Earthing' | 'Surge & Testing' | 'Gym & Laboratory';
   priority: 1 | 2;
   question: string;
   answer: string;
+  table?: ExpertiseFaqTable;
+  structuredList?: ExpertiseFaqStructuredList;
 }
 
 export const EXPERTISE_FAQ_ITEMS: ExpertiseFaqItem[] = [
@@ -14,7 +34,26 @@ export const EXPERTISE_FAQ_ITEMS: ExpertiseFaqItem[] = [
     question:
       'What lightning protection and earthing standards apply to UAE & GCC projects?',
     answer:
-      'Projects across Dubai, Abu Dhabi, Ras Al Khaimah, and the wider UAE follow IEC 62305 and BS EN 62305 (Parts 1–4) for structural risk assessment and external/internal protection, BS EN / IEC 62561 for certified components, BS 7430 and IEC 60364 for earthing and surge coordination, plus NF C 17-102 (ESE) or NFPA 780 where specified—prepared for DEWA, SEWA, Etihad WE, ADDC, DoE, ADCDA, and Abu Dhabi Municipality alignment. For GCC projects, designs follow applicable IEC/BS international project specifications.',
+      'Applicable Standards & Compliance — Lightning Protection: IEC / BS EN 62305 (Parts 1–4). Certified Components: IEC / BS EN 62561. Earthing & Surge Protection: BS 7430 and IEC 60364. Specialised Systems: NF C 17-102 (ESE) and NFPA 780, where applicable. UAE Compliance: TAQA, ADWEA, ADDC, DEWA, SEWA, EtihadWE, DoE, ADCDA and relevant Civil Defence and Municipality requirements. In compliance with applicable international standards and client/ consultant specifications.',
+    structuredList: {
+      title: 'Applicable Standards & Compliance',
+      items: [
+        { label: 'Lightning Protection', value: 'IEC / BS EN 62305 (Parts 1–4).' },
+        { label: 'Certified Components', value: 'IEC / BS EN 62561.' },
+        { label: 'Earthing & Surge Protection', value: 'BS 7430 and IEC 60364.' },
+        {
+          label: 'Specialised Systems',
+          value: 'NF C 17-102 (ESE) and NFPA 780, where applicable.',
+        },
+        {
+          label: 'UAE Compliance',
+          value:
+            'TAQA, ADWEA, ADDC, DEWA, SEWA, EtihadWE, DoE, ADCDA and relevant Civil Defence and Municipality requirements.',
+        },
+      ],
+      footer:
+        'In compliance with applicable international standards and client/ consultant specifications.',
+    },
   },
   {
     id: 'faq-rolling-sphere-levels',
@@ -24,6 +63,17 @@ export const EXPERTISE_FAQ_ITEMS: ExpertiseFaqItem[] = [
       'What Rolling Sphere radii and Faraday mesh grid sizes correspond to Protection Levels I to IV?',
     answer:
       'Under IEC / BS EN 62305, Class I (Very High Protection) requires a 20 m rolling sphere radius and 5 × 5 m mesh; Class II requires a 30 m sphere and 10 × 10 m mesh; Class III uses a 45 m sphere and 15 × 15 m mesh; and Class IV uses a 60 m rolling sphere and 20 × 20 m mesh.',
+    table: {
+      title: 'Lightning Protection Classifications – IEC / BS EN 62305',
+      headers: ['Protection Class', 'Rolling Sphere Radius', 'Mesh Size'],
+      rows: [
+        ['Class I – Very High', '20 m', '5 × 5 m'],
+        ['Class II – High', '30 m', '10 × 10 m'],
+        ['Class III – Normal', '45 m', '15 × 15 m'],
+        ['Class IV – Standard', '60 m', '20 × 20 m'],
+      ],
+      caption: 'Based on IEC / BS EN 62305 lightning protection classification.',
+    },
   },
   {
     id: 'faq-conventional-vs-ese',

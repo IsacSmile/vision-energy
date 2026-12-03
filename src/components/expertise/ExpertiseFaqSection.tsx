@@ -1,6 +1,7 @@
 import React from 'react';
 import { FileCode2, HelpCircle } from 'lucide-react';
 import { EXPERTISE_FAQ_ITEMS } from '@/lib/data/expertise';
+import ExpertiseFaqAnswer from './ExpertiseFaqAnswer';
 
 export default function ExpertiseFaqSection() {
   return (
@@ -68,12 +69,7 @@ export default function ExpertiseFaqSection() {
                   {item.question}
                 </h3>
 
-                <p
-                  data-aeo-answer="true"
-                  className="text-sm sm:text-[15px] text-[#475569] dark:text-[#CBD5E1] leading-[1.65]"
-                >
-                  {item.answer}
-                </p>
+                <ExpertiseFaqAnswer item={item} />
               </article>
             );
           })}

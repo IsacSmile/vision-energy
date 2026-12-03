@@ -39,7 +39,7 @@ export const gymData: ExpertiseTabConfig = {
           height: 1080,
           surface: 'photo',
           caption:
-            'Commercial gym and athletic equipment supply coordinated with project BOQs across Dubai, Abu Dhabi, Ras Al Khaimah, and GCC.',
+            'Commercial gym and athletic equipment supply coordinated with project BOQs.',
         },
       ],
     },
@@ -48,7 +48,7 @@ export const gymData: ExpertiseTabConfig = {
       stepNumber: 2,
       title: 'Catalog Categories & Facility Applications',
       intro:
-        'Equipment lines from our SP-01 and SP-02 product groups support strength suites, multipurpose studios, and outdoor recreational courts with documented product specifications.',
+        'Equipment lines from our product groups support strength suites, multipurpose studios, and outdoor recreational courts with documented product specifications.',
       subTabs: [
         {
           id: 'gym-matrix',
@@ -56,7 +56,7 @@ export const gymData: ExpertiseTabConfig = {
           tables: [
             {
               id: 'gym-categories-table',
-              caption: 'Verified Vision Energy Gym & Sports Product Scope (SP-01 & SP-02)',
+              caption: 'Gym & Sports Product Scope',
               headers: ['Catalog Code', 'Category', 'Included Product Families', 'Primary Facility Types'],
               rows: [
                 [
@@ -73,7 +73,7 @@ export const gymData: ExpertiseTabConfig = {
                 ],
               ],
               footnote:
-                'Technical datasheets and custom configuration options are available on request across Dubai, Abu Dhabi, Ras Al Khaimah, the UAE, and GCC.',
+                'Technical datasheets and custom configuration options are available on request.',
             },
           ],
         },
@@ -102,7 +102,7 @@ export const gymData: ExpertiseTabConfig = {
             stepCode: '02',
             title: 'Specification & Datasheet Submittal',
             description:
-              'Prepare itemized SP-01 and SP-02 category schedules with product family options and technical sheets for client or consultant sign-off.',
+              'Prepare itemized category schedules with product family options and technical sheets for client or consultant sign-off.',
             iconKey: 'documents',
           },
           {
@@ -118,7 +118,7 @@ export const gymData: ExpertiseTabConfig = {
             stepCode: '04',
             title: 'Site Delivery & Support',
             description:
-              'Coordinate commercial delivery paperwork, packing verification, and post-supply technical coordination across UAE & GCC projects.',
+              'Coordinate commercial delivery paperwork, packing verification, and post-supply technical coordination.',
             iconKey: 'handover',
           },
         ],

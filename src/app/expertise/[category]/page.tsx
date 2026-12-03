@@ -15,6 +15,7 @@ import {
 import { getPublishedProductCategories } from '@/lib/data/products';
 import Tabs from '@/components/expertise/Tabs';
 import ExpertisePanel from '@/components/expertise/ExpertisePanel';
+import ExpertiseFaqAnswer from '@/components/expertise/ExpertiseFaqAnswer';
 import FinalCTA from '@/components/home/FinalCTA';
 import '@/app/expertise/expertise.css';
 
@@ -382,12 +383,10 @@ export default async function ExpertiseCategoryPage({ params }: ExpertiseSubpage
                   <h3 className="text-base sm:text-lg font-bold text-[#0A192F] dark:text-white leading-snug">
                     {item.question}
                   </h3>
-                  <p
-                    data-aeo-answer="true"
-                    className="text-[14.5px] sm:text-[15px] text-[#475569] dark:text-[#CBD5E1] leading-[1.6]"
-                  >
-                    {item.answer}
-                  </p>
+                  <ExpertiseFaqAnswer
+                    item={item}
+                    paragraphClassName="text-[14.5px] sm:text-[15px] text-[#475569] dark:text-[#CBD5E1] leading-[1.6]"
+                  />
                 </article>
               ))}
             </div>

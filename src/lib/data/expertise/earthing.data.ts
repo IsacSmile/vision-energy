@@ -232,13 +232,13 @@ export const earthingData: ExpertiseTabConfig = {
             id: 'nfc',
             badge: 'NFC',
             codes: ['NFC 17-102'],
-            description: 'ESE lightning protection systems where applicable',
+            description: 'ESE lightning protection systems',
           },
           {
             id: 'nfpa',
             badge: 'NFPA',
             codes: ['NFPA 780'],
-            description: 'Installation of lightning protection systems where applicable',
+            description: 'Installation of lightning protection systems',
           },
         ],
         footnote:
@@ -278,7 +278,7 @@ export const earthingData: ExpertiseTabConfig = {
           },
         ],
         footnote:
-          'Key standards: BS EN 62305 | IEC 62305 | NFC 17-102 where applicable | NFPA 780 where applicable',
+          'Key standards: BS EN 62305 | IEC 62305 | NFC 17-102 | NFPA 780',
       },
     },
   ],
