@@ -1,5 +1,5 @@
 import React from 'react';
-import { FileCode2, HelpCircle } from 'lucide-react';
+import { HelpCircle } from 'lucide-react';
 import { EXPERTISE_FAQ_ITEMS } from '@/lib/data/expertise';
 import ExpertiseFaqAnswer from './ExpertiseFaqAnswer';
 
@@ -11,32 +11,18 @@ export default function ExpertiseFaqSection() {
       className="bg-[#F8FAFC] dark:bg-[#080C12] border-b border-slate-200 dark:border-[#1F2937]/80 py-14 sm:py-16 lg:py-20"
     >
       <div className="max-w-[80rem] mx-auto px-4 sm:px-6 lg:px-8 space-y-8 sm:space-y-10">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
-          <div className="space-y-3 max-w-3xl">
-            <div className="inline-flex items-center gap-2.5 text-xs font-bold text-[#5B8C1E] dark:text-[#8DC63F] uppercase tracking-[0.14em]">
-              <span className="w-6 h-[2px] bg-[#8DC63F] rounded-full shrink-0" aria-hidden="true" />
-              <span>Technical FAQ &amp; Standards Reference</span>
-            </div>
-
-            <h2
-              id="expertise-faq-heading"
-              className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#0A192F] dark:text-white leading-[1.2] tracking-[-0.02em]"
-            >
-              Engineering Answers on Lightning, Earthing Solutions
-            </h2>
-
-            
+        <div className="space-y-3 max-w-3xl">
+          <div className="inline-flex items-center gap-2.5 text-xs font-bold text-[#5B8C1E] dark:text-[#8DC63F] uppercase tracking-[0.14em]">
+            <span className="w-6 h-[2px] bg-[#8DC63F] rounded-full shrink-0" aria-hidden="true" />
+            <span>Technical FAQ &amp; Standards Reference</span>
           </div>
 
-          <a
-            href="/expertise.md"
-            type="text/markdown"
-            aria-label="Technical Spec (.md) — Machine-readable Markdown reference for /expertise"
-            className="inline-flex items-center gap-2 self-start lg:self-auto px-4 py-2 rounded-full border border-slate-200/90 dark:border-white/15 bg-white dark:bg-[#0D1117] text-xs font-semibold text-[#0B65B3] dark:text-[#8DC63F] hover:border-[#0B65B3] dark:hover:border-[#8DC63F] shadow-sm transition-colors"
+          <h2
+            id="expertise-faq-heading"
+            className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#0A192F] dark:text-white leading-[1.2] tracking-[-0.02em]"
           >
-            <FileCode2 className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-            <span>Technical Spec (.md)</span>
-          </a>
+            Engineering Answers on Lightning, Earthing Solutions
+          </h2>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5">
