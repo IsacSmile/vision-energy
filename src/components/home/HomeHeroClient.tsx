@@ -41,8 +41,8 @@ interface SlideData {
 const HERO_SLIDES: SlideData[] = [
   {
     id: 'lightning-protection',
-    category: 'Lightning Protection',
-    shortName: 'Lightning',
+    category: 'Passive Lightning Protection',
+    shortName: 'Passive Lightning',
     badge: 'The Lightning Protection Experts',
     badgeIcon: Zap,
     titleLine1: 'Conventional Lightning',
@@ -59,19 +59,19 @@ const HERO_SLIDES: SlideData[] = [
   },
   {
     id: 'ese-lightning-protection',
-    category: 'ESE Lightning Protection System',
-    shortName: 'ESE Lightning',
+    category: 'Advanced Lightning Protection',
+    shortName: 'Advanced Lightning',
     badge: 'Active Early Streamer Emission',
     badgeIcon: CloudLightning,
     titleLine1: 'ESE Lightning',
     titleLine2: 'Protection System',
     subtitle: 'Wide-Radius Active Air Terminals (NF C 17-102)',
     description:
-      'Active Early Streamer Emission (ESE) air terminals, elevated masts, strike counters, and dedicated down conductors engineered for wide-radius rooftop protection across the UAE.',
+      'Active Early Streamer Emission (ESE) air terminals, elevated masts, strike counters, and dedicated down conductors engineered for wide-radius rooftop protection.',
     ctaText: 'Explore ESE Systems',
     ctaLink: '/products/early-streamer-emission-lightning-protection-systems',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795783014/Rooftop_Lightning.png',
+      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796290129/Twilight_Skyline_Lightning_Rod.jpg',
     imageAlt:
       'Rooftop Early Streamer Emission (ESE) lightning protection air terminal mast and down conductor installation UAE',
   },
@@ -85,7 +85,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Grounding Solutions',
     subtitle: 'Low-Impedance Foundation & Deep Earth Grids',
     description:
-      'Engineered copper earthing grids, exothermic welding, and low-impedance grounding built for maximum safety across challenging UAE soil conditions.',
+      'Engineered copper earthing grids, exothermic welding, and low-impedance grounding built for maximum safety across challenging soil conditions.',
     ctaText: 'Explore Earthing',
     ctaLink: '/products?group=ER',
     imageUrl:
@@ -103,7 +103,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Equipments',
     subtitle: 'Engineered for Industrial & Infrastructure Applications',
     description:
-      'High-performance electrical distribution, switchgear accessories, cable containment, and industrial power systems delivered UAE-wide.',
+      'High-performance electrical distribution, switchgear accessories, cable containment, and industrial power systems.',
     ctaText: 'Explore Electrical',
     ctaLink: '/products?group=EL',
     imageUrl:
@@ -121,7 +121,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Pumping Solutions',
     subtitle: 'Engineered for Industrial & Infrastructure Applications',
     description:
-      'Industrial centrifugal water pumps, booster stations, heavy-duty valves, and HVAC equipment engineered for demanding UAE MEP sites.',
+      'Industrial centrifugal water pumps, booster stations, heavy-duty valves, and HVAC equipment engineered for demanding MEP sites.',
     ctaText: 'Explore Mechanical',
     ctaLink: '/products?group=ME',
     imageUrl:
@@ -131,7 +131,7 @@ const HERO_SLIDES: SlideData[] = [
   },
   {
     id: 'laboratory-equipment',
-    category: 'Laboratory Equipment',
+    category: 'Laboratory',
     shortName: 'Laboratory',
     badge: 'Research & Diagnostics',
     badgeIcon: Microscope,
@@ -139,7 +139,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Equipments & Instrumentation',
     subtitle: 'Quality Laboratory Equipment, Consumables & Accessories',
     description:
-      'Precision analytical balances, optical instruments, lab glassware, and certified consumables supporting UAE testing & research facilities.',
+      'Precision analytical balances, optical instruments, lab glassware, and certified consumables supporting testing & research facilities.',
     ctaText: 'Explore Equipment',
     ctaLink: '/products?group=LE',
     imageUrl:
@@ -149,7 +149,7 @@ const HERO_SLIDES: SlideData[] = [
   },
   {
     id: 'gym-equipment',
-    category: 'Gym Equipment',
+    category: 'Gym',
     shortName: 'Gym',
     badge: 'Fitness & Gym Equipment',
     badgeIcon: Dumbbell,
@@ -167,7 +167,7 @@ const HERO_SLIDES: SlideData[] = [
   },
   {
     id: 'safety-equipment-supply',
-    category: 'Safety Equipment',
+    category: 'Safety',
     shortName: 'Safety',
     badge: 'Workplace Protection & PPE',
     badgeIcon: HardHat,
@@ -175,7 +175,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: '',
     subtitle: 'Reliable Safety Equipment Solutions & Certified PPE',
     description:
-      'Certified industrial PPE, hazard detection, and workplace protection systems built for UAE construction, oil & gas, and utility operations.',
+      'Certified industrial PPE, hazard detection, and workplace protection systems built for construction, oil & gas, and utility operations.',
     ctaText: 'Explore Safety Products',
     ctaLink: '/products?group=SF',
     imageUrl:
@@ -193,7 +193,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Technical Products',
     subtitle: 'Delivering Quality Products & Dependable Solutions',
     description:
-      'Delivering certified engineering products and dependable technical solutions to support industries, MEP contractors, and infrastructure projects across the UAE.',
+      'Delivering certified engineering products and dependable technical solutions to support industries, MEP contractors, and infrastructure projects.',
     ctaText: 'Explore Products',
     ctaLink: '/products',
     imageUrl:
@@ -229,7 +229,7 @@ const HERO_SLIDES: SlideData[] = [
     titleLine2: 'Accessories',
     subtitle: 'Premium sports products and accessories for every athletic facility.',
     description:
-      'Professional athletic gear, court accessories, and institutional sports equipment supplied to academies, schools, and clubs across the Emirates.',
+      'Professional athletic gear, court accessories, and institutional sports equipment supplied to academies, schools, and clubs.',
     ctaText: 'Explore Sports Products',
     ctaLink: '/products?group=SP',
     imageUrl:

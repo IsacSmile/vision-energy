@@ -47,7 +47,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795759864/Lightning_Protection_600x750.jpg',
       alt: 'External structural lightning protection and earthing building installation UAE',
     },
-    metaChip: 'IEC 62305 • ESE',
+    metaChip: '',
     href: '/services/external-lightning-protection-installation',
   },
   {
@@ -62,7 +62,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771701/Industrial_Earthing_Solutions_Showcase.png',
       alt: 'Engineered earthing and grounding system installation UAE',
     },
-    metaChip: 'DEWA & SEWA Compliant',
+    metaChip: '',
     href: '/services/earthing-and-grounding',
   },
   {

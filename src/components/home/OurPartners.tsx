@@ -16,7 +16,7 @@ const PARTNER_LOGOS: Partner[] = [
   { id: 'dubai-south', name: 'Dubai South', src: '/images/partners/dubai-south.webp' },
   { id: 'dubai-expo', name: 'Dubai Expo', src: '/images/partners/dubai-expo.webp' },
   { id: 'kizad', name: 'KIZAD Abu Dhabi', src: '/images/partners/kizad.webp' },
-  { id: 'dubai-investments', name: 'Dubai Investments', src: '/images/partners/dubai-investments.webp' },
+  { id: 'dubai-investments', name: 'Dubai Investment Group', src: '/images/partners/dubai-investments.webp' },
   { id: 'emirates-land', name: 'Emirates Land Group', src: '/images/partners/emirates-land.webp' },
   { id: 'maam-group', name: 'MAAM Group', src: '/images/partners/maam-group.webp' },
   { id: 'hct', name: 'Higher Colleges of Technology', src: '/images/partners/hct.webp' },
