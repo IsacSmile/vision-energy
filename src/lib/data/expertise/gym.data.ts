@@ -13,21 +13,21 @@ export const gymData: ExpertiseTabConfig = {
       stepNumber: 1,
       title: 'Commercial Fitness & Athletic Equipment Categories',
       intro:
-        'Vision Energy International supplies structured commercial gym accessories (SP-02) and multi-sport institutional equipment (SP-01) backed by manufacturer datasheets, ex-stock availability subject to prior sale, and configurable supply schedules.',
+        'Vision Energy International supplies multi-sport institutional equipment (SP-01) and structured commercial gym accessories (SP-02) backed by manufacturer datasheets, ex-stock availability subject to prior sale, and configurable supply schedules.',
       cards: [
-        {
-          id: 'gym-sp-02',
-          title: 'Commercial Fitness & Gym Accessories (SP-02)',
-          subtitle: 'Strength, conditioning & studio fit-out',
-          description:
-            'Heavy-duty cast iron and bumper plates, Olympic barbells, resistance bands, protective gym flooring tiles, kettlebells, studio dumbbells, and structural equipment storage racks engineered for high-traffic fitness centres and sports clubs.',
-        },
         {
           id: 'gym-sp-01',
           title: 'Sports Equipment & Athletic Accessories (SP-01)',
           subtitle: 'Institutional courts & multi-sport grounds',
           description:
             'Football goal systems, basketball hoops and backboards, tennis and padel court accessories, athletic training cones, boundary markers, sports netting, and referee gear aligned with school, community, and commercial facility specifications.',
+        },
+        {
+          id: 'gym-sp-02',
+          title: 'Commercial Fitness & Gym Accessories (SP-02)',
+          subtitle: 'Strength, conditioning & studio fit-out',
+          description:
+            'Heavy-duty cast iron and bumper plates, Olympic barbells, resistance bands, protective gym flooring tiles, kettlebells, studio dumbbells, and structural equipment storage racks engineered for high-traffic fitness centres and sports clubs.',
         },
       ],
       cardColumns: 2,
@@ -60,16 +60,16 @@ export const gymData: ExpertiseTabConfig = {
               headers: ['Catalog Code', 'Category', 'Included Product Families', 'Primary Facility Types'],
               rows: [
                 [
-                  'SP-02',
-                  'Commercial Fitness & Gym Accessories',
-                  'Cast iron & bumper plates, Olympic barbells, kettlebells, studio dumbbells, resistance bands, gym flooring tiles, storage racks',
-                  'Commercial gyms, hotel health clubs, residential towers, corporate wellness rooms',
-                ],
-                [
                   'SP-01',
                   'Sports Equipment & Athletic Accessories',
                   'Football goal systems, basketball hoops & backboards, tennis & padel court accessories, training cones, boundary markers, sports netting',
                   'Schools, universities, villas & compounds, sports clubs, municipal recreation facilities',
+                ],
+                [
+                  'SP-02',
+                  'Commercial Fitness & Gym Accessories',
+                  'Cast iron & bumper plates, Olympic barbells, kettlebells, studio dumbbells, resistance bands, gym flooring tiles, storage racks',
+                  'Commercial gyms, hotel health clubs, residential towers, corporate wellness rooms',
                 ],
               ],
               footnote:
