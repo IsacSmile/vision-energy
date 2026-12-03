@@ -451,11 +451,11 @@ export default function StandardServiceDetail({ data }: StandardServiceDetailPro
                   <ArrowRight className="w-4 h-4" />
                 </button>
                 <a
-                  href="tel:+97172042763"
+                  href="tel:+971507686700"
                   className="py-3.5 px-5 rounded-full bg-white dark:bg-[#050608] hover:bg-slate-100 dark:hover:bg-white/10 text-slate-900 dark:text-white font-bold text-sm border border-slate-300 dark:border-white/20 transition-all duration-300 inline-flex items-center gap-2 whitespace-nowrap shadow-sm dark:shadow-none"
                 >
                   <PhoneCall className="w-4 h-4 text-[#5B8C1E] dark:text-[#8DC63F]" />
-                  <span>+971 7 204 2763</span>
+                  <span>+971 50 768 6700</span>
                 </a>
               </div>
             </div>

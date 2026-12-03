@@ -2,9 +2,9 @@ export const dictionary = {
   company: {
     name: 'VISION ENERGY INTERNATIONAL',
     tagline: 'Redefined, Innovative And Quality Assured Engineering Product Solutions',
-    phones: ['+971 7 204 2763', '+971 50 768 6700'],
-    primaryPhone: '+971 7 204 2763',
-    primaryPhoneHref: 'tel:+97172042763',
+    phones: ['+971 50 768 6700'],
+    primaryPhone: '+971 50 768 6700',
+    primaryPhoneHref: 'tel:+971507686700',
     secondaryPhone: '+971 50 768 6700',
     secondaryPhoneHref: 'tel:+971507686700',
     email: 'info@visionenergyme.com',

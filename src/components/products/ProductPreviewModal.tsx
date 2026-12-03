@@ -684,11 +684,11 @@ function ProductPreviewDialog({
                     Fast response within 24 hours
                   </span>
                   <a
-                    href="tel:+97172042763"
+                    href="tel:+971507686700"
                     className="inline-flex items-center gap-1.5 text-[#0B65B3] dark:text-[#8DC63F] hover:underline font-bold"
                   >
                     <FaPhoneIcon className="w-3 h-3" />
-                    <span>Call: +971 7 204 2763</span>
+                    <span>Call: +971 50 768 6700</span>
                   </a>
                 </div>
               </div>

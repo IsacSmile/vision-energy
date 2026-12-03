@@ -193,11 +193,11 @@ export default function FlagshipLightning() {
               {/* Call Text Link */}
               <div className="flex items-center justify-center sm:justify-start pt-1">
                 <a
-                  href="tel:+97172042763"
+                  href="tel:+971507686700"
                   className="inline-flex items-center gap-2 text-sm font-semibold text-[#A9B4C0] hover:text-[#8DC63F] transition-colors"
                 >
                   <Phone className="w-4 h-4 text-[#8DC63F]" />
-                  <span>Call +971 7 204 2763</span>
+                  <span>Call +971 50 768 6700</span>
                 </a>
               </div>
             </div>

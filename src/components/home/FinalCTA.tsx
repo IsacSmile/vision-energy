@@ -154,7 +154,7 @@ export default function FinalCTA({
                 <LightningButton
                   variant="secondary"
                   size="lg"
-                  href="tel:+97172042763"
+                  href="tel:+971507686700"
                   iconLeft={<Phone className="w-4 h-4 text-[#8DC63F]" />}
                   fullWidth
                   className="sm:w-auto"
@@ -177,16 +177,6 @@ export default function FinalCTA({
 
                   <dd className="flex items-start justify-between gap-4">
                     <div className="space-y-2">
-                      <div className="relative inline-block group/item">
-                        <a
-                          href="tel:+97172042763"
-                          className="relative text-[18px] sm:text-[20px] lg:text-[22px] font-medium text-white tabular-nums hover:text-[#8DC63F] transition-colors inline-flex items-center gap-2 min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 active:opacity-70"
-                        >
-                          +971 7 204 2763
-                          <ArrowUpRight className="w-5 h-5 text-[#8DC63F] opacity-0 group-hover/item:opacity-100 group-hover/item:translate-x-1 transition-all shrink-0" />
-                        </a>
-                      </div>
-
                       <div className="relative block group/item">
                         <a
                           href="tel:+971507686700"
@@ -202,7 +192,7 @@ export default function FinalCTA({
                     <button
                       type="button"
                       aria-label="Copy phone number"
-                      onClick={() => copyToClipboard('+971 7 204 2763', 'phone')}
+                      onClick={() => copyToClipboard('+971 50 768 6700', 'phone')}
                       className="w-11 h-11 rounded-full border border-[#8DC63F]/40 bg-[#0B65B3]/20 hover:bg-[#0B65B3] hover:border-[#8DC63F] text-[#8DC63F] hover:text-white flex items-center justify-center shrink-0 transition-all hover:shadow-[0_0_16px_rgba(141,198,63,0.4)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] opacity-100 lg:opacity-0 lg:group-hover:opacity-100 lg:group-focus-within:opacity-100 mt-1"
                     >
                       {copiedPhone ? (

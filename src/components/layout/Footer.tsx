@@ -55,18 +55,18 @@ export default function Footer({ services = [] }: FooterProps) {
     Boolean(SOCIAL_LINKS.instagram);
 
   const productGroupLinks = [
-    { label: 'Lightning Protection Systems', href: '/products?group=LP' },
-    { label: 'Earthing & Bonding Materials', href: '/products?group=ER' },
-    { label: 'Gym & Sports Equipment', href: '/products?group=SP' },
-    { label: 'Laboratory Equipment', href: '/products?group=LE' },
-    { label: 'Electrical Equipment', href: '/products?group=EL' },
+    { label: 'Lightning Protection', href: '/products?group=LP' },
+    { label: 'Earthing & Bonding', href: '/products?group=ER' },
+    { label: 'Gym & Sports', href: '/products?group=SP' },
+    { label: 'Laboratory', href: '/products?group=LE' },
+    { label: 'Electrical', href: '/products?group=EL' },
     { label: 'All Products', href: '/products' },
   ];
 
   const footerServices: FooterServiceItem[] = [
     {
       slug: 'external-lightning-protection-installation',
-      title: 'Lightning Protection Installation',
+      title: 'Lightning Protection',
     },
     {
       slug: 'earthing-and-grounding',
@@ -74,7 +74,7 @@ export default function Footer({ services = [] }: FooterProps) {
     },
     {
       slug: 'system-design-and-installation',
-      title: 'System Design and Installation',
+      title: 'System Design',
     },
     {
       slug: 'risk-assessment',

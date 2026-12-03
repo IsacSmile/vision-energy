@@ -14,11 +14,11 @@ import ThemeToggle from '@/components/theme/ThemeToggle';
 const TOP_BAR_ACTIONS = [
   {
     key: 'landline',
-    display: '+971 7 204 2763',
-    href: 'tel:+97172042763',
+    display: '+971 50 768 6700',
+    href: 'tel:+971507686700',
     external: false,
-    title: 'Call Office Land Phone (+971 7 204 2763)',
-    ariaLabel: 'Call Vision Energy office land phone +971 7 204 2763',
+    title: 'Call Office (+971 50 768 6700)',
+    ariaLabel: 'Call Vision Energy office +971 50 768 6700',
     icon: FaPhoneIcon,
     iconClass: 'w-3.5 h-3.5',
   },

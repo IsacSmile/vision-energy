@@ -99,7 +99,7 @@ export default function DevButtonsPage() {
             Explore Products (Link)
           </LightningButton>
 
-          <LightningButton variant="secondary" size="lg" href="tel:+97172042763" iconLeft={<Phone className="w-4 h-4 text-[#8DC63F]" />}>
+          <LightningButton variant="secondary" size="lg" href="tel:+971507686700" iconLeft={<Phone className="w-4 h-4 text-[#8DC63F]" />}>
             Call Now (tel: link)
           </LightningButton>
         </div>

@@ -2,7 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowRight, Calendar, ChevronRight, Layers, ShieldCheck, Sparkles, HelpCircle } from 'lucide-react';
+import { ArrowRight, Calendar, ChevronRight, Layers, ShieldCheck, HelpCircle } from 'lucide-react';
 import type { Metadata } from 'next';
 import {
   EXPERTISE_TABS,
@@ -206,33 +206,6 @@ export default async function ExpertiseCategoryPage({ params }: ExpertiseSubpage
         activeTab={subpageConfig.id}
         routeBasePath="/expertise"
       />
-
-      {/* 3. AEO QUICK ANSWER BOX (40-60 Words Direct Summary) */}
-      <section className="bg-[#F4F8FC] dark:bg-[#080D16] border-b border-slate-200/80 dark:border-white/[0.08] py-7">
-        <div className="max-w-[80rem] mx-auto px-4 sm:px-6 lg:px-8">
-          <div
-            id="quick-answer-box"
-            className="rounded-2xl border border-[#0B65B3]/25 dark:border-[#8DC63F]/30 bg-white dark:bg-[#0D1117] p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row items-start gap-4"
-          >
-            <div className="w-10 h-10 rounded-xl bg-[#0B65B3]/10 dark:bg-[#0B65B3]/25 border border-[#0B65B3]/20 flex items-center justify-center shrink-0 text-[#0B65B3] dark:text-[#8DC63F]">
-              <Sparkles className="w-5 h-5" aria-hidden="true" />
-            </div>
-            <div className="space-y-1.5">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#0B65B3] dark:text-[#8DC63F]">
-                  Quick Answer · Verified Summary
-                </span>
-                <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400">
-                  Est. 2018 · 160+ Projects · Dubai, Abu Dhabi, RAK &amp; GCC
-                </span>
-              </div>
-              <p className="text-[14.5px] sm:text-[15.5px] text-[#1E293B] dark:text-[#E2E8F0] leading-relaxed font-normal">
-                {subpageConfig.quickAnswer}
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* 4. FULL SERVER-RENDERED STEPPER CONTENT */}
       <ExpertisePanel tab={tabData} isActive={true} />

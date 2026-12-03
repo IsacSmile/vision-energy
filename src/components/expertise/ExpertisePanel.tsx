@@ -436,7 +436,7 @@ export default function ExpertisePanel({ tab, isActive }: ExpertisePanelProps) {
                   <LightningButton
                     variant="secondary"
                     size="lg"
-                    href="tel:+97172042763"
+                    href="tel:+971507686700"
                     className="expertise-btn-lift"
                     iconLeft={<Phone className="w-4 h-4 text-[#8DC63F]" />}
                   >
