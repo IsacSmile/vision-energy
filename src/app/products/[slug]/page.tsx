@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: SlugPageProps): Promise<Metad
   );
   const absoluteImageUrl = category.imageUrl?.startsWith("http")
     ? category.imageUrl
-    : category.imageUrl
+    : category.imageUrl && !category.imageUrl.startsWith("data:")
     ? `https://www.visionenergyme.com${category.imageUrl.startsWith("/") ? "" : "/"}${category.imageUrl}`
     : "https://www.visionenergyme.com/images/products-collage-banner.jpg";
 
@@ -161,7 +161,7 @@ export default async function CategoryDetailPage({ params }: SlugPageProps) {
 
   const absoluteImageUrl = category.imageUrl?.startsWith("http")
     ? category.imageUrl
-    : category.imageUrl
+    : category.imageUrl && !category.imageUrl.startsWith("data:")
     ? `https://www.visionenergyme.com${category.imageUrl.startsWith("/") ? "" : "/"}${category.imageUrl}`
     : "https://www.visionenergyme.com/images/products-collage-banner.jpg";
 

@@ -54,10 +54,16 @@ function formatCategoryRecord(cat: any) {
     ? cat.families
     : familiesArr.join("; ");
 
-  const image =
+  const rawImage =
     cat.image ||
     cat.imageUrl ||
     resolveFallbackCatalogueImage(cat.code);
+
+  // Never serialize multi-megabyte data: URIs into ISR/RSC payloads or unstable_cache
+  const image =
+    typeof rawImage === "string" && rawImage.startsWith("data:image/") && cat.slug
+      ? `/api/products/${cat.slug}/image`
+      : rawImage;
 
   const groupPrefix = cat.groupPrefix || cat.group || "";
   const groupLabel = getGroupLabel(groupPrefix, cat.groupLabel);
