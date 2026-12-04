@@ -213,7 +213,7 @@ export const SERVICES_CONTENT: Record<string, ServiceContentConfig> = {
       'Third-party HSE cards and UAE authority approvals',
     ],
     whyChooseUs: [
-      'Established 2018 with more than 160 projects completed across the UAE',
+      'Established in 2018 with skilled workers',
       'Mobilization within 24-48 hours for urgent requests',
       'Specialists in lightning protection and earthing, not generic labour supply',
       'One point of contact from mobilization to handover',
@@ -291,7 +291,7 @@ export const SERVICES_CONTENT: Record<string, ServiceContentConfig> = {
       'Third-party HSE cards and UAE authority approvals',
     ],
     whyChooseUs: [
-      'Established 2018 with more than 160 projects completed across the UAE',
+      'Established in 2018 with skilled workers',
       'Mobilization within 24-48 hours for urgent requests',
       'Specialists in lightning protection and earthing, not generic labour supply',
       'One point of contact from mobilization to handover',

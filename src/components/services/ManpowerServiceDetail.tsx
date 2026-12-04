@@ -94,7 +94,7 @@ export default function ManpowerServiceDetail({
   ];
 
   const whyChooseUs = content.whyChooseUs || [
-    '10+ years supplying technical manpower in the UAE',
+    'Established in 2018 with skilled workers',
     'Mobilization within 24-48 hours for urgent requests',
     'Specialists in lightning protection and earthing, not generic labour supply',
     'One point of contact from mobilization to handover',
@@ -452,7 +452,7 @@ export default function ManpowerServiceDetail({
                 <div className="flex items-center gap-2 text-[#5B8C1E] dark:text-[#8DC63F]">
                   <span className="w-2 h-2 rounded-full bg-[#8DC63F]" />
                   <span className="text-xs font-mono font-bold uppercase tracking-wider">
-                    PROMISE 0{idx + 1}
+                    0{idx + 1}
                   </span>
                 </div>
                 <p className="text-sm sm:text-[15px] font-bold text-slate-800 dark:text-white group-hover:text-[#5B8C1E] dark:group-hover:text-[#8DC63F] transition-colors leading-snug">
