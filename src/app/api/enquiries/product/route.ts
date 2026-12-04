@@ -69,7 +69,8 @@ export async function POST(request: Request) {
       <p><strong>Delivery Location:</strong> ${data.deliveryLocation || 'N/A'}</p>
       <p><strong>Message:</strong> ${data.message}</p>
       <p><strong>Source Page:</strong> <a href="${data.sourceUrl}">${data.sourceUrl}</a></p>
-      `
+      `,
+      data.email
     );
 
     return NextResponse.json({ success: true, reference: enquiry.reference });
