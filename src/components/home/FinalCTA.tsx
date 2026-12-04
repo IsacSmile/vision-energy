@@ -179,10 +179,22 @@ export default function FinalCTA({
                     <div className="space-y-2">
                       <div className="relative block group/item">
                         <a
+                          href="tel:+97172042763"
+                          className="relative text-[18px] sm:text-[20px] lg:text-[22px] font-medium text-white tabular-nums hover:text-[#8DC63F] transition-colors inline-flex items-center gap-2 min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 active:opacity-70"
+                        >
+                          <span>+971 7 204 2763</span>
+                          <span className="text-xs font-normal text-[#A9B4C0]">(Office Land Phone)</span>
+                          <ArrowUpRight className="w-5 h-5 text-[#8DC63F] opacity-0 group-hover/item:opacity-100 group-hover/item:translate-x-1 transition-all shrink-0" />
+                        </a>
+                      </div>
+
+                      <div className="relative block group/item">
+                        <a
                           href="tel:+971507686700"
                           className="relative text-[18px] sm:text-[20px] lg:text-[22px] font-medium text-white tabular-nums hover:text-[#8DC63F] transition-colors inline-flex items-center gap-2 min-h-[48px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8DC63F] rounded px-1 active:opacity-70"
                         >
-                          +971 50 768 6700
+                          <span>+971 50 768 6700</span>
+                          <span className="text-xs font-normal text-[#A9B4C0]">(Mobile and WhatsApp)</span>
                           <ArrowUpRight className="w-5 h-5 text-[#8DC63F] opacity-0 group-hover/item:opacity-100 group-hover/item:translate-x-1 transition-all shrink-0" />
                         </a>
                       </div>

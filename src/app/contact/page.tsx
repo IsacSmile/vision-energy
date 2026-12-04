@@ -114,9 +114,9 @@ export default function ContactPage() {
                   </h2>
                 </div>
 
-                {/* Channel 1: Head Office Phone */}
+                {/* Channel 1: Office Land Phone */}
                 <a
-                  href={dictionary.company.primaryPhoneHref}
+                  href={dictionary.company.landlinePhoneHref}
                   className="w-full bg-[#0D1117] border border-white/10 hover:border-[#8DC63F]/70 p-4 rounded-2xl flex items-center justify-between transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.99] group shadow-sm"
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
@@ -125,17 +125,17 @@ export default function ContactPage() {
                     </div>
                     <div className="min-w-0">
                       <span className="text-[11px] font-bold text-gray-400 block uppercase tracking-wider">
-                        Call Head Office
+                        Office Land Phone
                       </span>
                       <span className="text-sm sm:text-base font-bold text-white group-hover:text-[#8DC63F] transition-colors tabular-nums">
-                        {dictionary.company.primaryPhone}
+                        {dictionary.company.landlinePhone}
                       </span>
                     </div>
                   </div>
                   <ArrowUpRight className="w-4 h-4 text-gray-400 group-hover:text-[#8DC63F] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
                 </a>
 
-                {/* Channel 2: Sales Line */}
+                {/* Channel 2: Mobile and WhatsApp */}
                 <a
                   href={dictionary.company.secondaryPhoneHref}
                   className="w-full bg-[#0D1117] border border-white/10 hover:border-[#0B65B3]/70 p-4 rounded-2xl flex items-center justify-between transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.99] group shadow-sm"
@@ -146,7 +146,7 @@ export default function ContactPage() {
                     </div>
                     <div className="min-w-0">
                       <span className="text-[11px] font-bold text-gray-400 block uppercase tracking-wider">
-                        Call Sales Line
+                        Mobile and WhatsApp
                       </span>
                       <span className="text-sm sm:text-base font-bold text-white group-hover:text-[#0B65B3] transition-colors tabular-nums">
                         {dictionary.company.secondaryPhone}

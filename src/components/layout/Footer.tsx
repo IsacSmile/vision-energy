@@ -274,23 +274,25 @@ export default function Footer({ services = [] }: FooterProps) {
               </span>
 
               <div className="space-y-3 text-xs sm:text-sm !text-white/85">
-                <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#8DC63F] shrink-0" />
+                <div className="flex items-start gap-2.5">
+                  <Phone className="w-4 h-4 text-[#8DC63F] shrink-0 mt-0.5" />
                   <a
-                    href={dictionary.company.primaryPhoneHref}
+                    href={dictionary.company.landlinePhoneHref}
                     className="hover:!text-[#8DC63F] !text-white/90 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#8DC63F] rounded"
                   >
-                    {dictionary.company.primaryPhone}
+                    <span className="block tabular-nums">{dictionary.company.landlinePhone}</span>
+                    <span className="block text-[11px] !text-white/60">Office Land Phone</span>
                   </a>
                 </div>
 
-                <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#8DC63F] shrink-0" />
+                <div className="flex items-start gap-2.5">
+                  <Phone className="w-4 h-4 text-[#8DC63F] shrink-0 mt-0.5" />
                   <a
                     href={dictionary.company.secondaryPhoneHref}
                     className="hover:!text-[#8DC63F] !text-white/90 transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#8DC63F] rounded"
                   >
-                    {dictionary.company.secondaryPhone}
+                    <span className="block tabular-nums">{dictionary.company.secondaryPhone}</span>
+                    <span className="block text-[11px] !text-white/60">Mobile and WhatsApp</span>
                   </a>
                 </div>
 

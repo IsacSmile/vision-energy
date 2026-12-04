@@ -4,8 +4,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { ArrowUpRight, X } from 'lucide-react';
 
-const OFFICE_LANDLINE_DISPLAY = '+971 50 768 6700';
-const OFFICE_LANDLINE_TEL = '+971507686700';
+const OFFICE_LANDLINE_DISPLAY = '+971 7 204 2763';
+const OFFICE_LANDLINE_TEL = '+97172042763';
 const WHATSAPP_DISPLAY = '+971 50 768 6700';
 const WHATSAPP_URL = 'https://wa.me/971507686700';
 
@@ -255,7 +255,7 @@ export default function StickyContactWidget() {
 
               <span className="flex-1 min-w-0">
                 <span className="block text-[10px] font-bold uppercase tracking-wider text-[#15803D] dark:text-[#25D366] leading-none">
-                  WhatsApp &amp; Mobile
+                  Mobile and WhatsApp
                 </span>
                 <span className="block text-[13.5px] font-bold text-[#0F172A] dark:text-white tabular-nums whitespace-nowrap leading-tight mt-1">
                   {WHATSAPP_DISPLAY}
