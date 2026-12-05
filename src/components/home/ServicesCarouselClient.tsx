@@ -91,7 +91,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709252/Industrial_Safety_Team_Lineup.png',
       alt: 'Specialist engineering manpower and certified technicians on site in UAE',
     },
-    metaChip: 'Certified Technicians',
+    metaChip: '',
     href: '/services/manpower-supply',
   },
   {

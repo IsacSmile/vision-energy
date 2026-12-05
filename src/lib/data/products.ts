@@ -25,7 +25,7 @@ const CATALOGUE_IMAGE_OVERRIDES: Record<string, string> = {
   "LS-04": "/product-catalouge/LS-04.png",
   "WS-03": "/product-catalouge/WS-03.png",
   "AT-01": "/product-catalouge/AT-01.png",
-  "AT-02": "/product-catalouge/AT-02.png",
+  "AT-02": "/product-catalouge/AT-02.jpg",
   "AT-03": "/product-catalouge/AT-03.png",
   "AT-04": "/product-catalouge/AT-04.png",
   "AT-05": "/product-catalouge/AT-05.png",
