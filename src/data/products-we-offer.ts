@@ -56,7 +56,7 @@ export const PRODUCTS_WE_OFFER_ROWS: ProductRowGroup[] = [
         id: 'p-04',
         name: 'Weather Monitoring System',
         description: 'Real-time weather data and analytics for site and operations planning.',
-        image: '/product-catalouge/SG-04.jpeg',
+        image: '/product-catalouge/SG-04.png',
         alt: 'Vision Energy Weather Monitoring System',
         slug: 'weather-monitoring-systems',
         code: 'SG-04',
