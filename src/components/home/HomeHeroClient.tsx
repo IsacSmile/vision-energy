@@ -53,7 +53,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Lightning',
     ctaLink: '/products?group=LP',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795763212/Lightning_Protection_System-1.png',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Lightning_Protection_System-1.png',
     imageAlt:
       'lightning protection systems - Early Streamer Emission ESE air terminals, conventional copper rods, and surge protection devices SPDs',
   },
@@ -71,7 +71,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore ESE Systems',
     ctaLink: '/products/early-streamer-emission-lightning-protection-systems',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796290129/Twilight_Skyline_Lightning_Rod.jpg',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Twilight_Skyline_Lightning_Rod.jpg',
     imageAlt:
       'Rooftop Early Streamer Emission (ESE) lightning protection air terminal mast and down conductor installation UAE',
   },
@@ -89,7 +89,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Earthing',
     ctaLink: '/products?group=ER',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795768322/Industrial_Earthing_Pit_and_Grounding_System.png',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Industrial_Earthing_Pit_and_Grounding_System.png',
     imageAlt:
       'Earthing and grounding solutions - Copper earth rods, exothermic welding, earth pit, and copper tape conductors',
   },
@@ -107,7 +107,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Electrical',
     ctaLink: '/products?group=EL',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/f_auto,q_auto/v1795361169/09_Electrical_1920x1080-optimized.webp',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/09_Electrical_1920x1080-optimized.webp',
     imageAlt:
       'Advanced electrical equipment and solutions UAE - Distribution panels, switchgear, cable trays, conduits, and power systems',
   },
@@ -125,7 +125,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Mechanical',
     ctaLink: '/products?group=ME',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/f_auto,q_auto/v1795361169/07_Mechanical_1920x1080.jpg.webp',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/07_Mechanical_1920x1080.jpg.webp',
     imageAlt:
       'Advanced mechanical solutions UAE - Industrial centrifugal water pumps, booster pumps, gate valves, check valves, and pipe fittings',
   },
@@ -143,7 +143,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Equipment',
     ctaLink: '/products?group=LE',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/f_auto,q_auto/v1795361169/02_Laboratory_1920x1080.jpg.webp',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/02_Laboratory_1920x1080.jpg.webp',
     imageAlt:
       'Complete laboratory equipment for research and diagnostics - Microscopes, centrifuges, analytical balances, spectrophotometers, and lab consumables',
   },
@@ -161,7 +161,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Gym Equipment',
     ctaLink: '/products?group=SP',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/f_auto,q_auto/v1795361169/05_Gym_1920x1080-optimized.webp',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/05_Gym_1920x1080-optimized.webp',
     imageAlt:
       'Commercial gym equipment and fitness machinery - Treadmills, strength training machines, power racks, and fitness accessories UAE',
   },
@@ -179,7 +179,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Safety Products',
     ctaLink: '/products?group=SF',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795769502/Safety-equipment.png',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Safety-equipment.png',
     imageAlt:
       'Workplace protection, automation, and safety equipment supply - Industrial sensors, limit controls, safety relays, and instrumentation',
   },
@@ -197,7 +197,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Products',
     ctaLink: '/products',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795769851/Industrial.png',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Industrial.png',
     imageAlt:
       'Vision Energy - Quality industrial and technical products showroom in UAE: distribution panels, circuit breakers, cable trays, and rigid conduits',
   },
@@ -215,7 +215,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Cables & Wire',
     ctaLink: '/products?group=CB',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/f_auto,q_auto/v1795361170/01_Cables_1920x1080.webp',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/01_Cables_1920x1080.webp',
     imageAlt:
       'Cables and wire solutions - Heavy-duty cable drums, armoured cables, and coiled copper conductors',
   },
@@ -233,7 +233,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore Sports Products',
     ctaLink: '/products?group=SP',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795769981/sports.png',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/sports.png',
     imageAlt:
       'Sports equipment and accessories - Premium commercial athletic equipment, dumbbells, weights, rowing machines, and fitness accessories',
   },
@@ -251,7 +251,7 @@ const HERO_SLIDES: SlideData[] = [
     ctaText: 'Explore All Solutions',
     ctaLink: '/products?group=EN',
     imageUrl:
-      'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795770175/multisector.png',
+      'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/multisector.png',
     imageAlt:
       'Delivering excellence across multiple sectors - Solar PV renewable energy systems, hybrid inverters, battery storage BESS, and sustainable infrastructure',
   },

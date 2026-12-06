@@ -43,7 +43,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'Certified external structural lightning protection, Faraday mesh grids, air terminals, and early streamer emission (ESE) systems compliant with IEC 62305.',
     icon: Zap,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795759864/Lightning_Protection_600x750.jpg',
+      url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Lightning_Protection_600x750.jpg',
       alt: 'External structural lightning protection and earthing building installation UAE',
     },
     metaChip: '',
@@ -58,7 +58,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'Engineered low-resistance earth grids (<1Ω / <2Ω), deep well ground electrodes, exothermic welding, and equipotential bonding compliant with DEWA and BS 7430.',
     icon: Layers,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771701/Industrial_Earthing_Solutions_Showcase.png',
+      url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Industrial_Earthing_Solutions_Showcase.png',
       alt: 'Engineered earthing and grounding system installation UAE',
     },
     metaChip: '',
@@ -73,7 +73,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'Wenner 4-pin soil resistivity modeling, earth pit loop impedance testing, continuity verification, and certified third-party NOC submittals for UAE authorities.',
     icon: Activity,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795773037/Testing_and_Commissioning.png',
+      url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Testing_and_Commissioning.png',
       alt: 'Switchgear testing, earth loop impedance inspection, and commissioning verification UAE',
     },
     metaChip: 'IEEE 81 • Third-Party NOC',
@@ -88,7 +88,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'Skilled and certified electrical engineers, QA/QC inspectors, cable jointers, and site supervisors deployed across commercial, MEP, and industrial projects.',
     icon: Users,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795709252/Industrial_Safety_Team_Lineup.png',
+      url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Industrial_Safety_Team_Lineup.png',
       alt: 'Specialist engineering manpower and certified technicians on site in UAE',
     },
     metaChip: '',
@@ -118,7 +118,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'End-to-end electrical containment, cable management, switchgear installation, distribution boards, and surge protection.',
     icon: Zap,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796361479/Electrical-solutions.jpg',
+      url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Electrical-solutions.jpg',
       alt: 'Electrical containment, cable management, switchgear installation, and surge protection UAE',
     },
     metaChip: 'Electrical & Switchgear',
@@ -133,7 +133,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'Comprehensive mechanical solutions covering HVAC systems, ventilation, air conditioning, plumbing, and equipment maintenance.',
     icon: Cog,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796361480/mechanical_solution.jpg',
+      url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/mechanical_solution.jpg',
       alt: 'Comprehensive mechanical solutions covering HVAC systems, ventilation, air conditioning, and plumbing UAE',
     },
     metaChip: 'Mechanical & HVAC',
@@ -148,7 +148,7 @@ const CAROUSEL_SERVICES: ServiceCardItem[] = [
       'Preventive and corrective electromechanical maintenance, fitness and commercial machinery upkeep, periodic safety audits, and guaranteed SLA response times.',
     icon: Wrench,
     image: {
-      url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1795771200/Industrial_Maintenance_24_7_Service.png',
+      url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Industrial_Maintenance_24_7_Service.png',
       alt: 'Commercial electromechanical equipment maintenance and AMC',
     },
     metaChip: 'Preventive AMC Contracts',

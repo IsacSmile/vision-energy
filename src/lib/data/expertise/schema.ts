@@ -32,7 +32,7 @@ export function buildExpertiseJsonLd() {
         },
         primaryImageOfPage: {
           '@type': 'ImageObject',
-          url: 'https://res.cloudinary.com/m6fi2bs5/image/upload/v1796185858/Expertise.png',
+          url: 'https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Expertise.png',
           width: 1920,
           height: 1080,
           caption:
