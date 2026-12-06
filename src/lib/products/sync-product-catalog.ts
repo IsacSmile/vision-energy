@@ -2,6 +2,7 @@ import { del } from "@vercel/blob";
 import fs from "fs/promises";
 import path from "path";
 import { db } from "@/lib/db";
+import { isR2Configured, isR2Url, deleteFromR2 } from "@/lib/r2";
 
 /**
  * Ensures every published/draft ProductCategory has a matching editable row in Product
@@ -57,10 +58,19 @@ export async function syncMissingProductsFromCategories(): Promise<void> {
 }
 
 /**
- * Deletes a previously uploaded product image (Vercel Blob or local /uploads/ storage).
+ * Deletes a previously uploaded product image (Cloudflare R2, Vercel Blob, or local /uploads/ storage).
  */
 export async function cleanupUploadedProductImage(imageUrl?: string | null): Promise<void> {
   if (!imageUrl) return;
+
+  if (isR2Configured() && isR2Url(imageUrl)) {
+    try {
+      await deleteFromR2(imageUrl);
+    } catch (err) {
+      console.error("Failed to delete Cloudflare R2 image:", err);
+    }
+    return;
+  }
 
   if (imageUrl.includes("public.blob.vercel-storage.com")) {
     try {

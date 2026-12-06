@@ -22,6 +22,22 @@ const nextConfig = {
       },
       {
         protocol: 'https',
+        hostname: '*.r2.dev',
+        port: '',
+        pathname: '/**',
+      },
+      ...(process.env.R2_PUBLIC_URL
+        ? [
+            {
+              protocol: 'https',
+              hostname: new URL(process.env.R2_PUBLIC_URL).hostname,
+              port: '',
+              pathname: '/**',
+            },
+          ]
+        : []),
+      {
+        protocol: 'https',
         hostname: '*.public.blob.vercel-storage.com',
         port: '',
         pathname: '/**',

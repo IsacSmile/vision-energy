@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { put, del } from "@vercel/blob";
 import { getAdminSession } from "@/lib/auth";
 import { env } from "@/lib/env";
+import { isR2Configured, isR2Url, uploadToR2, deleteFromR2 } from "@/lib/r2";
 import crypto from "crypto";
 import fs from "fs/promises";
 import path from "path";
@@ -96,7 +97,18 @@ export async function POST(request: Request) {
     const randomName = `${crypto.randomBytes(16).toString("hex")}.${ext}`;
     const blobToken = env.BLOB_READ_WRITE_TOKEN;
 
-    // 1. If Vercel Blob token is available, upload to Vercel Blob
+    // 1. If Cloudflare R2 is configured, upload to R2
+    if (isR2Configured()) {
+      const objectKey = `cms/${type}/${randomName}`;
+      const uploaded = await uploadToR2(objectKey, buffer, file.type);
+      return NextResponse.json({
+        url: uploaded.url,
+        pathname: uploaded.key,
+        storage: "r2",
+      });
+    }
+
+    // 2. If Vercel Blob token is available, upload to Vercel Blob
     if (blobToken) {
       const pathName = `cms/${type}/${randomName}`;
       const blob = await put(pathName, buffer, {
@@ -167,6 +179,12 @@ export async function DELETE(request: Request) {
           // ignore if already deleted
         }
       }
+      return NextResponse.json({ success: true });
+    }
+
+    // Handle Cloudflare R2 deletion
+    if (isR2Configured() && isR2Url(url)) {
+      await deleteFromR2(url);
       return NextResponse.json({ success: true });
     }
 

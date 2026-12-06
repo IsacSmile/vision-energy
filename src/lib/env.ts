@@ -8,6 +8,11 @@ const envSchema = z.object({
   ADMIN_PASSWORD_HASH: z.string().optional(),
   SESSION_SECRET: z.string().optional().default('vision-energy-32-character-session-secret-key!'),
   BLOB_READ_WRITE_TOKEN: z.string().optional(),
+  R2_ACCOUNT_ID: z.string().optional(),
+  R2_ACCESS_KEY_ID: z.string().optional(),
+  R2_SECRET_ACCESS_KEY: z.string().optional(),
+  R2_BUCKET_NAME: z.string().optional(),
+  R2_PUBLIC_URL: z.string().optional(),
   NEXT_PUBLIC_SITE_URL: z.string().optional().default('https://vision-energy.nihatechsolutions.online'),
 });
 
