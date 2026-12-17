@@ -421,6 +421,139 @@ Equipotential bonding bars (MEBB) interconnected with low-impedance down conduct
       status: "PUBLISHED" as const,
       publishedAt: new Date("2026-03-10T00:00:00Z"),
     },
+    {
+      slug: "is-your-building-really-protected-against-lightning",
+      title: "Is Your Building Really Protected Against Lightning?",
+      subheading:
+        "Why engineered lightning protection, proper risk assessment, earthing, and regular inspections are essential for UAE buildings.",
+      content: `The UAE may be known for its sunshine, but a single thunderstorm can expose buildings to serious electrical and structural risks.
+
+From commercial towers to industrial warehouses, lightning strikes can damage expensive equipment, disrupt operations and create significant safety hazards.
+
+**Why lightning protection matters**
+
+A professionally designed lightning protection system helps safely direct lightning energy into the ground, reducing the risk of structural damage and electrical fires.
+
+However, installing a lightning rod alone is not enough. Effective protection requires proper risk assessment, system design, earthing and regular inspections.
+
+At Vision Energy International, we provide engineered lightning protection solutions tailored to residential, commercial and industrial projects across the UAE.
+
+**Protect your infrastructure before the next storm arrives.**`,
+      coverImage: "https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Twilight_Skyline_Lightning_Rod.jpg",
+      coverAlt: "Lightning protection air terminal mounted on a commercial building skyline at twilight",
+      bodyImage: null,
+      bodyAlt: null,
+      category: "Lightning Protection",
+      status: "PUBLISHED" as const,
+      publishedAt: new Date("2026-12-17T02:52:00Z"),
+    },
+    {
+      slug: "the-hidden-electrical-risk-beneath-your-building",
+      title: "The Hidden Electrical Risk Beneath Your Building",
+      subheading:
+        "Why soil testing, engineered earthing systems, and regular inspections are critical to prevent shocks, equipment damage, and downtime in the UAE.",
+      content: `What if one of the most important safety systems in your building was something you could never see?
+
+Electrical earthing works silently beneath your infrastructure, helping protect people and equipment from dangerous electrical faults.
+
+In the UAE, dry desert soil and varying ground conditions can make effective earthing particularly challenging. Poor grounding can increase the risk of electrical shocks, equipment damage and unexpected operational downtime.
+
+**Good earthing starts with understanding the ground.**
+
+Professional soil testing, appropriate material selection and regular electrical inspections are essential for reliable performance.
+
+Vision Energy International provides customized earthing and grounding solutions designed around the unique requirements of each project.
+
+Because electrical safety should never be left to chance.`,
+      coverImage: "https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Industrial_Earthing_Pit_and_Grounding_System.png",
+      coverAlt: "Industrial earthing pit and electrical grounding system installation",
+      bodyImage: null,
+      bodyAlt: null,
+      category: "Earthing & Bonding",
+      status: "PUBLISHED" as const,
+      publishedAt: new Date("2026-12-18T03:00:00Z"),
+    },
+    {
+      slug: "a-power-surge-lasts-seconds-the-damage-can-last-years",
+      title: "A Power Surge Lasts Seconds. The Damage Can Last Years.",
+      subheading:
+        "How coordinated surge protection devices safeguard commercial buildings, hospitals, factories, and equipment across the UAE from transient overvoltages.",
+      content: `Imagine losing expensive electrical equipment, critical business data or an entire production shift because of a sudden voltage spike.
+
+Power surges can occur due to lightning, electrical switching and disturbances within power networks. Even smaller, repeated surges can gradually damage sensitive electronic equipment.
+
+**Is your business prepared?**
+
+Surge protection devices help limit transient overvoltages, reducing the risk of damage to electrical installations and connected equipment.
+
+For offices, hospitals, factories and commercial buildings, properly coordinated surge protection is an important part of electrical safety and business continuity.
+
+Vision Energy International offers surge protection solutions for diverse commercial and industrial applications across the UAE.
+
+Protecting your equipment today could prevent expensive repairs tomorrow.`,
+      coverImage: "/images/surge-protection-bonding.webp",
+      coverAlt: "Coordinated surge protection device and equipotential bonding assembly",
+      bodyImage: null,
+      bodyAlt: null,
+      category: "Surge Protection",
+      status: "PUBLISHED" as const,
+      publishedAt: new Date("2026-12-19T03:00:00Z"),
+    },
+    {
+      slug: "rent-or-buy-the-smarter-choice-for-uae-construction-projects",
+      title: "Rent or Buy? The Smarter Choice for UAE Construction Projects",
+      subheading:
+        "Why heavy equipment rental offers UAE contractors lower upfront capital, project-based flexibility, and reduced maintenance overhead.",
+      content: `Buying heavy machinery may seem like a long-term investment, but is it always the smartest financial decision?
+
+For many construction companies, equipment rental offers greater flexibility without the burden of large upfront investments, storage costs and ongoing maintenance responsibilities.
+
+**Why more contractors should consider equipment rental**
+
+- Lower initial capital requirements.
+- Access to machinery based on project needs.
+- Greater flexibility for short-term projects.
+- Reduced equipment ownership responsibilities.
+
+From excavators and cranes to generators and access equipment, choosing the right machinery can significantly influence project efficiency.
+
+Vision Energy International provides heavy equipment rental solutions for construction and industrial projects across the UAE.
+
+Build smarter. Manage costs better. Keep your projects moving.`,
+      coverImage: "/images/heavy-equipment-rental.webp",
+      coverAlt: "Heavy construction machinery and industrial equipment rental fleet in the UAE",
+      bodyImage: null,
+      bodyAlt: null,
+      category: "Heavy Equipment Rental",
+      status: "PUBLISHED" as const,
+      publishedAt: new Date("2026-12-20T03:00:00Z"),
+    },
+    {
+      slug: "why-waiting-for-equipment-to-break-is-an-expensive-strategy",
+      title: "Why Waiting for Equipment to Break Is an Expensive Strategy",
+      subheading:
+        "How scheduled preventive maintenance and annual maintenance contracts extend equipment lifespan and prevent costly downtime in the UAE.",
+      content: `Most equipment failures do not happen without warning. Unusual noises, overheating and declining performance can all be early signs of underlying problems.
+
+Yet many businesses wait until something stops working before taking action.
+
+**Prevention is better than expensive downtime.**
+
+Regular preventive maintenance can help extend equipment lifespan, improve operational reliability and identify potential problems before they become costly breakdowns.
+
+For commercial buildings and industrial facilities, scheduled maintenance is an investment in uninterrupted operations.
+
+Vision Energy International offers equipment maintenance and annual maintenance contract solutions to support businesses across the UAE.
+
+Don't wait for a breakdown to discover the value of maintenance.`,
+      coverImage: "https://pub-58d070d2da0642a885547e54a03acbae.r2.dev/media/Industrial_Maintenance_24_7_Service.png",
+      coverAlt: "Preventive industrial equipment maintenance and diagnostic inspection",
+      bodyImage: null,
+      bodyAlt: null,
+      category: "Preventive Maintenance",
+      status: "PUBLISHED" as const,
+      publishedAt: new Date("2026-12-21T03:00:00Z"),
+    },
   ];
 
   for (const post of blogPostsData) {
